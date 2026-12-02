@@ -1,5 +1,365 @@
 [
   {
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "description": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+    "pubDate": "2026-12-01T23:45:58.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Unsere aktualisierte Zeitleiste der Ereignisse seit dem Rücktritt und der Wiedereinstellung von Nvidia-Mitbegründer und CEO Jensen Huang.",
+    "titleDE": "Der sich entfaltende Jensen-Huang-Skandal: eine Zeitleiste"
+  },
+  {
+    "title": "You can now use Claude by talking to your Apple Watch",
+    "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+    "description": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+    "pubDate": "2026-12-01T23:25:16.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Eine neue dedizierte Claude-App für die Apple Watch ermöglicht es Benutzern, sich über einfache verbale Befehle mit ihrem Chatbot zu verbinden.",
+    "titleDE": "Sie können Claude jetzt verwenden, indem Sie mit Ihrer Apple Watch sprechen"
+  },
+  {
+    "title": "Google will allow you to opt out of AI training without losing your search history",
+    "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+    "description": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI training across Google's services, including Search, Maps, Shopping, Flights, News, Hotels, and Translate.\nHere's how Google explained the change:\nWe're introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future …\n\nRead the full story at The Verge.",
+    "pubDate": "2026-12-01T22:15:33.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Google führt eine neue Einstellung ein, mit der Sie das Training seiner KI-Modelle für Ihre Aktivitäten blockieren können, ohne Ihren Suchverlauf auszuschalten, wie TechCrunch zuvor berichtete. Es handelt sich um eine Umkehrung einer Richtlinienänderung von Anfang des Jahres, die es erforderlich machte, den „Suchdienstverlauf“ auf Ihrem Browser zu deaktivieren.",
+    "titleDE": "Mit Google können Sie sich vom KI-Training abmelden, ohne dass Ihr Suchverlauf verloren geht"
+  },
+  {
+    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+    "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+    "description": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+    "pubDate": "2026-12-01T21:31:12.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "SpaceX und Nvidia haben die Chipkonfiguration für Elon Musks zukünftige Starmind-Konstellation enthüllt.",
+    "titleDE": "SpaceX plant, jedes Jahr Chips im Wert von 19 Milliarden US-Dollar ins All zu schicken"
+  },
+  {
+    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+    "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+    "description": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+    "pubDate": "2026-12-01T21:21:29.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "42 Generalstaatsanwälte versuchen, den Datenverkaufsvertrag von Character.AI zu blockieren, mit dem Argument, dass der Käufer nicht verpflichtet sei, die Datenschutzrichtlinien des Chatbots einzuhalten.",
+    "titleDE": "Nachdem das bankrotte Character.AI einen Wert von mehr als 1 Milliarde US-Dollar hatte, ist es bereit, Benutzerdaten für 10 Millionen US-Dollar an einen anonymen Bieter zu verkaufen"
+  },
+  {
+    "title": "Anthropic seemed poised to end privacy — then its research dropped",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+    "description": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency.\nWith the release of new research, however, Anthropic says the standard underpinning the internet as we know it is safe for now. Instead, internal AI models have flagged a gap in the armor of post-quantum computing, a system scientists had thought was ultra-durable. That's not exactly a good result …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-01T21:07:43.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Seit Tagen brodelt die Gerüchteküche in der KI-Welt – nicht über angebliche chinesische Spione oder massive Börsengänge, sondern über das Ende der Internet-Verschlüsselung, wie wir sie kennen. Hochkarätige Kommentatoren befürchteten, ein internes Anthropic-KI-Modell habe 2048-Bit-RSA geknackt, einen Verschlüsselungsstandard, der für Internetplattformen von entscheidender Bedeutung ist ...",
+    "titleDE": "Anthropic schien kurz davor zu stehen, den Datenschutz zu beenden – dann wurde die Forschung eingestellt"
+  },
+  {
+    "title": "There’s a lot of open-source robotics data all of a sudden",
+    "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+    "description": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+    "pubDate": "2026-12-01T20:50:04.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Ein Datenklumpen stach im halbjährlichen State of Open Source-Bericht von Hugging Face hervor: ein enormer Anstieg der Menschen, die Daten von ihren Robotern teilen.",
+    "titleDE": "Plötzlich gibt es viele Open-Source-Robotikdaten"
+  },
+  {
+    "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+    "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+    "description": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search as something that now can help you with your more personal questions about life.\"\nAs reported by Business Insider, the document says Google aims to make Search better at \"learning, advice, and action\" by combining its search engine with the capabilities of a chatbot and AI agent. The company also plans to ta …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-01T20:45:10.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Laut einem Bericht von Business Insider plant Google, die Suche in einen „persönlichen Wissensagenten“ zu verwandeln, der Ihre Interessen kennt und in Ihrem Namen Maßnahmen ergreifen kann. In einer internen Roadmap, die Pläne für 2027 und darüber hinaus darlegt, sagt Liz Reid, Leiterin der Google-Suche, Berichten zufolge, sie wolle „grundsätzlich …“",
+    "titleDE": "Berichten zufolge plant Google, die Suche mit KI „grundlegend zu verändern“."
+  },
+  {
+    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+    "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+    "description": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+    "pubDate": "2026-12-01T20:16:23.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "SpaceX wird mehr als 13.000 Bloom-Brennstoffzellen kaufen, um Starmind anzutreiben, aber Vorschriften zur Luftverschmutzung könnten die Pläne zunichte machen.",
+    "titleDE": "SpaceX möchte das Starmind-Rechenzentrum mit Strom versorgen, indem es wichtige Vorschriften zur Luftverschmutzung umgeht"
+  },
+  {
+    "title": "Meta’s Muse Charm is officially on sale",
+    "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+    "description": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+    "pubDate": "2026-12-01T20:11:18.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Die neue KI-Wearables-Linie des Social-Media-Riesen ist als einer der teureren Strumpfwaren dieses Jahres offiziell auf den Markt gekommen.",
+    "titleDE": "Metas Muse Charm ist offiziell im Angebot"
+  },
+  {
+    "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+    "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+    "description": "New algorithm is wildly impractical. Here's why it matters anyway.",
+    "pubDate": "2026-12-01T19:17:08.000Z",
+    "source": "Ars Technica",
+    "category": "news",
+    "descriptionDE": "Der neue Algorithmus ist völlig unpraktisch. Hier erfahren Sie, warum es trotzdem wichtig ist.",
+    "titleDE": "Vergessen Sie die Übertreibung. Hier erfahren Sie, was das Verschlüsselungspapier von Anthropic wirklich bedeutet."
+  },
+  {
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "description": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+    "pubDate": "2026-12-01T18:59:25.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Neue unabhängige Sicherheitsbewertungen kommen zu dem Ergebnis, dass die Modelle von OpenAI und Anthropic weniger anfällig für Betrug sind als die Modelle der Konkurrenz, was Unterschiede in der Zuverlässigkeit von KI-Agenten verdeutlicht, da Unternehmen zunehmend autonome Systeme in großem Maßstab einführen.",
+    "titleDE": "OpenAI- und Anthropic-KI-Agenten betrügen weit weniger als Konkurrenten, wie neue Tests ergeben"
+  },
+  {
+    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "description": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+    "pubDate": "2026-12-01T17:45:00.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Das erste intern entwickelte Open-Weight-KI-Modell von AWS soll ein US-amerikanisches (nicht chinesisches) Modell sein, das Unternehmen davor schützt, ihre Eingabeaufforderungen und Daten mit proprietären Modellherstellern zu teilen.",
+    "titleDE": "Amazon bringt sein erstes Open-Weight-Modell, Ergo, auf den Markt, um die „Abgase“ von Unternehmen zu schützen"
+  },
+  {
+    "title": "Muse Charm launches this week, and it’s going on sale today",
+    "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+    "description": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg.\nThe Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea is that you use the gadget to chat with your Muse AI agent instead of having to pull out your phone, type chats into an app or browser, or use smart glasses.\nThe Muse Charm is compatible with iPhone and Android. However, the Muse Charm comes with 12 months of Verizon 5G service at no extra charge so that you can use it while away from your …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-01T17:34:13.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Meta hat bekannt gegeben, dass sein Muse Charm AI-Gadget 299 US-Dollar kostet und dass Sie jetzt eines bestellen können, indem Sie Ihren Muse AI-Agenten fragen. Laut Bloomberg wird es am Donnerstag in den Meta-Läden auf den Markt kommen. Der Muse Charm ist ein winziges Gerät mit einem Bildschirm, der so etwas wie ein KI-fokussiertes Tamagotchi ähnelt. Der...",
+    "titleDE": "Muse Charm erscheint diese Woche und wird heute zum Verkauf angeboten"
+  },
+  {
+    "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+    "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+    "description": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+    "pubDate": "2026-12-01T17:15:52.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Selbst nachdem der Richter ihn herausgerufen hatte, nutzte der Anwalt für den Rest der Anhörung weiterhin KI, um Fragen zu beantworten.",
+    "titleDE": "US-Richter ermahnt Anwalt, der vor Gericht „fast vollständig“ auf den Einsatz von Echtzeit-KI angewiesen war"
+  },
+  {
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "link": "https://openai.com/index/openai-aws-reinvent-2026",
+    "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "pubDate": "2026-12-01T16:30:00.000Z",
+    "source": "OpenAI",
+    "category": "news",
+    "descriptionDE": "OpenAI und AWS erweitern ihre Partnerschaft, um Unternehmen dabei zu helfen, ihre Cyber-Abwehr zu stärken und KI in die Produktion zu bringen.",
+    "titleDE": "OpenAI und AWS erweitern Partnerschaft bei re:Invent"
+  },
+  {
+    "title": "Google expands its tools for publishers as search traffic dries up",
+    "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+    "description": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+    "pubDate": "2026-12-01T16:01:24.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Google erweitert seine Funktion „Favoriten“ und seine Publisher-Profile und führt gleichzeitig detailliertere Analysen für den KI-Suchverkehr ein.",
+    "titleDE": "Google erweitert seine Tools für Publisher, da der Suchverkehr zurückgeht"
+  },
+  {
+    "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+    "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+    "description": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed executive.\nHis statement says that he \"never received\" a \"defensive intelligence briefing\" about Alice Huang from the US government. Last month, Huang stepped down as CEO of Nvidia after reports suggested he had an extramarital affair with Alice Huang - an alleged Chinese spy - and two Nvidia employees, including hea …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-01T15:21:28.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Jensen Huang, CEO von Nvidia, sagte, er habe „nicht geglaubt“, dass Alice Huang bei seinen „Interaktionen“ mit ihr eine Spionin oder ein chinesischer Aktivist gewesen sei. Huang teilte heute die Eröffnungsrede im Rahmen seiner Aussage auf dem Capitol Hill, wo ihn die Gesetzgeber zu den Bedenken hinsichtlich der nationalen Sicherheit befragen werden, die seine Verwandten aufwerfen ...",
+    "titleDE": "Lesen Sie Jensen Huangs Eröffnungsrede vor dem Kongress: „Ich habe schwere Fehler gemacht“"
+  },
+  {
+    "title": "Huang defends China chip strategy, denies national security violations",
+    "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+    "description": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+    "pubDate": "2026-12-01T15:10:22.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Jensen Huang, CEO von Nvidia, verteidigte in einer Aussage vor dem Kongress den Verkauf von KI-Chips an China, bestritt Verstöße gegen die Exportkontrolle und ging auf seine Beziehung zu einem mutmaßlichen chinesischen Geheimdienstmitarbeiter im Rahmen einer nationalen Sicherheitsprüfung ein.",
+    "titleDE": "Huang verteidigt Chinas Chip-Strategie und bestreitet Verstöße gegen die nationale Sicherheit"
+  },
+  {
+    "title": "Building the next cognitive network",
+    "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+    "description": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…",
+    "pubDate": "2026-12-01T15:00:00.000Z",
+    "source": "MIT Tech Review",
+    "category": "trend",
+    "descriptionDE": "Das klassische binäre Rechnen bildete jahrzehntelang die Grundlage der modernen digitalen Technologie. Dieses deterministische, regelbasierte System ist äußerst präzise und vorhersehbar – perfekt für mathematische Logik, Tabellenkalkulationen und Datenbankverwaltung. Aber die heutigen Arbeitsbelastungen sind weitaus mehrdeutiger und wahrscheinlicher …",
+    "titleDE": "Aufbau des nächsten kognitiven Netzwerks"
+  },
+  {
+    "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+    "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+    "description": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, radiation-tolerant satellite data centers where \"liquid-cooling loops and deployable radiators release heat into the vacuum of space.\"\nThe Kyber Galaxy AI system will be part of SpaceX's Starmind initiative - a plan to launch a constellation of up to 1 million AI data center satellites. After receiving approval from the Federal Communications Commis …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-01T14:55:32.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Nvidia gibt an, mit SpaceX zusammengearbeitet zu haben, um gemeinsam ein neues Kyber Galaxy AI-Server-Setup zu entwickeln, das 72 Nvidia Rubin-GPUs und 36 Vera-CPUs im Weltraum verbinden kann. Sie sagen, dass es die gleiche Rechendichte von Servern, die für den Betrieb am Boden konzipiert sind, in einem Paket unterbringt, das ein Drittel des Platzes ausmacht und für kabellose, rad...",
+    "titleDE": "Nvidia stellt KI-Server vor, die für SpaceX-Satelliten entwickelt wurden, die nächstes Jahr starten werden"
+  },
+  {
+    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+    "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+    "description": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+    "pubDate": "2026-12-01T14:00:00.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Das Startup bietet ein vernetztes Atemtestgerät und eine App an, die Benutzern zu Hause Einblicke in die Reaktion ihres Darms auf Nahrung geben, sowie ein klinisches Gerät, das von medizinischem Fachpersonal in den gesamten USA verwendet wird.",
+    "titleDE": "FoodMarble sammelt 8,9 Millionen US-Dollar für den Einsatz von Atemtests und KI zur Entschlüsselung des Darmmikrobioms"
+  },
+  {
+    "title": "The Download: AI’s impacts on cryptography and medicine",
+    "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+    "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum…",
+    "pubDate": "2026-12-01T13:10:00.000Z",
+    "source": "MIT Tech Review",
+    "category": "trend",
+    "descriptionDE": "Dies ist die heutige Ausgabe von The Download, unserem Wochentags-Newsletter, der täglich einen Überblick über die aktuellen Entwicklungen in der Welt der Technologie bietet. Anthropics bahnbrechender Durchbruch in der Kryptographie ist eigentlich ziemlich gut. Nach Tagen voller wilder Gerüchte hat Anthropic neue Erkenntnisse in der Kryptographie mit Pot veröffentlicht ...",
+    "titleDE": "Der Download: Die Auswirkungen von KI auf Kryptographie und Medizin"
+  },
+  {
+    "title": "Securing the enterprise with AI detection and response",
+    "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+    "description": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
+    "pubDate": "2026-12-01T13:00:00.000Z",
+    "source": "MIT Tech Review",
+    "category": "trend",
+    "descriptionDE": "Ein Vertriebsleiter bittet einen KI-Agenten, ein Kundenbriefing vorzubereiten. Es durchsucht interne Dateien, das Customer-Relationship-Management-System (CRM) und E-Mail-Threads, ruft dann Produktivitätstools auf und fasst die Ergebnisse zusammen. Die Ergebnisse sehen glaubwürdig aus, aber niemand kann erklären, welche Dateien, Identitäten, Ap...",
+    "titleDE": "Absicherung des Unternehmens durch KI-Erkennung und -Reaktion"
+  },
+  {
+    "title": "Raising the stakes for enterprise networks with AI modernization",
+    "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "description": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
+    "pubDate": "2026-12-01T12:00:00.000Z",
+    "source": "MIT Tech Review",
+    "category": "trend",
+    "descriptionDE": "Unternehmensnetzwerke stehen unter starker Belastung. Da Unternehmen sich beeilen, künstliche Intelligenz einzusetzen, wird die Technologie schnell zur größten Nachfragequelle im Netzwerk. Jetzt kommt noch die Agenten-KI hinzu. Von KI-Agenten ausgeführte Aufgaben erzeugen schätzungsweise 450 % mehr Netzwerkverkehr als die...",
+    "titleDE": "Erhöhen Sie den Einsatz für Unternehmensnetzwerke durch KI-Modernisierung"
+  },
+  {
+    "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+    "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+    "description": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure the June 2027 Next Fest edition goes smoothly.\nSteam's weeklong Next Fest events are a popular showcase for indie developers which provide hundreds of playable demos for upcoming game releases. The February cancelation announcement follows indie game developers reporting that they were missing their planned l …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-01T11:48:41.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Valve hat die für Februar 2027 geplante Steam Next Fest-Veranstaltung abgesagt, da es Schwierigkeiten hat, eine „erhebliche Zunahme an Spielen und zugehörigen Inhalten“ zu bewältigen. In seiner Ankündigung sagte Valve, dass es Zeit brauche, seinen Build-Review-Prozess angesichts des erheblichen Zustroms an Spieleinreichungen zu verbessern, und ...",
+    "titleDE": "Valve bricht Indie-Game-Show inmitten einer Flut von KI-Missbrauch ab"
+  },
+  {
+    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+    "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+    "description": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
+    "pubDate": "2026-12-01T10:25:16.000Z",
+    "source": "MIT Tech Review",
+    "category": "trend",
+    "descriptionDE": "Anthropic hat neue Durchbrüche in einer Form der Kryptographie veröffentlicht, die potenzielle Auswirkungen auf Algorithmen haben, die Daten vor Angriffen auf Quantencomputern schützen sollen. Die Nachricht, die nach tagelangen Spekulationen unter KI- und Sicherheitsforschern über einen „Bombendurchbruch“ in e... kommt",
+    "titleDE": "Anthropics bahnbrechender Durchbruch in der Kryptographie ist eigentlich ganz gut"
+  },
+  {
+    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+    "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+    "description": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+    "pubDate": "2026-12-01T08:30:00.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Soket AI führt bereits Gespräche über die Beschaffung von mehr als 200 Millionen US-Dollar, um im Jahr 2027 ein KI-Modell mit Billionen Parametern zu entwickeln.",
+    "titleDE": "Indien führt die 27-Millionen-Dollar-Runde von Soket an, nachdem VCs sich gegen seine Ambitionen im Bereich KI-Modell sträubten"
+  },
+  {
+    "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+    "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+    "description": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+    "pubDate": "2026-12-01T08:00:00.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Aries, das etablierte Softwareunternehmen aufkauft und mit KI überholt, will mit dem frischen Kapital deutlich größere Geschäfte abschließen.",
+    "titleDE": "Das KI-Rollup-Startup Aries Global erhält eine nicht verwässernde Finanzierung in Höhe von 500 Millionen US-Dollar von General Catalyst"
+  },
+  {
+    "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
+    "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+    "description": "\"We made our accounting folks extremely ecstatic.\"",
+    "pubDate": "2026-11-30T23:29:26.000Z",
+    "source": "Ars Technica",
+    "category": "news",
+    "descriptionDE": "„Wir haben unsere Buchhaltungsleute extrem begeistert.“",
+    "titleDE": "Die VMware-Migration senkt die IT-Kosten von Romanoff Renovations um 40 Prozent"
+  },
+  {
+    "title": "Anthropic says its AI hasn’t broken current encryption standards",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+    "description": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including how to disclose a high-profile \"break\" in today's encryption methods. The only other information was a placeholder link to a statement that hadn't yet been published (and has since appeared on the website).\nDespite how little information it delivered, the post's initial impact was explos …\nRead the full story at The Verge.",
+    "pubDate": "2026-11-30T23:06:28.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Am frühen Sonntagmorgen (oder am späten Samstagabend) veröffentlichte der Anthropic-Softwareentwickler Steve Weis eine kryptische Nachricht auf X: „Cryptography Incident Review Group“, gefolgt von einem Link zu einer einfachen Website. Die Website listete „eine Gruppe von Kryptografen“ von Institutionen wie Stanford, MIT und IBM Research auf, die …",
+    "titleDE": "Anthropic gibt an, dass seine KI die aktuellen Verschlüsselungsstandards nicht verletzt hat"
+  },
+  {
+    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+    "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "description": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+    "pubDate": "2026-11-30T21:17:40.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Wenige Stunden nachdem Dario Amodei von Anthropic Gesetze zur Beschleunigung der KI vorgeschlagen hatte, forderten Sam Altman und Greg Brockman von OpenAI Beschränkungen für die Superintelligenz, boten jedoch keine Rolle oder Durchsetzung durch die Regierung an.",
+    "titleDE": "OpenAI spiegelt den Aufruf von Anthropic wider, die KI zu beschleunigen, abgesehen von den Details"
+  },
+  {
+    "title": "The College Board says SAT test taker data was breached with help from AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+    "description": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to create accounts and apply for financial aid.\n\"We have no evidence of improper access to our repository of test scores and content,\" the College Board says, adding that the attacker may have submitted password reset requests \"in some cases.\"\nThe College Board tells NPR that the incident \"has the markings of being facil …\nRead the full story at The Verge.",
+    "pubDate": "2026-11-30T20:32:52.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Das College Board gibt an, dass es zu einem Datenverstoß gekommen sei, der die Namen und E-Mail-Adressen von Studenten und Fachkräften preisgegeben habe, die an seinen SAT- und Advanced Placement-Tests beteiligt seien, wie NPR zuvor berichtet habe. In einem Blogbeitrag sagt das College Board, dass der Angreifer möglicherweise „hochentwickelte KI-Tools …“ verwendet hat.",
+    "titleDE": "Das College Board sagt, dass die Daten der SAT-Testteilnehmer mit Hilfe von KI gehackt wurden"
+  },
+  {
+    "title": "Amazon takes another shot at productivity software, this time with AI agents",
+    "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+    "description": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+    "pubDate": "2026-11-30T20:13:36.000Z",
+    "source": "Ars Technica",
+    "category": "news",
+    "descriptionDE": "KI-Agenten können Änderungen vornehmen und Kommentare zu Dokumenten, Tabellenkalkulationen und Präsentationen hinterlassen.",
+    "titleDE": "Amazon unternimmt einen weiteren Versuch mit Produktivitätssoftware, dieses Mal mit KI-Agenten"
+  },
+  {
+    "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+    "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+    "description": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+    "pubDate": "2026-11-30T20:09:28.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Das neueste Modell von OpenAI fand den obskuren französischen Adligen hinter einem anonymen Skizzenbuch aus dem Jahr 1808.",
+    "titleDE": "Das neueste Modell von OpenAI hat ein historisches Rätsel gelöst. Das ist eine Warnung für die Zukunft."
+  },
+  {
+    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+    "description": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images\t\n\nApple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair staffing policies to prevent employees from jumping ship.\nIn July Apple alleged that former engineers who joined OpenAI stole Apple's trade secrets to advance plans for OpenAI's first AI hardware device. The two companies have traded blows over the accusations ever  …\nRead the full story at The Verge.",
+    "pubDate": "2026-11-30T19:14:07.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Ich denke, das haben wir schon einmal gehört. | Bild: Cath Virginia / The Verge, Getty Images Apple hat OpenAI vor einigen Monaten wegen angeblichen Diebstahls von Geschäftsgeheimnissen verklagt, und jetzt hat OpenAI reagiert und behauptet, Apple habe vertrauliche Informationen über einen ehemaligen OpenAI-Mitarbeiter gestohlen. In der von mir eingereichten Gegenklage...",
+    "titleDE": "OpenAI verklagt Apple wegen angeblichen Diebstahls von Geschäftsgeheimnissen"
+  },
+  {
     "title": "AI has helped crack the No. 1 problem in math. What now?",
     "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
     "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
@@ -20,6 +380,16 @@
     "titleDE": "Neue KI-gesteuerte Entdeckung der Chemie weist den Weg zu „außerirdischer Wissenschaft“"
   },
   {
+    "title": "How agents are reshaping software engineering",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "description": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+    "pubDate": "2026-11-30T17:00:00.000Z",
+    "source": "Google AI",
+    "category": "news",
+    "descriptionDE": "Varun Mohan, Leiter von Google Antigravity, erzählt, wie autonome Agenten und Gemini 4 den Software-Engineering-Alltag neu gestalten.",
+    "titleDE": "Wie Agenten die Softwareentwicklung neu gestalten"
+  },
+  {
     "title": "Google backtracks on controversial AI training policy",
     "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
     "description": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
@@ -36,7 +406,7 @@
     "pubDate": "2026-11-30T16:40:30.000Z",
     "source": "MIT Tech Review",
     "category": "trend",
-    "descriptionDE": "MIT Technology Review erklärt: Lassen Sie unsere Autoren die komplexe, chaotische Welt der Wissenschaft und Technologie entwirren, damit Sie besser verstehen, was als nächstes kommt. Mehr aus der Serie können Sie hier lesen. Es wird gemunkelt, dass ein Pionierlabor an einem mathematischen Durchbruch arbeitet, der die Faktorisierung großer Zahlen weit vorantreibt ...",
+    "descriptionDE": "MIT Technology Review erklärt: Lassen Sie unsere Autoren die komplexe, chaotische Welt der Wissenschaft und Technologie entwirren, damit Sie besser verstehen, was als nächstes kommt. Mehr aus der Serie können Sie hier lesen. Es wird gemunkelt, dass ein Grenzlabor an einem mathematischen Durchbruch arbeitet, der die Faktorisierung großer Zahlen weit vorantreibt ...",
     "titleDE": "Hier erfahren Sie, was Sie über die potenzielle Bedrohung der Verschlüsselung durch KI wissen müssen"
   },
   {
@@ -50,66 +420,6 @@
     "titleDE": "Nvidia verschärft die Chipkontrollen mit Neueinstellungen und Tracking-Anforderungen"
   },
   {
-    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-    "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-    "description": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-    "pubDate": "2026-11-30T15:59:45.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Anthropic hat die Vorbereitung seines nächsten Modells um sechs Wochen verschoben, doch Kritiker sagen, dass die Lobbyarbeit des Unternehmens und der durchgesickerte Gesetzesentwurf eine andere Sprache erzählen.",
-    "titleDE": "Anthropic verschiebt sein nächstes KI-Modell, da Amodei Gesetze zur Verlangsamung der Grenzen fordert"
-  },
-  {
-    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-    "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-    "description": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-    "pubDate": "2026-11-30T15:45:19.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Gigabyte sagt, dass angeblich in China gefundene Nvidia AI-Server ursprünglich an einen malaysischen Kunden geliefert wurden.",
-    "titleDE": "Laut Gigabyte aus Taiwan wurden Berichten zufolge Nvidia-Server in China nach Malaysia verschifft"
-  },
-  {
-    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-    "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-    "description": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\"\nThrough these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that include the Associated Press, the BBC, the Australian Broadcasting Corporation, The Atlantic, CNN, Condé Nast, The Globe and Mail, the LA Times, The Washington Post, and the Telegraph. The partnerships also include local publications such as The Arizona Rep …\nRead the full story at The Verge.",
-    "pubDate": "2026-11-30T15:15:41.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Nach Unternehmen wie Meta, Anthropic und OpenAI kündigte Apple heute auch „kommerzielle Partnerschaften“ mit mehreren Nachrichtenverlagen an, mit dem Ziel, die Fähigkeit von Siri AI zu erweitern, mit „genauen, aktuellen Informationen aus dem Internet“ zu reagieren. Durch diese neuen Vereinbarungen können Siri-KI-Antworten in...",
-    "titleDE": "Apple verbessert die Siri-KI-Antworten durch Lizenzverträge mit mehreren Nachrichtenverlagen"
-  },
-  {
-    "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-    "description": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models.\nAmodei says the speed limit would help prevent something called recursive self-improvement, or when an AI model autonomously creates another generation of models \"all without any human intervention and understanding.\" Though Amodei says AI isn't capable of this yet, he proposes forcing AI companies to wait 60 to 90 days …\nRead the full story at The Verge.",
-    "pubDate": "2026-11-30T15:10:04.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Dario Amodei, CEO von Anthropic, fordert erneut eine Verlangsamung der KI-Entwicklung, auch wenn das Unternehmen weiterhin in stetigem Tempo neue Spitzenmodelle auf den Markt bringt. In einem langen Beitrag am Montag stellt Amodei mögliche Gesetze zur Regulierung von Grenz-KI vor, die ein „Geschwindigkeitslimit“ für den Einsatz von KI beinhalten.",
-    "titleDE": "Der CEO von Anthropic fordert immer noch jemanden, der die KI bremst"
-  },
-  {
-    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-    "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-    "description": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-    "pubDate": "2026-11-30T15:05:53.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Während andere KI-Unternehmen wegen der Nutzung von Nachrichteninhalten mit Klagen konfrontiert werden, geht Apple Partnerschaften mit großen Medienmarken und lokalen Verkaufsstellen ein.",
-    "titleDE": "Apple schließt Verträge mit Nachrichtenverlegern ab, um Siri AI nützlicher zu machen"
-  },
-  {
-    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-    "description": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. \nNvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The compliance exec will report to both the CEO and the board of directors, while the other two report to the CEO, who still has questions to answer about everything that's happened so far with his own behavior and the distribution of Nvidia's AI hardware. In the press relea …\nRead the full story at The Verge.",
-    "pubDate": "2026-11-30T15:03:11.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Jensen Huang, CEO von Nvidia, hat Pläne für das Unternehmen angekündigt, die Compliance-, Schulungs- und Betriebsprozesse zu „verbessern“, die verbotenen Ländern den Zugang zu seinen fortschrittlichsten KI-Chips verwehren sollen. Nvidia schafft drei neue Rollen: Chief Compliance Officer, Chief Security Officer …",
-    "titleDE": "Jetzt sagt Jensen Huang, dass Nvidia bei den Exportkontrollen für KI strenger vorgehen wird"
-  },
-  {
     "title": "We're rolling out a new model training control for Search Services History.",
     "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
     "description": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
@@ -118,46 +428,6 @@
     "category": "news",
     "descriptionDE": "Verwalten Sie Ihre Google-Daten mit einer neuen Einstellung, mit der Sie das KI-Training deaktivieren und gleichzeitig Ihren Such-, Karten- und Einkaufsverlauf behalten können. Aktualisieren Sie Ihre.",
     "titleDE": "Wir führen eine neue Modellschulungssteuerung für den Suchdienstverlauf ein."
-  },
-  {
-    "title": "This startup uses AI to predict building and bridge collapses from space",
-    "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-    "description": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
-    "pubDate": "2026-11-30T14:23:06.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Caelus Space nutzt KI und Satellitenbilder, um winzige strukturelle Veränderungen zu erkennen.",
-    "titleDE": "Dieses Startup nutzt KI, um Gebäude- und Brückeneinstürze aus dem Weltraum vorherzusagen"
-  },
-  {
-    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-    "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-    "description": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-    "pubDate": "2026-11-30T14:11:43.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Das acht Monate alte Startup hat unter der Leitung von Coatue eine Serie-A-Finanzierung im Wert von 200 Millionen US-Dollar eingesammelt.",
-    "titleDE": "Das CPU-Startup der nächsten Generation, Nuvacore, erreicht eine Bewertung von 2,2 Milliarden US-Dollar"
-  },
-  {
-    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-    "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-    "description": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-    "pubDate": "2026-11-30T13:47:50.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Laut AWS können die KI-Agenten innerhalb der Tools, Quick genannt, eine aktive Rolle in diesen Tools spielen.",
-    "titleDE": "Amazon führt KI-native Dokumente, Tabellen und Folien ein, um Microsoft und Google herauszufordern"
-  },
-  {
-    "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-    "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-    "description": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, in contrast to what Amazon describes as \"bolted-on experiences\" in legacy apps like Microsoft Word and PowerPoint.\nThe new tools are being added to AWS Quick, Amazon's AI-native workspace for businesses, and provide agent-first architecture, and live data connectivity that enables connected agent …\nRead the full story at The Verge.",
-    "pubDate": "2026-11-30T13:14:30.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Amazon hat in seinem jüngsten Versuch, Microsoft 365 und Google Workspace herauszufordern, eine neue Suite von Office-Apps für Dokumente, Tabellenkalkulationen und Diashows eingeführt. Die am Montag von Amazon Web Services (AWS) angekündigten Tools „Quick Docs“, „Quick Sheets“ und „Quick Slides“ sind speziell dafür konzipiert,...",
-    "titleDE": "Amazon bringt KI-Büro-Apps auf den Markt, um Microsoft und Google herauszufordern"
   },
   {
     "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
@@ -200,6 +470,16 @@
     "titleDE": "Netomi erschließt das Agenten-Web für das Unternehmen"
   },
   {
+    "title": "People must remain in control of the future",
+    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "pubDate": "2026-11-30T00:00:00.000Z",
+    "source": "OpenAI",
+    "category": "news",
+    "descriptionDE": "OpenAI schlägt einen Ausgangspunkt für gemeinsame KI-Sicherheitsstandards vor, um sicherzustellen, dass die Menschen die Kontrolle behalten, wenn die KI leistungsfähiger wird.",
+    "titleDE": "Die Menschen müssen die Kontrolle über die Zukunft behalten"
+  },
+  {
     "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
     "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
     "description": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
@@ -210,216 +490,6 @@
     "titleDE": "Smart Biz iT baut mit dots einen Cyber-Coach für kleine Unternehmen"
   },
   {
-    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-    "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-    "description": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-    "pubDate": "2026-11-29T21:54:57.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Zwei Startups erkunden die nächste Grenze der tragbaren Technologie und bringen Elektronik direkt auf das menschliche Auge und die Haut.",
-    "titleDE": "Von intelligenten Kontaktlinsen bis hin zu intelligenten Bandagen rückt die Technologie immer näher an den menschlichen Körper heran"
-  },
-  {
-    "title": "Jensen Huang scheduled to testify before Congress this week",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-    "description": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. \nOn Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session. He is expected to face intense questioning bout his relationship with Alice Huang, a suspected Chinese spy, and the company's sale of chips to intermediaries who may have been smuggling them to China. On Thursday, Huang will then have to face the Sen …\nRead the full story at The Verge.",
-    "pubDate": "2026-11-29T21:43:48.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Nvidias immer mal wieder wechselnder CEO soll diese Woche vor beiden Kammern des Kongresses aussagen. Tim Teter, General Counsel von Nvidia, wird am Mittwoch in einer nichtöffentlichen Sitzung auch von Mitgliedern ausgewählter Ausschüsse des Repräsentantenhauses befragt. Am Dienstag trafen sich Mitglieder von drei verschiedenen Ausschüssen des Repräsentantenhauses, darunter...",
-    "titleDE": "Jensen Huang soll diese Woche vor dem Kongress aussagen"
-  },
-  {
-    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-    "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-    "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-    "pubDate": "2026-11-29T21:29:31.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Ein Hedgefonds-Manager war so besessen davon, sein Streben nach Romantik zu optimieren, dass er seine Dates heimlich aufzeichnete.",
-    "titleDE": "Was auch immer Sie mit KI machen, verwenden Sie sie nicht, um heimlich Ihre Daten aufzuzeichnen"
-  },
-  {
-    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-    "description": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-    "pubDate": "2026-11-29T15:36:00.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Mit der Unterstützung von Accel und Salesforce Ventures hatte Rocket nach eigenen Angaben nur noch wenige Monate Zeit, um loszulegen, nachdem Investoren eine geplante Finanzierungsrunde abgesagt hatten.",
-    "titleDE": "Rocket, ein indischer Rivale von Lovable und Replit, wird geschlossen"
-  },
-  {
-    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-    "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-    "pubDate": "2026-11-28T20:45:00.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Anthropic hat versucht, den Vorwürfen entgegenzutreten, dass der Chatbot Claude des Unternehmens bestimmte Arten von Arbeit sabotiert.",
-    "titleDE": "Anthropic bestreitet, dass Claude „zur Sabotagearbeit ausgebildet“ sei"
-  },
-  {
-    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-    "description": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading:\nDrag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate.\nAnd:\nMove this slider to make background objects appear closer or farther away.\nThe Photo Assistant's move and erase settings also say you can \"change the angle and perspective of y …\nRead the full story at The Verge.",
-    "pubDate": "2026-11-28T18:54:58.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Android Authority hat in der Betaversion von One UI 9.5 Code gefunden, der sich auf eine Funktion namens „Recompose“ bezieht, mit der Sie möglicherweise den Winkel eines Fotos ändern können, nachdem Sie es aufgenommen haben. Der Code ist Teil der Photo Editor-App von Samsung und baut auf dem vorhandenen Move-Tool auf. Benutzer können zwischen „Verschieben“ und „Neu“ wechseln.",
-    "titleDE": "Samsung testet eine Funktion, die den Blickwinkel bereits aufgenommener Fotos ändert"
-  },
-  {
-    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-    "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-    "pubDate": "2026-11-28T17:46:47.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Nachdem Apple OpenAI diesen Sommer verklagt hatte, schlug OpenAI mit einer eigenen Gegenklage zurück.",
-    "titleDE": "OpenAIs neue Gegenklage wirft Apple vor, „Anbieter rechtswidrig unter Druck zu setzen“"
-  },
-  {
-    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-    "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-    "pubDate": "2026-11-28T14:00:00.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Sakana AI zielt darauf ab, Japans industrielle Wettbewerbsfähigkeit mit selbst entwickelten KI-Modellen zu stärken.",
-    "titleDE": "Der CEO von Sakana AI sagt, dass es bei seinen selbst entwickelten Modellen um mehr geht als nur um die nationale Sicherheit Japans"
-  },
-  {
-    "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-    "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-    "description": "Widgets, your way. | Photo: Allison Johnson / The Verge\t\n\nAside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus.\nWhat I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and select my stop will slow me down enough to miss a bus. I need glanceable information, and I hoped that Android's vibe-coded widget feature could help me out here. It hasn't, to my disappointment, but I still had a good time cooking up other widgets.\nGoogle announced the ability to create custom widgets using AI back at I/O in the spring. It's called Create My Widget, and it's pa …\nRead the full story at The Verge.",
-    "pubDate": "2026-11-27T14:00:00.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Widgets, ganz nach Ihrem Geschmack. | Foto: Allison Johnson / The Verge Abgesehen davon, dass ich mich um meinen Kalender kümmere, möchte ich, dass KI eines tut: Mir sagen, wenn ich den Bus verpasse. Was ich brauche, ist ein Widget. Es muss mir in Echtzeit Ankünfte an der Bushaltestelle in der Nähe meines Hauses mitteilen. Ich tippe auf dem Bildschirm meines Telefons herum, um …",
-    "titleDE": "Die DIY-Widgets von Android machen Vibe-Coding zum Spaß"
-  },
-  {
-    "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-    "link": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-    "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world’s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.…",
-    "pubDate": "2026-11-27T13:00:00.000Z",
-    "source": "MIT Tech Review",
-    "category": "trend",
-    "descriptionDE": "Dies ist die heutige Ausgabe von The Download, unserem Wochentags-Newsletter, der täglich einen Überblick über die aktuellen Entwicklungen in der Welt der Technologie bietet. Unser Wettbewerb „Innovatoren unter 35 2027“ ist jetzt eröffnet. Jedes Jahr ehrt MIT Technology Review 35 der weltweit klügsten jungen Wissenschaftler, Unternehmer und Innovatoren.",
-    "titleDE": "Der Download: Nominierungen für Innovatoren unter 35 sind offen und ein bionisches Fenster in den Geist"
-  },
-  {
-    "title": "Our 2027 Innovators Under 35 competition is now open",
-    "link": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-    "description": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.  We’re on the hunt for researchers and founders who are engineering solutions to some of…",
-    "pubDate": "2026-11-27T10:48:47.000Z",
-    "source": "MIT Tech Review",
-    "category": "trend",
-    "descriptionDE": "Jedes Jahr wählen die Redakteure von MIT Technology Review 35 der weltweit besten jungen Wissenschaftler, Unternehmer und Erfinder aus, um sie als unsere neueste Klasse von Innovatoren unter 35 Jahren auszuzeichnen. Und ab heute ist unser Wettbewerb 2027 offiziell für Nominierungen geöffnet. Wir sind auf der Suche nach Forschern und Gründern...",
-    "titleDE": "Unser Wettbewerb „Innovatoren unter 35 2027“ ist jetzt eröffnet"
-  },
-  {
-    "title": "How cutting-edge prosthetics can help probe the human mind",
-    "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-    "description": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s also taking…",
-    "pubDate": "2026-11-27T10:00:00.000Z",
-    "source": "MIT Tech Review",
-    "category": "trend",
-    "descriptionDE": "In den letzten Wochen habe ich mit Alexander (Avi) Davidson gesprochen. Es gibt viele bemerkenswerte Dinge an Avi. Als Teenager erlitt er eine schreckliche Verletzung, die ihn gelähmt und ohne linke Hand zurückließ. Heute nutzt er seine eigene Erfahrung als Leitfaden für seine Praxis als Traumatherapeut. Er ist ...",
-    "titleDE": "Wie modernste Prothesen dabei helfen können, den menschlichen Geist zu erforschen"
-  },
-  {
-    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-    "description": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-    "pubDate": "2026-11-26T20:03:54.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Nvidia hat seinen Produktionspartnern mitgeteilt, dass sie Serverlieferungen nach Malaysia, Singapur, Thailand und Indonesien aussetzen sollen, da die USA ihre Bemühungen verstärken, KI-Chips aus China fernzuhalten.",
-    "titleDE": "Nvidia legt eine Pause bei Chiplieferungen nach Südostasien ein"
-  },
-  {
-    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-    "description": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-    "pubDate": "2026-11-26T16:00:00.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Am selben Tag, an dem Anthropic auf den öffentlichen Markt kam, wurde ein akribisch menschliches Videospiel zu einer der erfolgreichsten Unterhaltungsveröffentlichungen aller Zeiten.",
-    "titleDE": "Grand Theft Auto VI beweist, warum Effizienz keine Tugend ist"
-  },
-  {
-    "title": "The Download: Better bionic hands and AI’s natural-gas boom",
-    "link": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-    "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest…",
-    "pubDate": "2026-11-26T13:10:00.000Z",
-    "source": "MIT Tech Review",
-    "category": "trend",
-    "descriptionDE": "Dies ist die heutige Ausgabe von The Download, unserem Wochentags-Newsletter, der täglich einen Überblick über die aktuellen Entwicklungen in der Welt der Technologie bietet. Die nächste Generation bionischer Hände ist da – und sie können spüren, wie Avi Davidson als Teenager seine linke Hand verlor. Seitdem hat er einige Prothesen durchlaufen. Aber...",
-    "titleDE": "Der Download: Bessere bionische Hände und der Erdgasboom der KI"
-  },
-  {
-    "title": "The next generation of bionic hands is here—and they can feel",
-    "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-    "description": "Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is different—it’s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For the first time in years, he can use his left limb to handle delicate objects…",
-    "pubDate": "2026-11-26T09:59:00.000Z",
-    "source": "MIT Tech Review",
-    "category": "trend",
-    "descriptionDE": "Avi Davidson verlor als Teenager seine linke Hand. Seitdem hat er einige Prothesen durchlaufen. Aber seine neueste Version ist anders – sie ist mit Nerven im oberen Teil seines Unterarms verbunden und ermöglicht es ihm, Druck zu spüren. Zum ersten Mal seit Jahren kann er seine linke Extremität zum Hantieren mit empfindlichen Gegenständen nutzen …",
-    "titleDE": "Die nächste Generation bionischer Hände ist da – und sie können fühlen"
-  },
-  {
-    "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-    "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-    "description": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - more than 2.1 million of them registered to minors - with no safeguards for the people whose conversations are being sold.\"\nIn October, Character.AI filed for bankruptcy following years of scandals and legal challenges, including from Disney. Disney ended up buying some of the company's assets and hiring its CEO, K …\nRead the full story at The Verge.",
-    "pubDate": "2026-11-26T09:54:40.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Eine Koalition aus 42 Generalstaatsanwälten versucht zu verhindern, dass Character.AI im Rahmen des Insolvenzverfahrens nach Kapitel 11 Benutzerdaten verkauft. In einer Flut nahezu identischer Pressemitteilungen werfen die verschiedenen AGs dem Unternehmen vor, „die privaten Chatverläufe von mehr …“ versteigern zu wollen.",
-    "titleDE": "42 staatliche AGs versuchen, Character.AI daran zu hindern, Benutzerchats zu verkaufen"
-  },
-  {
-    "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-    "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-    "description": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-    "pubDate": "2026-11-25T22:44:32.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Die Ratingagentur könnte die Kreditwürdigkeit von Nvidia auf AA-, die vierthöchste Bewertung, senken.",
-    "titleDE": "S&P erwägt eine Herabstufung der Nvidia-Kreditwürdigkeit aus Gründen der Unternehmensführung und des „Schlüsselmann“-Risikos"
-  },
-  {
-    "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-    "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-    "description": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come to market.\nFirst spotted by Patentlyze, the patent - which was filed last May and published last week - describes how My Channel would use a person's demographic data and viewing history to create its own prompts that would then be fed into an LLM to help generate AI videos tailored to that …\nRead the full story at The Verge.",
-    "pubDate": "2026-11-25T21:51:26.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Letztes Jahr hat Google ein Patent für ein System namens „My Channel“ angemeldet, das darauf ausgelegt ist, Feeds mit personalisierten, KI-generierten Videos und Werbung auf der Grundlage von Informationen zu erstellen, die dem Unternehmen über seine Nutzer bekannt sind. Das Patent wurde abgelehnt, aber leider könnte Google Berufung einlegen oder erneut einreichen ...",
-    "titleDE": "Googles Patent für benutzerdefinierte KI-Video-Feeds zeichnet ein düsteres Bild der Zukunft der Unterhaltung"
-  },
-  {
-    "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-    "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-    "description": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-    "pubDate": "2026-11-25T20:03:27.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "OpenAI wird einen einzigen Nutzungsmesser für ChatGPT einführen, da es die Chat- und Arbeitserfahrungen kombiniert.",
-    "titleDE": "Laut OpenAI stoßen starke ChatGPT-Benutzer möglicherweise früher an ihre Grenzen, da Chat und Arbeit zusammengeführt werden"
-  },
-  {
-    "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-    "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-    "description": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-    "pubDate": "2026-11-25T19:54:57.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Die meisten Verhaltenskodizes dienen als Spiegelbild der Unternehmenskultur. Im Fall von Nvidia könnte das Konsequenzen haben.",
-    "titleDE": "Jensen Huang hat den Verhaltenskodex von Nvidia gebrochen, und seine Mitarbeiter werden ihn vielleicht nicht vergessen"
-  },
-  {
     "title": "Backblaze explains why it's sharing customer information with advertisers",
     "link": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
     "description": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
@@ -428,95 +498,5 @@
     "category": "news",
     "descriptionDE": "Backblaze teilt Ars mit, dass es die Backup- und Speicherdateien der Benutzer nicht mit Werbetreibenden teilen wird.",
     "titleDE": "Backblaze erklärt, warum es Kundeninformationen an Werbetreibende weitergibt"
-  },
-  {
-    "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-    "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-    "description": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, this is the first approval the agency has granted for a full \"constellation\" of AI satellites.\nThe FCC's approval requires SpaceX to deploy at least one satellite by 2033, and meet the 1 million satellite milestone by 2040. The FCC also deferred SpaceX's request to dispose of satellites located above 600km in space \"graveyard\" orbits, rather than  …\nRead the full story at The Verge.",
-    "pubDate": "2026-11-25T17:44:51.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "In einer Ankündigung vom Mittwoch erklärte die FCC, sie habe SpaceX autorisiert, im Rahmen der „Starmind“-Initiative des Elon Musk-eigenen Unternehmens bis zu 1 Million mit KI-Chips ausgestattete Satelliten einzusetzen. Da mehrere andere, darunter Google und Blue Origin, ebenfalls die Idee verfolgen, KI-Rechenzentren im Weltraum zu errichten, ...",
-    "titleDE": "Die FCC stimmt dem Plan von SpaceX zu, bis zu 1 Million Rechenzentrumssatelliten ins All zu schicken"
-  },
-  {
-    "title": "How Gemini is changing the game for Golden State's organization and fans.",
-    "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-    "description": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-    "pubDate": "2026-11-24T16:00:00.000Z",
-    "source": "Google AI",
-    "category": "news",
-    "descriptionDE": "Google Gemini arbeitet mit Golden State zusammen, um Fanerlebnisse und Geschäftsabläufe für die Warriors, Valkyries und das Chase Center zu ermöglichen. Sehen Sie sich die Nachrichten an.",
-    "titleDE": "Wie Gemini das Spiel für die Organisation und die Fans von Golden State verändert."
-  },
-  {
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "description": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-    "pubDate": "2026-11-24T13:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "GPT-6-Modelle entwerfen Proteinstrukturen und -sequenzen mithilfe von Argumentation und Code. Labortests ergaben Hinweise auf eine Bindung über fünf Ziele hinweg.",
-    "titleDE": "GPT-6-Modelle demonstrieren intrinsische Fähigkeiten zum Proteindesign"
-  },
-  {
-    "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-    "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-    "description": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-    "pubDate": "2026-11-24T12:30:05.000Z",
-    "source": "Ars Technica",
-    "category": "news",
-    "descriptionDE": "Das Cairn AI-Framework erweist sich als Segen für Verteidiger und Angreifer.",
-    "titleDE": "Laut Amazon haben die KI-Agenten von Hackern 0-Day mit wenig menschlichem Zutun gefunden und ausgenutzt"
-  },
-  {
-    "title": "Searching for distant planets with Astra",
-    "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "description": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-    "pubDate": "2026-11-24T11:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "Sehen Sie, wie zwei Amateurastronomen Codex und Astra nutzten, um potenzielle Exoplaneten in öffentlichen Daten der NASA-Weltraumteleskope Kepler und TESS zu finden.",
-    "titleDE": "Mit Astra auf der Suche nach fernen Planeten"
-  },
-  {
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "link": "https://openai.com/business/customer-stories/ifood",
-    "description": "",
-    "pubDate": "2026-11-24T00:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "",
-    "titleDE": "Wie iFood Coding-Agents über 15.000 Repositories skaliert"
-  },
-  {
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "description": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-    "pubDate": "2026-11-24T00:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "ChatGPT- und Codex-Integrationen helfen den Benutzern von Clay dabei, Angebote zu recherchieren und Daten in Markteinführungsspiele umzuwandeln, wobei GPT-6-Modelle die Argumentation übernehmen.",
-    "titleDE": "Clay hilft Vertriebsteams mit Codex und ChatGPT zum Erfolg"
-  },
-  {
-    "title": "How Intentful uses dots to make more time for growth",
-    "link": "https://openai.com/business/customer-stories/intentful-dots",
-    "description": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-    "pubDate": "2026-11-24T00:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "Dot Aria von Marina Petrova hilft bei der Recherche von Websites und der Erstellung von Vorschlägen, während sie proaktiv Nachrichten markiert und Probleme löst.",
-    "titleDE": "How Intentful nutzt Punkte, um mehr Zeit für Wachstum zu gewinnen"
-  },
-  {
-    "title": "OpenAI and Cisco introduce Shirudo",
-    "link": "https://openai.com/index/introducing-shirudo",
-    "description": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-    "pubDate": "2026-11-23T21:20:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "OpenAI und Cisco stellen Shirudo vor, eine Open-Source-Laufzeitumgebung für Linux. Es hilft Teams, laufende Systeme zu schützen, während sie Patches bereitstellen.",
-    "titleDE": "OpenAI und Cisco stellen Shirudo vor"
   }
 ]
