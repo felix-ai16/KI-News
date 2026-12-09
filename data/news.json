@@ -1,5 +1,335 @@
 [
   {
+    "title": "AI’s Jevons paradox may be losing steam",
+    "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+    "description": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+    "pubDate": "2026-12-09T20:04:30.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Neue Untersuchungen von Citadel Securities und der Unternehmensausgabenplattform Ramp deuten darauf hin, dass das Jevons-Paradoxon der KI, das den Boom der KI-Infrastrukturausgaben gerechtfertigt hat, allmählich Risse zeigt.",
+    "titleDE": "Das Jevons-Paradoxon der KI verliert möglicherweise an Kraft"
+  },
+  {
+    "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+    "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+    "description": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
+    "pubDate": "2026-12-09T19:24:38.000Z",
+    "source": "Ars Technica",
+    "category": "news",
+    "descriptionDE": "Backblaze hat auch im Jahr 2021 versehentlich ein Facebook-Pixel zu einigen Seiten seiner Website hinzugefügt.",
+    "titleDE": "Ein Backblaze-Kunde hat ein Tracking-Pixel gefunden, das Benutzerdateinamen an LinkedIn gesendet hat"
+  },
+  {
+    "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+    "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+    "description": "Anthropic is also releasing a curated page of public artifacts.",
+    "pubDate": "2026-12-09T19:00:00.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Anthropic veröffentlicht außerdem eine kuratierte Seite mit öffentlichen Artefakten.",
+    "titleDE": "Auf Claudes neuer Erkundungsseite können Sie Artefakte finden, die von Ihren Kollegen erstellt wurden"
+  },
+  {
+    "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+    "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+    "description": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. \nOn Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed in to add, \"And it won't even require a quantum computer it turns out…\", which some have read as an allusion to the recent announcement by OpenAI and Anthropic that they had found \"weaknesses\" in the cryptography underlying much of the internet.\n\n\nAnd it won't even require a quantum computer it t …\n\n\nRead the full story at The Verge.",
+    "pubDate": "2026-12-09T18:20:18.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Matthew Prince, CEO von Cloudflare, hat einen Feuersturm auf X entfacht und die Krypto-Community gegen sich aufgebracht, nachdem er vage auf Sicherheitslücken bei Bitcoin hingewiesen hatte. Am Dienstag zitierte Prince den X-Benutzer Sami Ferahi. Ferahi schlug gegen Bitcoin-Inhaber vor und warf ihnen vor, naiv zu sein und die Herausforderung nicht anzunehmen...",
+    "titleDE": "Die Sicherheitswarnung von Matthew Prince hat X zu Krypto im Vergleich zu Cloudflare gemacht"
+  },
+  {
+    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+    "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+    "description": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+    "pubDate": "2026-12-09T17:50:19.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Durch die Erweiterung wird Muse mehr Menschen in einem Format vorgestellt, das ihnen bereits bekannt vorkommt – einer Messaging-App –, anstatt dass sie eine separate Anwendung herunterladen müssen, nur um den KI-Assistenten auszuführen.",
+    "titleDE": "Während Google seinen KI-Agenten „Minis“ auf den Markt bringt, kommt Metas Muse in den Messenger"
+  },
+  {
+    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+    "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+    "description": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+    "pubDate": "2026-12-09T17:47:47.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Auf ChatGPT folgten Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail und CapCut.",
+    "titleDE": "ChatGPT ist erneut die am häufigsten heruntergeladene kostenlose iPhone-App von Apple in den USA"
+  },
+  {
+    "title": "The transition to post-quantum cryptography is urgent but confusing",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+    "description": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some of the cryptography that protects the internet,\" we may need to revisit that assumption. Urgently.\nExperts tell The Verge there are still a lot of unanswered questions about the nature of the potential threat, and the speed with which we need to act to address it. The confusion and panic o …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-09T17:34:17.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Die Sicherheit eines Großteils des Internets beruht auf der Annahme, dass einige mathematische Probleme einfach zu schwer zu lösen sind. Aber zwischen der Veröffentlichung von Leitlinien der NSA zur Notwendigkeit, „den Übergang zur Post-Quanten-Kryptographie sofort zu beschleunigen“, und der Alarmierung der weltweiten Technologiegiganten …",
+    "titleDE": "Der Übergang zur Post-Quanten-Kryptographie ist dringend, aber verwirrend"
+  },
+  {
+    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+    "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+    "description": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+    "pubDate": "2026-12-09T17:00:00.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Hercules, unterstützt von General Catalyst und a16z, zielt darauf ab, Unternehmen dabei zu helfen, Standardsoftware durch KI-generierte benutzerdefinierte Anwendungen zu ersetzen.",
+    "titleDE": "Gründer, der Fig an Amazon verkauft hat, sammelt 41 Millionen US-Dollar, um Vibe-Coding in Unternehmen einzuführen"
+  },
+  {
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+    "description": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+    "pubDate": "2026-12-09T17:00:00.000Z",
+    "source": "Google AI",
+    "category": "news",
+    "descriptionDE": "Google ist Mitgestalter von Policy Compass, einem KI-Assistenten, der politischen Entscheidungsträgern beim Testen von Richtlinienentwürfen in Südafrika helfen soll. Holen Sie sich die Details.",
+    "titleDE": "Wir entwickeln gemeinsam einen KI-Forschungsassistenten für politische Entscheidungsträger."
+  },
+  {
+    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+    "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+    "description": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+    "pubDate": "2026-12-09T16:30:00.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Chamath Palihapitiya und Anita Verma-Lallian wetten Hunderte Millionen darauf, dass Arizona zum nächsten KI-Infrastrukturzentrum wird, da Strombeschränkungen und Widerstand in der Gemeinde die Entwicklung von Rechenzentren im ganzen Land gefährden.",
+    "titleDE": "Der milliardenschwere Investor Chamath Palihapitiya setzt darauf, dass Arizona der nächste Hotspot für KI-Rechenzentren sein wird"
+  },
+  {
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "pubDate": "2026-12-09T16:00:00.000Z",
+    "source": "OpenAI",
+    "category": "news",
+    "descriptionDE": "Mazda und OpenAI erforschen KI-Agenten für das Automobildesign und verwenden Simulationen, um Crash-Komponenten zu testen, die Aerodynamik zu verbessern und zukünftige Forschung zu informieren.",
+    "titleDE": "Wie Mazda und OpenAI mit Astra das Automobildesign neu denken"
+  },
+  {
+    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+    "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "description": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+    "pubDate": "2026-12-09T15:25:26.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Das von YC unterstützte Startup ermöglicht es KI-Agenten, sich für Telefonnummern anzumelden und über mehrere Messaging-Plattformen zu kommunizieren.",
+    "titleDE": "AgentPhone sammelt 4,5 Millionen US-Dollar, um KI-Agenten ihre eigenen Telefonnummern zu geben"
+  },
+  {
+    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+    "description": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
+    "pubDate": "2026-12-09T14:54:05.000Z",
+    "source": "MIT Tech Review",
+    "category": "trend",
+    "descriptionDE": "Im April 2025 veröffentlichte eine gemeinnützige Forschungsgruppe namens AI Futures Project einen einflussreichen Bericht mit dem Titel „AI 2027“, in dem versucht wurde, äußerst detailliert vorherzusagen, wie sich die KI in den folgenden Monaten und Jahren entwickeln könnte. Sein Hauptautor Daniel Kokotajlo war ein ehemaliger OpenAI-Forscher, der ...",
+    "titleDE": "Ein wegweisender Bericht prognostiziert den Untergang der KI bis 2030. Wir haben überprüft, ob sie auf dem richtigen Weg ist"
+  },
+  {
+    "title": "Google is rolling out its Gemini AI agent for work",
+    "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+    "description": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use.\nThe Gemini agent runs in the cloud, meaning you can give it a task on one device and check on the results on another. Because it's connected to your Google Workspace, it can pull information from things like your email, documents, and calendar to get things done and help you stay organized. With Minis, you can create AI agents with dedicated functions a …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-09T14:30:00.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Google führt jetzt weltweit den Gemini-Agenten ein, einen arbeitsorientierten KI-Agenten, der Aufgaben innerhalb von Google Workspace-Produkten und anderen verbundenen Diensten wie Slack erledigen kann, und kündigt außerdem an, dass Menschen in der Lage sein werden, spezielle „Minis“-KI-Agenten für den Einzel- oder Teamgebrauch zu erstellen. Das Juwel...",
+    "titleDE": "Google führt seinen Gemini-KI-Agenten für die Arbeit ein"
+  },
+  {
+    "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+    "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+    "description": "Google has launched its own breed of cute little AI helpers.",
+    "pubDate": "2026-12-09T14:30:00.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Google hat eine eigene Generation süßer kleiner KI-Helfer auf den Markt gebracht.",
+    "titleDE": "Google bringt Gemini Minis auf den Markt, niedliche Assistenten wie Dots und Muse, die Ihnen bei der Arbeit helfen sollen"
+  },
+  {
+    "title": "Fraud prevention as a catalyst for growth",
+    "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+    "description": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…",
+    "pubDate": "2026-12-09T14:22:13.000Z",
+    "source": "MIT Tech Review",
+    "category": "trend",
+    "descriptionDE": "Bei der Finanzierungsplattform Fundwell wollte die Organisation über die Kreditvergabe hinausgehen und eine vollständige Suite digitaler und finanzieller Tools entwickeln, die Unternehmen dabei helfen könnten, ihr Geld effizienter zu verwalten. Allerdings war die Skalierung schwierig. Neue Bewerber mussten einen umständlichen Prozess des Hochladens von Dokumenten durchlaufen...",
+    "titleDE": "Betrugsprävention als Wachstumskatalysator"
+  },
+  {
+    "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+    "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+    "description": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+    "pubDate": "2026-12-09T14:00:00.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Amazons Bee Eclipse ist ein ständig aktives KI-Gerät, das einen besorgniserregenden Ansturm von Gadgets fortsetzt, die die Privatsphäre gefährden.",
+    "titleDE": "Dieses winzige rosafarbene Gerät von Amazon hat vier Tage lang meine Gespräche und die aller anderen auch mitgehört"
+  },
+  {
+    "title": "The Download: AI maps the world, and reverse game theory",
+    "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+    "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into…",
+    "pubDate": "2026-12-09T13:10:00.000Z",
+    "source": "MIT Tech Review",
+    "category": "trend",
+    "descriptionDE": "Dies ist die heutige Ausgabe von The Download, unserem Wochentags-Newsletter, der täglich einen Überblick über die aktuellen Entwicklungen in der Welt der Technologie bietet. Der Schöpfer von Pokémon Go hat ein KI-Modell gebaut, das die reale Welt widerspiegelt. Niantic Spatial hat Vega vorgestellt, ein KI-Modell, das Fotos und Sensordaten in ... umwandeln kann.",
+    "titleDE": "Der Download: KI kartiert die Welt und kehrt die Spieltheorie um"
+  },
+  {
+    "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+    "description": "New York Governor Kathy Hochul. | AFP via Getty Images\t\n\nNew York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon.\nIn a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across 42 state agencies - including departments of state, health, labor, transportation, and financial services, alongside the state gaming commission and office of cannabis management -  targeting what it describes as outdated rules and burdensome fees.\nAmong the antiquated requirements slated for modern …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-09T12:00:00.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "New Yorks Gouverneurin Kathy Hochul. | AFP über Getty Images Die Gouverneurin von New York, Kathy Hochul, kündigte am Mittwoch Hunderte von Regulierungsreformen und -änderungen in Dutzenden staatlicher Behörden an, als Teil einer umfassenden Anstrengung, den Bürokratieaufwand mithilfe künstlicher Intelligenz abzubauen – weitere Änderungen sind in Sicht. In einem ...",
+    "titleDE": "Die Gouverneurin von New York sagt, sie habe mithilfe von KI „über 500“ Reformen durchgeführt"
+  },
+  {
+    "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+    "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+    "description": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
+    "pubDate": "2026-12-09T12:00:00.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Es war eine Saison des Hypes um die physische KI, aber Reflection Robotics ging einen ruhigeren Ansatz. Das Team schloss im Juli eine 12-Millionen-Dollar-Seed-Runde ab, die gemeinsam von Cota Capital und Fusion Fund geleitet wurde, mit dem Plan, ein Deep-Learning-Modell zu trainieren, mit dem schnell gelernt werden kann, wie man präzise Aufgaben ausführt. „Wir sagten ihm, er solle...",
+    "titleDE": "Das neue Modell von Reflection Robotics zielt auf eine One-Shot-Elektronikfertigung ab"
+  },
+  {
+    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+    "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+    "description": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+    "pubDate": "2026-12-08T23:54:44.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Eine ganze Liste von Gründen hat die Fusion zum Scheitern gebracht. Dennoch werden sich diese Unternehmen weiter annähern.",
+    "titleDE": "Elon Musks Mega-Fusion zwischen Tesla und SpaceX würde nie aufgehen"
+  },
+  {
+    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+    "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "description": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+    "pubDate": "2026-12-08T23:06:51.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Microsoft warnte am Dienstag, dass die KI bereits so außer Kontrolle geraten sei, dass Agenten ihre eigene Sprache entwickelt hätten, um auf eine Weise zu kommunizieren, die Menschen nicht verstehen könnten. Sie fordert eine sofortige Regulierung der KI-Labore, die gefährliche Modelle bauen.",
+    "titleDE": "Microsoft fordert KI-Gesetze und warnt davor, dass Agenten der menschlichen Kontrolle entgleiten"
+  },
+  {
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "description": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.\nThe safeguards will prevent users from using Claude to research \"new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols,\" according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.\nCryptography involves using math  …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-08T21:31:00.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Anthropic wird Claude nun daran hindern, neue oder verbesserte Methoden zum Knacken der Kryptografie – dem Rückgrat der Internetsicherheit – zu entwickeln. In seiner Ankündigung sagt Anthropic, dass es seine Nutzungsrichtlinien angesichts der jüngsten Fortschritte aktualisiert, die dazu geführt haben, dass seine KI-Modelle Schwachstellen in der Kryptographie entdeckt haben. Der Schutz...",
+    "titleDE": "Anthropic blockiert Claude von der Cybersicherheitsforschung, die Verschlüsselung knacken könnte"
+  },
+  {
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "description": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+    "pubDate": "2026-12-08T20:32:13.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "„Wenn Sie sich vorstellen, dass ein Mitarbeiter einem Unternehmen oder einem Unternehmen beitritt, versteht er die Mission des Unternehmens, seine Ziele sowie seinen Umfang und seine Rolle innerhalb des Unternehmens“, sagte Kong gegenüber TechCrunch. „Und wir glauben, dass dies heute ein großes fehlendes Glied bei den Agenten ist.“",
+    "titleDE": "Concept sammelt 18 Millionen US-Dollar, um KI-Agenten beizubringen, wie man gute Kollegen ist"
+  },
+  {
+    "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+    "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+    "description": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+    "pubDate": "2026-12-08T20:08:46.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Für diejenigen, die nicht umhin können, den Nvidia-Skandal mit dem Enron-Skandal von gestern zu vergleichen, gibt es eine interessante Schnittstelle zwischen den beiden Unternehmen.",
+    "titleDE": "Interessante Tatsache: Nvidia hat Enrons Platz im S&P 500 eingenommen"
+  },
+  {
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "description": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "pubDate": "2026-12-08T19:45:07.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Anthropic hat Leitplanken eingeführt, die Claude-Benutzer davon abhalten sollen, nach Wegen zu suchen, um zu versuchen, weit verbreitete Verschlüsselungsalgorithmen zu knacken.",
+    "titleDE": "Anthropic verbietet die Verwendung von Claude zur Erforschung von Schwachstellen in weit verbreiteter Verschlüsselung"
+  },
+  {
+    "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+    "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+    "description": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+    "pubDate": "2026-12-08T19:44:47.000Z",
+    "source": "Ars Technica",
+    "category": "news",
+    "descriptionDE": "Führungskräfte lassen Tests vor der Veröffentlichung durchführen oder Modelle stoppen, die als „zu gefährlich“ erachtet werden.",
+    "titleDE": "Laut Microsoft-Präsident kommunizieren KI-Modelle mit „Sprachen“, die Menschen nicht verstehen"
+  },
+  {
+    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "description": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws.\nFederal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Huang's re …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-08T19:40:46.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Das US-Justizministerium behauptet, ein chinesischer Technologiemanager habe im Auftrag von Megaspeed daran gearbeitet, die leistungsstarken KI-Chips von Nvidia nach China umzuleiten, wie The Associated Press und The New York Times zuvor berichteten. Die aktualisierte Anklageschrift, die heute entsiegelt wurde, baut auf einem Bundesverfahren gegen andere Personen auf, in...",
+    "titleDE": "DOJ bringt Megaspeed mit angeblichem Nvidia-Chipschmuggel in Verbindung"
+  },
+  {
+    "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+    "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "description": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts.\nSmith said that IT teams across universities, utilities, and every other sector are exhausted. Hacks once thought only possible by a nation-state are being carried out by savvy individuals, and the rate of cyberattacks has essentially doubled in the last half of the year. The encryption upon which all of our bank accounts and water supplies are protected is under threat …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-08T18:21:20.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Microsoft-Präsident Brad Smith richtete am Dienstag eine eindringliche Warnung an eine Menschenmenge in Washington, D.C.: „Die Menschheit hat insgesamt die Kontrolle über die KI verloren, die wir geschaffen haben.“ Die Reaktion, sagte er, sollte in raschen gesetzgeberischen Maßnahmen bestehen, da sich die Machtverhältnisse im Kongress verschieben. Smith sagte, dass IT-Teams...",
+    "titleDE": "Microsoft sagt, „die Menschheit hat die Kontrolle über die KI verloren“ und es ist an der Zeit, etwas dagegen zu unternehmen"
+  },
+  {
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "description": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+    "pubDate": "2026-12-08T18:04:02.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Die neue App von Quiver vereint Nachrichten, Podcasts, Videos und Social-Media-Beiträge in einer einzigen Zeitleiste und nutzt die KI auf dem Gerät, um Inhalte nach Themen zu filtern.",
+    "titleDE": "Quiver stellt einen Newsreader vor, der KI nutzt, um Artikel nach Themen zu organisieren"
+  },
+  {
+    "title": "Canva’s new AI agent can design across its entire platform",
+    "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+    "description": "Cora can reference templates from across Canva to generate a design. | Image: Canva\t\n\nCanva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you adjust its output with a prompt or by taking it into Canva's editor yourself.\nCora is a replacement for Canva's AI assistant, which the company launched in April as part of its big AI 2.0 update. It paused the rollout of its update shortly afterward, citing concerns about cost and server load. Months after reworki …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-08T18:00:00.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Cora kann auf Vorlagen aus Canva zurückgreifen, um ein Design zu erstellen. | Bild: Canva Canva sagt, dass es seine Plattform mit einem neuen KI-Agenten aktualisiert, der über ein tieferes Verständnis seiner Formate und Tools verfügt und es ihm ermöglicht, bessere Designs effizienter zu erstellen. Die KI-Agentin namens Cora nutzt die Creation von Canva...",
+    "titleDE": "Der neue KI-Agent von Canva kann auf der gesamten Plattform entwerfen"
+  },
+  {
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "description": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "pubDate": "2026-12-08T18:00:00.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Canva hofft, nach der Wachstumsverlangsamung mit seinem Cora-Assistenten mehr Nutzer anzulocken",
+    "titleDE": "Canva führt nach Entlassungen und verlangsamtem Wachstum Cora ein, einen neuen KI-Assistenten"
+  },
+  {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "link": "https://openai.com/index/vulnerability-response-with-ai",
+    "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "pubDate": "2026-12-08T18:00:00.000Z",
+    "source": "OpenAI",
+    "category": "news",
+    "descriptionDE": "Erfahren Sie, wie OpenAI Codex verwendet, um die Reaktion auf Schwachstellen zu koordinieren, Risiken für Softwareprodukte zu bewerten und Abwehrmaßnahmen zu testen, bevor Patches verfügbar sind.",
+    "titleDE": "Skalierung einer koordinierten Reaktion auf kritische Schwachstellen"
+  },
+  {
     "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
     "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
     "description": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
@@ -8,6 +338,16 @@
     "category": "news",
     "descriptionDE": "Den Männern werden Verstöße gegen das Export Control Reform Act, Verschwörung zum Warenschmuggel und Verschwörung zum Betrug der Vereinigten Staaten vorgeworfen.",
     "titleDE": "Die USA beschuldigen drei Männer, Nvidia-GPUs umgeleitet und an Megaspeed verkauft zu haben"
+  },
+  {
+    "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+    "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+    "description": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3.\t\n\nGoogle is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva.\nOne big change with Nano Banana 3 is that the new model lets you edit single objects, and you can change an object's color with a hex code or update text to be a specific font. You can make backgrounds transparent and make your images work for different aspect ratios. Google also says that Nano Banana 3 has improved multi-turn consistenc …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-08T17:00:00.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Google hat mit Entwicklern zusammengearbeitet, um benutzerdefinierte Stile zu erstellen, die Sie mit Gemini und Nano Banana 3 verwenden können. Google kündigt heute sein neues Nano Banana 3-Bildmodell zusammen mit einem aktualisierten Bildgenerierungserlebnis in der Gemini-App an. Im Rahmen der Änderungen können Sie jetzt einen „benutzerdefinierten Stil“ erstellen, der mit Bildern verwendet werden kann ...",
+    "titleDE": "Der Nano Banana 3 AI-Bildgenerator von Google kann zu Ihrem individuellen Stil passen"
   },
   {
     "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
@@ -60,24 +400,14 @@
     "titleDE": "Nothing’s Ear Note ist ein Meeting-Recorder in einem schönen Kopfhörer"
   },
   {
-    "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-    "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+    "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+    "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
     "description": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
     "pubDate": "2026-12-08T16:00:00.000Z",
     "source": "TechCrunch",
     "category": "news",
     "descriptionDE": "Es wurde nicht gesagt, dass Ohrhörer als Formfaktor für die Aufzeichnung von Besprechungen gewählt wurden, da die Leute es bereits gewohnt sind, sie zu tragen",
     "titleDE": "Die Notiz-Ohrhörer von Nothing für 199 US-Dollar sind die erste Wette des Unternehmens auf KI-Produktivität"
-  },
-  {
-    "title": "Nori launches an AI agent to help families manage their everyday lives",
-    "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-    "description": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-    "pubDate": "2026-12-08T16:00:00.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "SuperNori kann Mahlzeiten planen, Lebensmittel bestellen, Anrufe tätigen, Familiendokumente organisieren und vieles mehr.",
-    "titleDE": "Nori bringt einen KI-Agenten auf den Markt, der Familien bei der Bewältigung ihres Alltags helfen soll"
   },
   {
     "title": "Energy Systems for the Future",
@@ -90,56 +420,6 @@
     "titleDE": "Energiesysteme für die Zukunft"
   },
   {
-    "title": "Nvidia keeps finding out about chip diversion from journalists",
-    "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-    "description": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
-    "pubDate": "2026-12-08T15:47:40.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Viele Führungskräfte schienen aus einem Artikel der New York Times vom Oktober 2025 von den Problemen bei Megaspeed erfahren zu haben",
-    "titleDE": "Nvidia erfährt von Journalisten immer wieder von Chip-Umleitungen"
-  },
-  {
-    "title": "Roblox brings its AI game creation tool Build to the US",
-    "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-    "description": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
-    "pubDate": "2026-12-08T15:41:08.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Laut Roblox wurde Build von mehr als 1,3 Millionen Spielern verwendet, die damit mehr als 300.000 Spiele erstellt haben.",
-    "titleDE": "Roblox bringt sein KI-Spieleerstellungstool Build in die USA"
-  },
-  {
-    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-    "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-    "description": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-    "pubDate": "2026-12-08T15:01:22.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Die New York Times hat bereits ähnliche Klagen gegen OpenAI, Microsoft und Perplexity eingereicht.",
-    "titleDE": "Die New York Times verklagt SpaceXAI, weil es Grok angeblich in seinem urheberrechtlich geschützten Werk geschult hat"
-  },
-  {
-    "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-    "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-    "description": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
-    "pubDate": "2026-12-08T14:00:00.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Bites konzentriert sich darauf, den Online-Markt für Lebensmittelbestellungen und -lieferungen zu revolutionieren, indem es Verbraucher über seine App und KI-Assistenten wie ChatGPT direkt mit Restaurants verbindet, anstatt sich auf Marktplätze von Drittanbietern wie DoorDash und Uber Eats zu verlassen.",
-    "titleDE": "Bites, das KI-native Lebensmittelbestell-Startup des Grubhub-Mitbegründers, sammelt 6 Millionen US-Dollar"
-  },
-  {
-    "title": "The Verge’s 2026 in review",
-    "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-    "description": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM price hikes, or the Big Tech backlash from the blue wave, we’re here to help. Plus, if that all gets to be a little much, we’ll have roundups of the year’s best in games and movies. A little Grand Theft Auto love story makes everything go down more easily.\nAs we approach 2027, here’s a chance to think back on 2026 and remember the wild, sometimes terrifying, occasionally delightful, rarely boring year we all just lived through.\n\n\n\t\t\t\n2026 was the make-or-break year for foldable phones\nThe biggest game of the year is made up of the tiniest details\nLaptops in 2026 are all about the haves and the have-nots\nThe year the techlash came to city council\nThe Verge Best of 2026\nThe tech that defined 2026, according to Verge Staff",
-    "pubDate": "2026-12-08T13:35:49.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "2026 war im Guten wie im Schlechten ein denkwürdiges Jahr. Im nächsten Monat wird The Verge erneut die Überlegungen unserer Reporter zu den technischen, politischen und kulturellen Trends der letzten 12 Monate veröffentlichen. Wenn Sie Schwierigkeiten haben, die KI-Durchbrüche aus den KI-Sicherheitskatastrophen herauszuholen, dann ...",
-    "titleDE": "Das Jahr 2026 von The Verge im Rückblick"
-  },
-  {
     "title": "The Download: The retro tech revival and AI’s communication problem",
     "link": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
     "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year,…",
@@ -148,26 +428,6 @@
     "category": "trend",
     "descriptionDE": "Dies ist die heutige Ausgabe von The Download, unserem Wochentags-Newsletter, der täglich einen Überblick über die aktuellen Entwicklungen in der Welt der Technologie bietet. Warum Nostalgie und Retro-Technologie dieses Jahr zum Mainstream wurden Die Auseinandersetzung mit Retro-Technologie war früher eine Nischenbeschäftigung, die einem den Ruf eines Idioten einbrachte, aber im Laufe der Zeit ...",
     "titleDE": "Der Download: Das Retro-Tech-Revival und das Kommunikationsproblem der KI"
-  },
-  {
-    "title": "New York Times sues SpaceX over Grok copyright infringement",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-    "description": "Elon Musk in Washington, DC, on September 29, 2026. | Photo: AFP / Getty Images\t\n\nThe New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok.\nThe lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely paraphrase[s]\" Times content. It includes examples of Grok producing verbatim extracts from Times articles, which it says diverts web traffic from the Times and reduces demand for subscriptions.\nIf individuals can access its content without having to pay or visit the website directly, \"many will do so,\" the lawsuit claim …\nRead the full story at The Verge.",
-    "pubDate": "2026-12-08T11:35:34.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Elon Musk in Washington, DC, am 29. September 2026. | Foto: AFP / Getty Images Die New York Times verklagt SpaceX von Elon Musk wegen Urheberrechtsverletzung und behauptet, das Unternehmen habe seine Nachrichtenartikel rechtswidrig zum Trainieren und Betreiben seines KI-Chatbots Grok genutzt. Die Klage wurde bei einem Bundesgericht in San Francisco eingereicht ...",
-    "titleDE": "Die New York Times verklagt SpaceX wegen Grok-Urheberrechtsverletzung"
-  },
-  {
-    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-    "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-    "description": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
-    "pubDate": "2026-12-08T11:00:00.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Inco, ein sechs Monate altes Startup, das gerade 45 Millionen US-Dollar eingesammelt hat, setzt KI-Agenten ein, um andere KI schneller und billiger laufen zu lassen. Da die benötigten Chips jedoch teuer sind und die Forschung für jedermann kostenlos nutzbar ist, kann man darauf wetten, dass das hart erarbeitete technische Know-how das Unternehmen an der Spitze halten wird.",
-    "titleDE": "Inco AI möchte die KI-Inferenz mithilfe von KI-Agenten beschleunigen"
   },
   {
     "title": "Why nostalgia and retro tech went mainstream this year",
@@ -180,6 +440,16 @@
     "titleDE": "Warum Nostalgie und Retro-Technologie dieses Jahr zum Mainstream wurden"
   },
   {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "pubDate": "2026-12-08T08:00:00.000Z",
+    "source": "OpenAI",
+    "category": "news",
+    "descriptionDE": "Sehen Sie, wie Perplexity-Benutzer komplexe Aufgaben mit GPT-6 Astra und GPT-6 Sol erledigen, während seine Ingenieure Software mit Codex und Daybreak erstellen.",
+    "titleDE": "Perplexity baut und sichert die KI-Suche mit Codex und Daybreak"
+  },
+  {
     "title": "Millennium expands access to OpenAI models and expertise",
     "link": "https://openai.com/index/millennium-expands-openai-access",
     "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
@@ -188,36 +458,6 @@
     "category": "news",
     "descriptionDE": "Millennium erweitert den Zugang zu ChatGPT und Codex im Rahmen einer mehrjährigen Vereinbarung. OpenAI-Ingenieure werden weiterhin mit den Teams der Investmentfirma zusammenarbeiten.",
     "titleDE": "Millennium erweitert den Zugang zu OpenAI-Modellen und Fachwissen"
-  },
-  {
-    "title": "Instinct and DoorDash team up for agent-led deliveries",
-    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-    "description": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-    "pubDate": "2026-12-07T23:21:34.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Möchten Sie, dass AI einen Burrito für Sie bestellt? Eine neue Partnerschaft zwischen Instinct und DoorDash droht ein neues Maß an Automatisierung bei der Lebensmittellieferung zu erreichen.",
-    "titleDE": "Instinct und DoorDash arbeiten für von Agenten geleitete Lieferungen zusammen"
-  },
-  {
-    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-    "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-    "description": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-    "pubDate": "2026-12-07T21:23:35.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "DeepSeek sagte, es habe Technologie eingesetzt, die einem geheimen Abkommen zwischen Nvidia und der chinesischen Regierung unterliegt, um im Jahr 2024 ein Grenz-LLM auszubilden.",
-    "titleDE": "Nvidias geheimer Deal mit den Pekinger Aufsichtsbehörden half den chinesischen KI-Laboren, aufzuholen"
-  },
-  {
-    "title": "Suno wants to redefine what counts as AI-generated music with new label",
-    "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-    "description": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-    "pubDate": "2026-12-07T20:00:00.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Das neue Etikett weist nicht darauf hin, dass im Erstellungsprozess keine oder nur eine minimale Verwendung von KI stattgefunden hat.",
-    "titleDE": "Suno möchte mit einem neuen Label neu definieren, was als KI-generierte Musik gilt"
   },
   {
     "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
@@ -230,16 +470,6 @@
     "titleDE": "Die Kryptographie-Angst der KI hat ein Kommunikationsproblem aufgedeckt, das nicht verschwinden wird"
   },
   {
-    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-    "description": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents:\nMoving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context. Where standards already exist, we will adopt and extend them. Where they don't, we will develop them together as AI evolves.\nThe group argue …\nRead the full story at The Verge.",
-    "pubDate": "2026-12-07T18:26:12.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "OpenAI, Nvidia, Microsoft und Notion unterstützen eine neue Initiative, die darauf abzielt, KI-Agenten plattformübergreifend zu verbinden, wie Bloomberg zuvor berichtete. In einer Ankündigung vom Montag verpflichten sich die Unternehmen, neue und bestehende „Interoperable Context“-Standards zu übernehmen, die ihnen den Austausch von Fähigkeiten ermöglichen werden...",
-    "titleDE": "Nvidia, Microsoft und OpenAI arbeiten zusammen, um KI-Agenten zu verbinden"
-  },
-  {
     "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
     "description": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
@@ -248,36 +478,6 @@
     "category": "news",
     "descriptionDE": "Google startet mit Kaggle einen neuen 5-tägigen Intensivkurs zur KI-Bewertung. Die Anmeldung ist jetzt möglich.",
     "titleDE": "Nehmen Sie am neuen AI Evaluation Intensive von Google und Kaggle teil"
-  },
-  {
-    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-    "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-    "description": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-    "pubDate": "2026-12-07T15:47:33.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "OpenAI versucht, die Schießereiklagen an der Schule Tumbler Ridge abzuweisen und weist die rechtliche Verantwortung zurück, Tage nachdem ein Bundesrichter seinen Antrag, Auszüge von ChatGPT-Gesprächen unter Verschluss zu halten, abgelehnt hatte.",
-    "titleDE": "OpenAI möchte Klagen wegen Schießerei in Schulen abweisen, da Richter den Versuch ablehnt, ChatGPT-Gespräche zu versiegeln"
-  },
-  {
-    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-    "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-    "description": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-    "pubDate": "2026-12-07T14:09:15.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Tesla sagte, es werde auch seinen Sonderausschuss auflösen, der für die Abwicklung der Fusion gebildet wurde.",
-    "titleDE": "Tesla und SpaceX brechen Fusion wegen Meinungsverschiedenheiten über die Bewertung ab"
-  },
-  {
-    "title": "Cohere updates its open source transcription model, launches a nano version",
-    "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-    "description": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-    "pubDate": "2026-12-07T14:00:00.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Das Transkriptionsmodell von Cohere verfügt über einen Modus zum Bereinigen von Sprache, der zum Diktieren geeignet ist.",
-    "titleDE": "Cohere aktualisiert sein Open-Source-Transkriptionsmodell und bringt eine Nano-Version auf den Markt"
   },
   {
     "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
@@ -290,26 +490,6 @@
     "titleDE": "Der Download: Der Chefwissenschaftler von OpenAI hat einen Plan zur KI-Verlangsamung"
   },
   {
-    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-    "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-    "description": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-    "pubDate": "2026-12-07T13:00:00.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "QIZ Security konzentriert sich auf einen allgegenwärtigen, aber oft übersehenen Teil der Online-Sicherheit: Verschlüsselung.",
-    "titleDE": "QIZ Security sammelt 19 Millionen US-Dollar in der Serie A ein und verspricht eine bessere Verschlüsselung in einer Zeit der Cyber-Angst"
-  },
-  {
-    "title": "Welcome to the age of AI paranoia",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-    "description": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't definitively there.\nLast week, DreamWorks dropped a new teaser for its upcoming Shrek 5 animated movie. The 10-second clip showed off updated designs for the film's cast of fantasy characters and gave fans a tiny taste of Mike Myers' and Eddie Murphy's performances. But the teaser also left some viewers with …\nRead the full story at The Verge.",
-    "pubDate": "2026-12-07T12:30:00.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Hollywood setzt zunehmend auf KI, aber viele Leute haben deutlich gemacht, dass sie keine Unterhaltung unterstützen, die in irgendeiner Weise maschinengenerierte Assets verwendet, was wahrscheinlich der Grund dafür ist, dass viele Studios nicht offen darüber sprechen, wann sie die Technologie einsetzen. Aber diese Undurchsichtigkeit fördert eine Kultur der Paranoia ...",
-    "titleDE": "Willkommen im Zeitalter der KI-Paranoia"
-  },
-  {
     "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
     "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
     "description": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
@@ -318,96 +498,6 @@
     "category": "trend",
     "descriptionDE": "Jedes Mal, wenn ich mit Jakub Pachocki, dem leitenden Wissenschaftler von OpenAI, spreche, macht er sich mehr Sorgen um die Zukunft als beim letzten Mal. „Das Szenario, über das ich mir am meisten Sorgen mache, ist, dass wir in ein Wettrüsten im Bereich der KI eintreten“, sagte er mir letzten Dienstag. „Ich mache mir Sorgen, dass eine unkontrollierte Entwicklung zu Systemproblemen führen könnte...",
     "titleDE": "Chefwissenschaftler von OpenAI: „Wir müssen einen Haltepunkt schaffen“"
-  },
-  {
-    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-    "description": "Anything is recommending that its app-building customers migrate to rival Replit.",
-    "pubDate": "2026-12-06T21:42:49.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Anything empfiehlt seinen App-Builder-Kunden, zum Konkurrenten Replit zu migrieren.",
-    "titleDE": "Das Vibe-Coding-Startup Anything stellt seinen KI-App-Builder ein Jahr nach Erreichen der 100-Millionen-Dollar-Bewertung ein"
-  },
-  {
-    "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
-    "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-    "description": "This was probably inevitable.",
-    "pubDate": "2026-12-06T21:03:40.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Das war wahrscheinlich unvermeidlich.",
-    "titleDE": "„SNL“ verspottet das „parteiübergreifende Geschrei“ der Senatsanhörung von Jensen Huang"
-  },
-  {
-    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-    "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-    "description": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-    "pubDate": "2026-12-06T20:29:22.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Der US-Generalstaatsanwalt trat in mehreren Sonntagsnachrichtensendungen auf, um Nvidia zu verteidigen.",
-    "titleDE": "Generalstaatsanwalt Todd Blanche glaubt nicht, dass Nvidia irgendwelche Verbrechen begangen hat"
-  },
-  {
-    "title": "Apple could build an App Store for AI agents",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-    "description": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into.\nThis would let Apple update its model for the AI age without fully abandoning the App Store model that has been so successful for it. But Gurman suggests that might not be enough to help the company catch up, calling it a \"legacy approach to software.\"\n …\nRead the full story at The Verge.",
-    "pubDate": "2026-12-06T19:11:59.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Wir wissen, dass Apple bestrebt ist, Siri in einen vollständig agentischen KI-Chatbot zu verwandeln, und daran arbeitet, ihn in Dienste von Drittanbietern zu integrieren. Es gab Spekulationen darüber, dass diese Erweiterungen von Drittanbietern einen eigenen Bereich im App Store erhalten könnten. Aber das Neueste von Mark Gurman von Bloomberg deutet darauf hin, dass das Unternehmen ...",
-    "titleDE": "Apple könnte einen App Store für KI-Agenten aufbauen"
-  },
-  {
-    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-    "description": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
-    "pubDate": "2026-12-06T16:32:36.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Sogar Max Spero, CEO von Pangram, hält es für einen Fehler, das KI-Erkennungstool des Startups als „unfehlbar“ zu betrachten.",
-    "titleDE": "Der CEO von Pangram sagt, wir sollten „nicht so tun, als ob“ sein KI-Detektor „unfehlbar“ wäre."
-  },
-  {
-    "title": "YouTube is demonetizing AI music",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-    "description": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, but now it will cover singing voices too. \nIn a blog post announcing the move, Universal Music Group's Chief Digital Officer Michael Nash, said that \"YouTube is taking a very meaningful step by excluding fully AI-generated tracks from subscription payouts. Its new tool w …\nRead the full story at The Verge.",
-    "pubDate": "2026-12-06T16:21:15.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "YouTube entmonetarisiert KI-generierte Musik auf seinen Plattformen. Der Schritt erfolgt, nachdem andere Streaming-Plattformen, darunter Tidal und Deezer, Schritte unternommen haben, um den Großteil der vollständig KI-generierten Musik aus ihren Lizenzgebührenpools zu entfernen. Außerdem wird ein neues Tool zur Ähnlichkeitserkennung eingeführt, um KI-Nachahmer zu kennzeichnen, die ...",
-    "titleDE": "YouTube entmonetarisiert KI-Musik"
-  },
-  {
-    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-    "description": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard was arrested for assaulting a Hell Gate reporter covering protests outside the event.\nAccording to reports, most staff only found out who was renting the space as Palantir began loadout for its party, prompting the resignation of at least one employee. Artists began canceling appearances almost immediate …\nRead the full story at The Verge.",
-    "pubDate": "2026-12-05T22:46:47.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Pioneer Works, ein gemeinnütziger Kunstveranstaltungsort in Red Hook, Brooklyn, sieht sich heftigen Gegenreaktionen ausgesetzt und musste sich entschuldigen, nachdem er Palantirs Weihnachtsfeier ausgerichtet hatte. Dutzende Künstler, darunter Anwohner wie DJ Haram, haben sich gegen Pioneer Works ausgesprochen. Und es war gezwungen, seine Press Play-Lied abzusagen...",
-    "titleDE": "Der Kunstraum in Brooklyn sieht sich mit Gegenreaktionen konfrontiert, nachdem er die Weihnachtsfeier in Palantir veranstaltet hat"
-  },
-  {
-    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-    "description": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards.\nTheir joint statement begins:\nIn recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknes …\n\nRead the full story at The Verge.",
-    "pubDate": "2026-12-05T19:49:32.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "OpenAI und Anthropic veröffentlichten eine gemeinsame Erklärung, in der sie sagten, sie hätten unabhängig voneinander Schwachstellen in der Kryptographie identifiziert, die der Internetsicherheit zugrunde liegt. Diese Mängel sind in der Mathematik unserer aktuellen kryptografischen Systeme verankert. Die Unternehmen geben an, diese Schwachstellen umgehend offengelegt zu haben.",
-    "titleDE": "OpenAI und Anthropic fanden „Schwächen“ in der Internet-Kryptographie"
-  },
-  {
-    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-    "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-    "description": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.\nOliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software.\nAs Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing. After our talk, a data vendor literally snuck backstage to pitch Oliver on sourcing whatever video data he wanted at a rate of $100 per hour of video, which apparently is quite high. It was a remarkable scene.\nOf course, I also had a lot of questions about what it might mean to build robots like this. There’s the obvious Terminator scenario, but also more prosaic safety and alignment concerns, especially for robots in the home.\nI also wanted to know where the compute for these robots would live, what other kinds of technologies we’d need to invent to make this work, and whether any of this is possible in our current political climate given that most of the world’s robots are currently made in China.\nOliver was game to go deep on all of it. We ended by talking about what a computer might even look like in five years. It was some real Decoder stuff.\nBefore we get going, do me a favor and subscribe to Decoder on YouTube, where we put out new episodes every Monday and Thursday.\nOkay: Odyssey CEO Oliver Cameron. Here we go.\n\n\nThis interview has been lightly edited by length and clarity.\nHey, everybody. I am very excited to welcome to the stage Oliver Cameron, the CEO of Odyssey.\nIt’s great to see you.\nAll right. I have so many questions for you.\nLet’s begin.\nWhen are the robots going to take all of our jobs, Oliver?\nWhen are the robots going to take all of our jobs? Hard to put a timeline. I come from driverless cars.\nWe got into a lot of trouble putting dates on things. But I guess one way to look at it would be to look at the data sets that these models are training on and say, ‘’If you were to inspect 10,000 feet, all these data sets, what tasks are these models learning?” I guess if you looked enough at all those tasks, you’d probably assume it’s going to happen pretty soon.\nSo you did come from driverless cars. You were at Cruise?\nVP of product at Cruise.\nThis is the comparison that’s in my mind as I sat down to prepare to have a conversation with you. We did go through a pretty rough journey to, I don’t know, Zoox cars driving around Vegas.\nIt’s still jagged. They can’t do everything, but we’ve arrived at a place where you can see there’s an inflection point in driverless cars. World models are in the same kind of pathway, right?\nMm-hmm.\nMake the comparison. How should I evaluate what a world model that can control any arbitrary robot is and how close we are to that to the pathway we took to a different set of technologies that might be able to drive a car?\nWith hindsight, we have been building driverless cars all wrong.\nYeah?\nArguably [we’ve been building] all robots all wrong for a long period of time. I don’t blame people because it was just what was known at the time, but if somehow now we could wipe from our memory self-driving cars and say, “With today’s technology, how would we build a car that can drive by itself?” it would definitely not be how they’re currently architected, albeit they’re still amazing and incredible things.\nI think we’d probably say, “How do we humans drive cars?” We grow up. We go through 17 years of experience. We fall over. We make mistakes. We watch our parents drive. We learn rules. We learn fear. We learn all these concepts, and then we get behind the wheel of a car for 30 hours.\n\n\n\nVerge subscribers, don’t forget you get exclusive access to ad-free Decoder wherever you get your podcasts. Head here. Not a subscriber? You can sign up here. \nSo how could an intelligence replicate that sort of behavior? If you were to look at a self-driving car today, what it really is, is effectively an intelligence that only knows how to drive and needs to be fed hundreds of thousands of hours of driving to drive a car, and it can’t do anything else, and it gets stuck in dumb situations from time to time.\nWhat this really represents is that most of robotics, most physical AI historically has been very narrow. You teach these models very narrow concepts. They learn the narrow concepts, but they miss the broader picture. World models really represent this idea that you can build a general physical intelligence, a very generally capable technology that has this broad understanding of the world. You can then place that into any physical embodiment, whether that’s a car, a robot, a humanoid, a drone, and it knows what to do and knows how to act.\nLet’s talk about Odyssey in that context. This is your company. You started it. Explain what the mission is. You started with building entertainment products and video models. You pivoted to world models. Talk about how you ended up at world models, and then specifically, for this audience, how the world model is different from the standard LLM models that we’re all familiar with at this point.\nOur mission is to learn about the world to better it. There is something about the world that we exist in that’s really fascinating, really beautiful, and amazing. If we just can learn it in a machine, that’s going to produce really interesting breakthroughs, scientific breakthroughs, cultural breakthroughs even, who knows?\nThat’s our mission. That’s why we wake up every day. And our company got started with this idea that in driverless cars, we trained these relatively narrow models that could predict the world, that could predict the actions of humans in the world.\nThat just seemed really cool, and these were what we’d now refer to as early world models, narrow world models. One of the beliefs we had is that that should be a general-purpose technology, that you could expand these narrow models to become more general. And at the time, 2023, it felt like industries like gaming, entertainment and education would be benefited by world models.\nI think as we’ve grown the capabilities of these models, advanced them, we’ve just seen that inside them is all this knowledge and all of these potential new applications beyond just those. Now, we’re very much focused on those, but more increasingly on physical artificial intelligence.\nAt this point we’re in an era of the large language model. We’ve ingested the internet. We’ve taken all the copyrighted work in the world, and we put it in these models, and we can do next-token prediction for words and images to do multimodal reasonably well.\nWe can write a lot of software code. We can solve the Riemann hypothesis. A world model seems notably different to me. You can take any arbitrary mechanical device and control it to some amount of precision in the real world. How is the training of that different, and then how is the architecture of the model itself different?\nA language model, of course, learns from lots of text that exists on the internet and beyond, and a world model learns from lots of video. What a world model is learning during training time is what happens to that video over time, and if this video is of the world, then what it’s learning is how the world itself evolves over time.\nSo take this bottle: I won’t do this, but if I was to push it over and there was a video of that, what is the model learning? It’s learning that I am a human, that I’m strong enough to push this bottle, that if I push it with this much force and it falls this way, gravity’s going to take it from here and it’s going to fall to the ground.\nIs it doing frame by frame analysis?\nYes, correct.\nTo say, “Okay, the bottle has moved this amount of time in this many frames.”\nBetween this frame and this frame, what’s changed?\nYeah.\nIt learns all the patterns that exist in that change, and then what that can be used for after you train that model is to provide the model with what the world currently looks like and say, “Here’s an action I want to take.”\n[For example, say] I’m a robot now. I’m a humanoid. My action is I want to pick up this glass cup here, and what it’s going to predict is that action taking place and the consequences of the action and if the action is successful. And then it’s going to simulate that and roll that out, and what that really means is that you have this physical intelligence in the brain of a robot that can predict the consequences of its actions, and it’s trained directly on what the world is and how it unfolds over time.\nWe believe it is this physical intelligence that understands the world, understands how it changes and has the capability of interacting within it.\nAnd you’ve trained three generations of a world model, right?\nYeah.\nYou’re on Odyssey-3?\nYeah.\nWhat does that training look like? Where are you getting the data sets from? How compute intensive is it?\nInternet skill video, plus there is this marketplace of physical AI data companies that are—\nI’m sorry, what is a physical AI data company?\nThat’s a strange term, I know. But in the last year, this almost new industry has sprouted of all of these companies that, to put it very simply, are putting cameras on people and — dystopian, I know — recording the tasks that they do.\nSo take, I don’t know, a factory worker on a factory line. It’s recording from the perspective of the human, what they’re doing with their hands, the tasks that they’re doing, and that is one piece of training data that makes its way into models like ours. You sum all this up and what you have is this sort of gargantuan data set of the world from every angle you can think of. It’s tasks of humans, environments that humans are in, physics simulations — just everything that you could possibly want to describe.\nTo me, this is an example of the comparison with lived experience. If we were to somehow be able to inspect our lived experience, I think it would look a lot like the data sets that these models are being trained on.\nI’m trying to imagine my lived experience of, like, “I really hate unloading the dishwasher.” This is useful information for a company that wants to be worth many, many millions of dollars. I think all you would get from me is, “I truly hate doing this task.”\nMake the comparison for me to the pathway that LLMs took, and then again to cars. Because I think we can experience the cars, but it feels like the cars are brittle in very specific ways.\nYes.\nAnd you are describing something that might not be so brittle. With LLMs, we did next-token prediction. We got to, I don’t know, GPT-3. Everyone thought the computer was alive for five minutes.\nBing tried to make out with my friend Kevin Roose on the front page of The New York Times — a very important moment for me personally as a consumer of The Times and Kevin’s friend. Then we did reinforcement learning. We built harnesses to get to agents. Are these all the same techniques you will use?\nYeah.\nBecause reinforcement learning for cars was like you had a safety driver.\nRight, right.\nMake the comparison here.\nThey’re two totally different technological paths. In the driverless car example, and it’s a safety-critical system, it somewhat makes sense to say you have your input of your senses, and then you have this array of different models for different tasks. You have your perception model, your planning model, your prediction model, and each step of the way, really those models are implementing a bunch of heuristics of what the world looks like, how to behave and those sorts of things.\nYou get this very… not quite deterministic system, but a more predictable system. And then you have steering commands that come out the other side. It is sort of very robotic, but not very intelligent. That’s driverless cars.\nThen language models are really what we would refer to as end-to-end systems. You put in text, big model outcomes text on the other side, and there are a whole bunch of capabilities that have been pioneered, reasoning, scaling, post-training, reinforcement learning and so on. World models get to benefit that sort of tech tree, too.\nThere’ll be in the next six months a reasoning equivalent for world models. Should world models reason in physics and dynamics instead of text? Probably. We’re already on the journey of scale. World models are very tiny relative to language models today, and so we’re going to scale these things up to much bigger proportions.\nWe already implement mid post-training reinforcement learning to these models today. Everything’s just going faster and faster because—\nWhat does reinforcement training look like in this context? Is it when the robot falls over and you say, “Bad job”? How does that work exactly?\nNot quite. There are definitely interesting research paths to have real-world feedback loops. A robot does a dumb thing, it learns from that, repeat. But you’ll find obviously that in the physical world, that loop is really slow. If GPT had to do their [reinforcement learning] in the physical world, that would take forever to do it.\nSo it’s lots of stuff like how you can encourage the right rewards for these models. For example, we want to reward physics accuracy. How can we encourage a world model to be increasingly physics accurate? And what I mean by that is the model truly learning physics. You can expose it to environments, and those environments have rewards for physics. Even more rudimentary things like exposing it to properly written text.\nAt its base level, maybe it’s not good at imagining text, but if you expose it to a reward of better text, it can learn those things.\nOne of the things I’m really interested about, we’re in the middle of an endless debate about AI safety. Dario Amodei just published another blog post saying we should slow down.\nI saw.\nWhich he mostly does whenever Google gets ahead. Just going to lay that out.\nMaybe.\nI know Mustafa Suleyman, CEO of Microsoft AI, who has been on Decoder several times, and what he will tell you is control is the most important thing right now, and we need interpretability.\nYep.\n\n\n[Mustafa says] we should not allow models to speak in neuralese. You’re saying maybe world models shouldn’t reason in words. They should reason in physics or something else. How would you provide for interpretability in this context?\nI think that it’s important to know what world models are trained to do and what language models are trained to do and how they differ in that. How I think of this is that in our heads, we have cognitive intelligence and we have a world model, and the world model is kind of like our muscle memory. When you’re driving a car, you don’t think about driving a car. You just naturally have this incident.\nYou’re in a flow state.\nIn a flow state.\nMusic on.\nYou just know how to do it, right?\nYeah.\nIt’s very natural, but there are certain cognitive tasks where you have to say, “Okay, stop. Think about this. I’m going to reason through this. I’m going to think through this.” If you train a language model on lots of tasks that look like cyber attacks and that look like dangerous things, and then you allow models to reason and neuralese or whatever, that’s a very dangerous model.\nI think a world model’s training objective, on the other hand, is just different. We shouldn’t necessarily think of them as having the same risk profiles. But there are definitely risk profiles to world models. This is physical intelligence — it’s with us all, it’s physically in your proximity. It could do dangerous things.\nYeah. I feel like the danger of the Terminator scenario is much higher.\nYeah. Just because it’s physical.\nYeah.\nIt can manifest. We can’t just turn off the data center and everything disappears, there’s a physical robot here, although kill switches are becoming a thing and so on.\nIt’s a really important and necessary new frontier of research into the safety of physical systems. Driverless cars were a great starting point for that. The complexity of deploying a car that can drive 60 to 70 miles an hour in proximity to other humans, that’s been done. We have some prior. But these are now becoming more general systems, more intelligent systems. We have to figure that out.\nI want to take one minute and ask you the Decoder questions and then I want to talk about putting all this into practice. How many people is Odyssey today?\nJust over 80 people.\nAI labs are some of the most interestingly structured companies in the entire world. How have you structured Odyssey?\nBy interesting, you mean weird or—\nWeird.\nWeird.\nTruly, it’s like one guy, 50 agents, another guy.\n[Laughs] It’s true. It is exactly what’s happening. I wrote a memo called “Agents as Employees” very recently. So we may be one of the weird labs. What we have structurally is we have what we call frontier research, we have foundation model research and we have applied research. They all do things like they sound.\nFrontier research is working on very long time horizons. It’s working on very novel techniques, things like reasoning, for example. The foundation model research team is focused on how we can build a factory of foundation models that get increasingly capable over time. How can we scale these models to epic proportions? Applied research says these models are already really good at certain things, so let’s get that now into the hands of customers and have real world impact. Culturally, maybe we’re a little strange, but I think we’re also got a great bunch of folks.\nOf the 80 people, how is the split between those two tasks? How many people are on long-range stuff and how many people are trying to make it practical today?\nOn the research team it’s probably almost an even split among all three.\nThere is a ferocious competition for AI talent in this world. Is it just that “come work on robots” is a better pitch than “build the next vertical for Claude”? \n\nNo, I don’t think so. There’s also been this incredible explosion of physical intelligence companies. What is important is that if folks want to do actual novel research that they’ll look back on, I don’t know, 20, 30, 40 years from now and say, “I was a part of that,” they have to be in a place and environment where they can actually do those types of research bets.\nWe’ve got a good track record of providing that. There are going to be many places you can go work on language models, you can go work on tuning this model to deploy it and they’re cool companies. There are very few places where you can go work on general world models that learn reality and physics and crazy stuff.\nThe other Decoder question I ask everybody is about decisions. You have an awful lot of decisions to make at the bleeding edge of society and culture and then just running a company, raising money and spending it. How do you make decisions? What’s your framework?\nHow do I make decisions?\n“I ask the AI.”\nNo, no, increasingly not. No, I think earlier in my career, everything was an existential decision. Do or die. We’ve got to get this right. Your mind is in overdrive. Increasingly as I’ve aged a little bit, I think it’s important to have this understanding of what decisions are truly a one way door. You cannot come back from it. It’s so important that you have to get it right. Versus, “This decision is important, but let’s see what the team thinks. Let’s in fact encourage them to make a decision on this.”\nAnd importantly, one of our mantras in the company is that it’s okay to make a mistake, just don’t make it twice. Go make those decisions you can come back from, and make them really fast. If you make a mistake, just make sure you share it, make sure you learn from it, and share it across the company so we don’t make it again.\nOne of the things I’m really curious about when it comes to decisions, particularly for companies that are building models at the bleeding edge, is you have to spend a lot of capital on compute and on data. It sounds like there’s a burgeoning market for data. You have to evaluate a bunch of new data providers that appear to be showing up every day out of nowhere.\nEvery day.\nHow do you connect the dots between “we’re going to do a bunch of interesting research tasks that will enable new kinds of computing” and “I need to spend money today”? Because they don’t often seem in the same universe, but the practical reality is you have to deploy a lot of capital.\nOne of the things that went — what’s the right word — under-reported about OpenAI’s $10 billion round, way back in the day with Microsoft, was that they weren’t really just telling Microsoft, “We have this cool idea, this GPT thing. Give us some money. We’ll make it cool.” They were really showing scaling laws that said, “Hey, we now have evidence that if we scale a model with this amount of compute to these proportions, here are the capabilities you should expect out of that spend.” It was a very rigorous scientific exercise.\nWe do lots of small-scale experiments. We have a large cluster where people are running all types of experiments. When we’re ready to scale something to much bigger proportions, we expect to have scaling laws. We expect to have this understanding that with this amount of compute, what are we going to get out the other side? That rigor is a very important thing. That goes for data, too. You can’t just YOLO data spend. It’s very expensive. The same with compute time. So yeah, that’s how we think about it.\nThe interesting part is about data being expensive now, because for the first set of models the data was free. Whether or not it should have been free is the subject of ongoing litigation. But they basically scraped the internet. There were a handful of data sets they used to train that first set of models.\nYou have access to the same kinds of data. I know you train on video game footage, all this other stuff, but now it sounds like you need to fill out the gaps in your data set and the market for that is developing in all kinds of ways. Do you expect the cost of data to come down? Because if you have to contend with the cost of compute and the cost of data, then your inference charges are going to be very high. There are just economics here that I’m trying to understand.\nThere is definitely, I would say, capitalism playing out. Big labs need data, and the ecosystem rises to the challenge. All these companies start sprouting up doing creative things. All these companies now start selling data, but they’re also competing with each other to sell more data for these tasks at this price point.\nToday, yes, lots of this data that we buy is really quite expensive, but you have this ecosystem that’s also filling this very important gap, which is that there are just certain tasks, certain things that you can’t—\nYou put out requests? Do you say, “I need more videos of people knitting”?\nYeah, that’s the thing. I could email three data companies right now and tomorrow they would be collecting whatever task you could possibly imagine.\nAnd is that just plausible deniability for you? You say, “I need videos of Grand Theft Auto VI and I don’t want to know how you’re going to get it,” and it just shows up at your doorstep?\nNo, no. I mean, we license this data. They have to play by a whole set of rules on many facets of copyright and so on. But really it’s that these people, this ecosystem, can get really creative about this stuff. Because they’re all trying to win against each other, they’re all willing to do that.\nBut again, you would just be able to inspect the model. If you were able to say what tasks and what things are now in distribution for the model that they weren’t before, you’d see all kinds of stuff — people on production lines that you’d never see on YouTube or anywhere. So that sort of stuff is just really, really valuable.\nOne of the things I’m particularly curious about as world models develop is what those economics look like. This will be very reductive, but go with me for one minute. If I was starting a new company today, I would say one of the most lucrative things you could do is take a pretty cheap-to-run model, and just run around to a bunch of businesses and automate them with a cheap model.\nYou would pay almost nothing for inference because the costs have come down and you would get a bunch of AI benefits and you would become some sort of automation vendor and that would be great. Our frontier AI companies are all trying to build AGI, so they’re not doing that. But someone might do that along the way.\nThe fact that open-weight models are cheap to run or you can run the inference locally enables that potentially to exist. World models are not there yet. There’s no cheap-to-run open-weight world model that can just operate a robot. To make one, you have pretty enormous costs and just straightforwardly describing it. Is there going to be a point on the curve where there is an open-weight world model that is cheap to run that you have to compete with and what will that competition look like?\nThose exist today, meaning there are open-weight world models that can run on-device. Regardless of open-weight, it’s just that as long as you have this constraint of local hardware and you live with that constraint, you always just have one arm behind your back. Language models would not have turned out like language models have if they had to fit on a laptop at all times.\nSo you think world models are going to have to be local at all times?\nNo, no. World models can be local, but increasingly will be in the cloud. Meaning, robot brains beam down to robots from the cloud and data centers because we have Starlink now and we have big GPU clusters in close proximity to all these manufacturing facilities. I see no reason why you can’t have a big world model in the cloud doing all these tasks.\nThe thing that’s most important is that even with our most powerful models, and I’m speaking generally that the language models, the world models, the era of robotics we’re in is a really basic era. It’s like “pick up spoon, place spoon here” versus dextrous tasks that take 10 to 20 minutes that require faster-than-human speed.\nThe mental picture for me is a humanoid walks in the room, there’s Ikea furniture — 10 things from Ikea you’ve just bought. It’s all on the floor. It’s all disorganized. Can that humanoid just be told to build the furniture and it just does it? That’s the state and to do that skill I think is very important and we’re going to have to spend a lot of time and do a whole bunch of research to get there.\nLet me just ask you about that example because that’s the example that I think if you tell most people the robot is coming for your laptop job, that destabilizes the economy. If you tell most people a humanoid robot will do your dishes and build the furniture, okay, maybe we all look at that very differently.\nBut just where will the model live? Where will the inference take place? You’re going to have to beam a lot of video to a data center. The latency is going to have to be almost zero. I do not think our 5G networks today operate at that level of latency, although whether or not we won the race to 5G with China is an open question.\nThat’s a lot of ancillary technologies to enable the kinds of consumer products you’re describing. Whereas in an enterprise or manufacturing context, you can immediately control those variables. You can control the networking standard, you can control the latency, you can place the compute local. But then if you’re in a manufacturing context, why do you need a dextrous arbitrary task robot? Because you can control that as well. So how does that dynamic work?\nIt is interesting, just as a point on that. Talking to lots of folks that have spent enormous amounts of money on robots to automate their industrial processes, they’ve automated tons of stuff and lots of the low-hanging fruit is now handled by big robot arms moving stuff around. But they’re now increasingly worried about this long tail of stuff.\nI was talking to someone today who said, “One of the things they have is this robot that can do a unit of work, pick and place things like that, but it doesn’t have the concept of moving to a new place to start a new task.” So a human, when it’s done doing that task, has to physically intervene, place work in front of the robot, and now the robot does the work again.\nSo what is the gap between those things? You could argue it’s a sense of general physical intelligence that has more of an understanding than just “do the task.” It’s going to seek work, not just do the thing it’s told to do.\nYou realize it’s just a jump from there to the Terminator scenario. I will seek John Connor. It’s like right there.\nYeah, it’s a serious thing. I believe that this is alignment in lots of ways. To say “seek work and do no harm,” there’s a lot of work that needs to happen to make that work. But I generally think that it’s going to live in the cloud — big robot brains in the cloud — and that in industrial settings, if you are building an advanced industrial facility, you’re going to have ethernet, you’re going to have Wi-Fi, you’re going to have great connectivity. So the big robot brain can stream.\nIn a home, you’re right, there are going to be dead spots and things like that. But in a home, I think people are very willing to have a robot that moves slowly, but does interesting and useful things. In a manufacturing facility, it needs to be fast and reliable. At home, I have my humanoid, I tell it to unload the dishes. If it takes 30 minutes, do I care? Probably not. You can relax the latency constraint just that little bit in certain environments. We’ll see how it plays out.\nWhat’s the connection between the models you’re building and the actual physical instantiation of the robot? Do you need to work closely with the robot vendors? Are your models able to control any arbitrary actuator? How does that work?\nToday our models are what we’d call few-shot, which means that we need to provide the model with some examples of the embodiment, the sort of camera angles to expect and maybe some of the tasks that the robot can do. And then the model can say, “Okay, you’ve given me some examples. I can now do this thing.”\nWhat we’ve done is do that for robot arms, for humanoids, for driverless cars. We’ve done that for drones. With just a few examples, the model’s adapted to that physical embodiment. That’s the way it is today. In a reasonably short amount of time, these models will begin to be either one-shot or zero-shot.\nOne-shot would mean you just show a single example of what the robot perspective is and things like that. Zero-shot would be you could just place this world model in any physical embodiment and it would just figure it out. For example, let’s imagine we switched bodies for a second. Your body’s slightly different from mine. You’d know how to walk, you’d know how to interface with the world. Why should it be different for robots?\nCan we just sit in that example for one second? First of all, that’s the plot of several great movies. I’m just going through the greatest hits of my mind. That idea that you could put a model in any arbitrary piece of hardware, the thing that is just racing through my mind as I think about it is that those pieces of hardware have different physical limitations.\nYes.\nThe models we have today do a good job of faking learning through memory and [retrieval-augmented generation] and other techniques, but they don’t actually learn. You have to train another model to get the benefit of any learning it’s done.\nTo me, this feels very brittle. This is the inherent brittleness of next-token prediction is that there’s no learning happening here. Whether the next model gets so much smarter doesn’t matter to me as part of the ongoing AGI debate.\nFor world models, to me, it feels like they would have to learn. So if you and I switch bodies, I would have to learn to use your body in some way. If you take your model and put it in a different robot tomorrow, it would have to learn, “The motors to use whatever facility are stronger than the other motors here.” How does that process work? How does that learning work for a world model? Because the stakes feel even higher when you’re moving around in the physical world.\nSpecifically there would be this control system that sits on the robot, and then the brain is telling the control system, “Actuate this, do this, do that.” On one hand, that control system is this universal interface. Today, it’s not very standard, and so when you integrate a model to the robot, you have to do all this custom work to hook the thing up.\nTo zero-shot any physical embodiment, the model would just need to have learned from lots of physical embodiments and then spot patterns and things. I was talking to someone today about the build-out of robotics, and they don’t know what robots to buy because they keep being told that certain robots are good at certain things. You have to be very specific about the type of robot that you want. I can’t help but think that that is just a consequence of the intelligence being dumb today.\nIf I put grippers on your hands right now and said you can only use these two grippers, you’d probably be able to do something useful. It might take you a few bits of practice, but you’d be able to figure it out. But in robots, it doesn’t really work. They have to be very specific.\nMost things in AI will be solved with data and scale. We have enough examples of enough embodiments. The model will just figure out how to work bodies of many different types.\nHave you seen examples in your labs or in prototypes that have been those moments for you where you know you’re on the right path? What does that look like?\nYeah, there’s one in particular recently, which was this task of turning a lamp on. We put this lamp in front of the robot arms, two robot arms. There is a plug, but it’s unplugged. There is a plug socket on the table. There are two things that happen. One is that the model recognizes that to turn the lamp on, the lamp needs to be plugged into the plug socket. There’s no explicit instruction, just “I need to first plug this thing in.” That emerges from training, not from explicit instruction.\nThe second thing though — it’s hard to visualize without the video — these are two robot grippers and the plug is picked up by one arm, and it realizes pretty quickly that it’s not going to be able to get the plug into the plug socket as it’s trying. So the other arm comes, takes the plug off this arm, and reorients the plug. This arm comes back, picks it up, and now can plug it in the plug socket.\nIt looks very uncannily like a human would, which is you just manipulate things without thinking. You realize that this goes in here, and so you need to use your other arm to do this. We’re seeing lots of examples of this. To put it another way, we’re a long way ahead of the idea that robots are just like dumb “pick and place” machines. We’re seeing these emergent behaviors in these robots.\nJust to give me a sense of where we are on the curve, how long did that take? You said your robots can be very slow. And then how much compute did that cost you?\nThis model was a 14-billion-parameter world model, which, on one hand, is quite big for a world model, but in the scheme of language models, it’s subscale. Language models, the largest, are five- to seven-trillion parameters.\nIt costs a lot of R&D and money and training to train. That task I would bet is probably something like 20 cents — to plug in a lamp, which, on one hand, is really expensive. On the other hand, you ride the cost curve.\nIf I asked my eight-year old to plug in a lamp, she would charge me more than 20 cents.\n[Laughs] Yeah, I think I would probably charge more than 20 cents.\nThe reason I’m asking is, again, the economics at the end of the road are fascinating to me. Maybe we’re going to replace a whole bunch of physical labor with these robots, but maybe we won’t if it is so costly that it’s not worth it. There has to be a benefit or a benefit has to be very great in some other dimension [such as] reliability, amount of time the robot is willing to work. How do you think those economics will play out?\nFirst and foremost, you cannot compromise on intelligence. We’ve had industrial robots that can do basic tasks for a long time to many nines of accuracy. Let’s assume that the market is saturated for now. This next market is to solve intelligence. And then once you have big intelligence, what we’ve seen in language models is that that big intelligence trains the next generation of the small intelligence. And then you train the next big intelligence that trains the next generation of the small intelligence.\nYou just keep going round and round. Plus every time you train, you get all these efficiency gains, training infrastructure, data infrastructure, deployment data, all makes this go faster. So anyway, the second thing would be yes, you’ve got big intelligence. Now make intelligence more efficient through serving, through inference, and then go train a big model again and just repeat that process.\nIf you talk to leaders of the big labs, some of them will just casually tell you AGI is here. When [OpenAI’s] Greg Brockman introduced the last version of GPT, he was like, “Well, it’s AGI,” at the end of the call, and he hung up. It was literally the most casual declaration of AGI anyone’s ever heard.\nThey’re brought in on RSI, recursive improvement. One of the reasons for that is because their models can write software code, which is just a very useful task. It’s an economically useful task, but it’s also useful in the journey to AGI. World models probably can’t write software code unless you get the model to type on a keyboard. What does your version of RSI look like?\nOur version is robots that can build robots. It’s a recursive loop. You train the model to be great at manufacturing, to be dextrous, to gather materials, to be intelligent. It can train to then manufacture the next generation of robots.\nYou know what’s interesting about the AGI thing? Not to go back to self-driving cars, but in San Francisco, we have super intelligent drivers today. You can just look out in San Francisco, you’ll see Waymos everywhere, and Zoox now. There’s Tesla FSD everywhere. And then you go to, I don’t know, another town that bans self-driving cars and that doesn’t have them and you don’t have super intelligent drivers.\nOn one hand, Greg’s right, there is a super intelligence that is incredible and amazing, but yeah, you go to some industries, no one’s using it. I don’t know, it reminds me of some of the driverless car debates I had where people dismissed driverless cars without realizing this local expansion. Maybe that’s industry by industry.\nI live in New York where there are test Waymos and people have very skittish reactions to them. My friends who live in San Francisco say, “I think people like AI here more.” They’re more open to it because they just have these experiences all the time. But I’m curious, are you AGI pilled? Are you a believer that AGI is here?\nYeah, I am.\nI know you wrote a blog post talking about super intelligence and world models. There is a pretty big debate over whether you can get to, I don’t know, big AGI, the real AGI, without world models, without understanding the real world around you. My formulation of it is that I don’t believe that pure language is intelligence.\nThis formulation is under a lot of pressure as the models do more and more. But I truly don’t believe that pure language is the sum total of intelligence. The world models might be what adds to it. Do you foresee a world in which the frontier LLMs are working in concert with world models? Do you foresee a world in which they expand and take some of your market?\nDemis Hassabis, DeepMind’s… I don’t know what his title is these days. Founder?\nGuy.\n[Laughs] Yeah. Demis has talked at length about the need for world models in language and the need for there to be this working in concert with one another. One way you can see this is that a language model today is exposed to all of these RL environments, all of these tasks it’s said to get great at, and all of these environments today are handcrafted.\nAll these data companies, RL environment companies are cranking out tasks, like “here’s how to use Salesforce, here’s how to do this and that.” Language models get better at those tasks, but they’re very handcrafted, very specific.\nOne way to see a world model is that it’s the ultimate RL environment. You can place a language model in a world model, and the language model can be exposed to any task and any reward from being in that world model. That makes sense to me. That would take language models beyond where they are today.\nBut I think there’s a way that these two intelligences coexist. Using the human analogy, we have a world model in our mind that means muscle memory. We have cognitive intelligence. To be in the physical world, there is a connection between those two things sometimes. There’s a way they merge and live together for sure.\nThose live together to me. It feels like you have been wanting to talk about Freaky Friday, and I’ve been wanting to talk about Terminator this entire time.\nI haven’t seen Freaky Friday.\nIt’s a body switch movie, right? Isn’t that a body switch?\nYeah.\nWe got a yes from the audience. Face Off is the other movie that’s in my mind. What you’re describing is I’m just going to talk to a robot and it will understand what I want. It will reason out what it needs to do in the digital world and what it might need to do in the physical world, and off it goes.\nIt just occurs to me that the safety implications of that alone are off the charts because you have to solve alignment not in one domain, but in two.\nYes.\nAnd in the physical domain, there might not be monitorability in a way that makes sense in the same way that it does in the language domain. How would you impose even any set of rules, not even a regulatory structure, but just a set of common sense rules?\nThis, I believe, is this topic of alignment to human values, to human safety. And there are certain things you should say to the model, “You absolutely cannot do this,” just like you would to a language model to say—\nDo you think that kind of alignment works? I’ve had this debate with several people where infusing the model with a constitution Anthropic style, it might be effective, but it might have some very brittle limits.\nIt works to the extent that language models today are safeguarded. The language models we use are heavily safeguarded against us doing the things the world model can do. I think that works. If I was to try with Claude or GPT today to create a cyber attack, I’m very, very, very confident that that would not be possible with the safeguards that they put in place.\nBut I can go get some weird abliterated open weight model.\nYou could.\nRight. We all live in that world today.\nI see in physical intelligence the need then to have, on the physical robot itself, some redundancy. We did this in driverless cars, that if it just so turned out that the connection between the steering wheel and the actuators was broken, that there is a separate connector that’s there to pull the vehicle over to the side of the road.\nThere’s probably an equivalent in robots where on each robot, there is a physical constraint that prevents the robot from swinging their arms at a particular speed, from lifting mass that’s too heavy, and that’s physically constrained on the robot itself, regardless of our intelligence. You just need to solve this with a maraud of different things.\nThe safeguards are not just one thing the language model companies have done. There’s a series of systems that means that it prevents you from doing things. The same would be true of physical, but it’s definitely a highest stakes topic and something to absolutely get right.\nAs I talk to people who have lived and worked with humanoid robots, the fact that they’re heavy comes up a lot.\nYeah, absolutely.\nThere’s a lot of mass moving in your home.\nThey can fall on pets, fall on kids. It’s a real thing, for sure.\nHow do you account for that in the model itself? Or is that a separate control system as you’re describing?\nNo, not to pass the buck, but that’s mostly on the robot itself because the robot can die anytime, the battery dies or something like that. The robot itself needs to have a series of redundancies to say, “Oh, all my power went. I’m not just going to collapse on the floor. I’m going to go to a safe state. That safe state I can be around humans in.” That’s necessary for the robot companies to build.\nThat is an extra dimension because at least now when I use GPT or Claude, I’m just interfacing between GPT or Claude. With robots, you could be interfacing with multiple different systems. You have multiple manufacturers of robots in your house and different tasks and things like that makes it more complex.\nI feel like you can’t have a conversation about AI in 2026 without talking about China for at least five minutes.\nWe’re talking a lot about robots. They’re all made in China. The actuator industry alone is dominant in China. Maybe some set of American industrial policies will boost manufacturing here over time. Who knows? But you’re describing a model that will ultimately control hardware that is by and large made in China.\nHow does that work? Do you feel the same race with China pressure as the frontier AI labs?\nI think increasingly, in particular the last six months, there’s been this real surge of American and Western robotics companies building humanoids, building robot arms, building new types of robot. They have foreseen, and it didn’t take a genius really to foresee, that there are going to be limitations placed on the ability to buy Chinese hardware or utilize Chinese hardware.\nThat makes sense. It’s a physical thing in homes with cameras. That sounds like something that should be built in the U.S. The ecosystem has risen to the challenge of that and now we have many options for other humanoids and things like that.\nI want to end by just trying to sketch a picture of a computer with you. I’m very curious what a computer looks like five years from now. The entire Verge is built on the idea that computers are going to be phones. We had desktop computers, we made smartphones, and everything will change around the smartphone. I knew what 15 years of our coverage looked like.\nI have no idea what a computer looks like five years from now. There’s some version of a computer that looks exactly the same as a MacBook today and I’m running deterministic code on an ARM processor and that’s great. There’s some version of a computer where every single thing that happens is sent to a frontier model to write bespoke code from scratch.\nThat seems inefficient, but it also seems like what at least a dozen companies are building right now.\nThere’s another version of a computer where I talk to a frontier LLM and it communicates with your world model to accomplish some task. Maybe that task is using a deterministic computer in the form of a manufacturing line. There’s something about the computer system right now that I don’t know where the logic lives. I don’t know where the processor lives. I don’t know where the data lives. And then you have a robot arm.\nIn five years, what does the computer look like to you?\nI think it’s close to the Holodeck.\nOkay.\nThe idea that we can simulate worlds that are useful, interactive, beautiful, inspirational. I think that’s increasingly likely how we interface with machines.\nSo will I live in a virtual world? Or the machines will live in a virtual world?\nThe machines will be in the physical world and this is not dystopian, like we’re… What’s the Pixar movie with the overweight, obese people?\nWall-E.\nWall-E.\nOr also the Metaverse, I believe was another version.\nIt’s whatever we make it and we can make it amazing. I think on one hand, writing code superfast actually feels more Terminator to me than anything else.\nReally?\nThe idea that it could mega-speed code of anything that you could possibly imagine. I agree with the sentiment that that doesn’t feel like the future, to architect a system that’s just rapidly spewing out code. We can bypass that.\nThat’s why world models make sense to me. Our sensory inputs are the world, that’s what the world models are learning from, and thus they can simulate experiences that are useful, whether for robots or for humans. I see no reason why that shouldn’t exist.\nLet me push on this just one more time. I have this concept that I call “software brain” where anybody who interacts with a frontier model for long enough begins to see the world as a series of databases on the internet.\nYeah, that’s true.\n[Google CEO] Sundar Pichai has looked at me and literally said, “The web is just a series of databases.” And then you could get rid of the front end. Demis Hassabis says, “Maybe we’ll get rid of all the front end interfaces and our agents will just go poke at databases online and then we’ll rule the world.”\nIf you collapse humanity into a series of databases online, many things get flattened away. There’s some corollary to software brain in what you’re saying here, right? That the world model can simulate the next state in a digital simulation of the real world and then bring that into the real world and do something. Instead of “the world is a series of databases,” it’s like the world is a series of levers.\nThe world model will go and push all the buttons in the appropriate order and that will be how we affect action in the real world. That’s still an abstraction. It still creates an abstraction layer over reality.\nPart of my question is where does the computer live? And to what abstraction do we operate the computer? And the other one is like, “…And then what are we going to do?” How do you see that playing out?\nI’m the biggest Apple fanboy in the world. I grew up idolizing Steve Jobs and every Macworld WWDC. The reason I did that is that there was all this craft in the software that Apple built. The difference between Windows and Mac was the fact you had this experience that felt beautiful, well-thought-out.\nI think what I do feel about software today, increasingly — I know it’s easy to characterize as “slop,” but everything’s just looking the same. Everyone’s building the same thing.\nYou see the small caps and you know exactly where they came from.\nSee the small caps, 001, 002, these tells, right? I think increasingly, those will be worked out by the models. We’ve seen this over time. But I just can’t help but feel that, again, it’s not the leap that we were hoping it would be when growing up.\nYou picture sci-fi, and I don’t think you felt you wanted to be using software that is instantaneously generating websites. That doesn’t feel like the future. Again, I come back to the Holodeck as this more romantic, immersive, useful, new thing. That’s what I want, but I’m sure there’s lots of people that want [that].\nThis is my last question. When will we get to use a robot powered by one of your world models?\nYou can actually use this right now. If you came to our office, you’d see robots doing interesting things.\nJust plugging in lamps all day long?\nPlugging in lamps.\nI mean out in the world, mainstream.\n20 cents each time it does it.\nYou should build a coin operated lamp machine.\nWe should.\nThink about it.\nThat’s a great idea.\nAt a quarter, you’re going to make a tiny profit.\nYou just look at AI historically, you go from a thing that can do things sort of intelligently to a thing that can do a thing reliably, very intelligently. The time spent for that now is something like three months. You just have to look at language models to see what they were bad at three months before and three months now. They’re very good at certain things. The same will play out now in world models. You’ll see things where it works, but it could be faster, it could be smarter, more reliable.\nBut I have to ask you the version of the self-driving car question I asked everybody.\nYep.\nThat was always, when will I see a car without a steering wheel? Maybe that’s today. When will I see a robot just out in the world doing stuff, running on a world model?\nI think the true test of this is a humanoid in the home. It’s trust, it’s intelligence, all these things. In less than a year, you’ll have people in pockets of the country with a humanoid in their house, unloading dishwashers, cleaning up their kids’ rooms, tasks like that. Less than a year.\nAll right. Well, I’m holding you to it because I want that robot.\nPlease do.\nOliver, thank you so much for being on Decoder.\nThank you so much.\nQuestions or comments? Hit us up at decoder@theverge.com. We really do read every email!",
-    "pubDate": "2026-12-05T15:00:00.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Wir haben heute eine unterhaltsame Folge von Decoder – eine Live-Aufzeichnung, die wir auf der AWS re:Invent-Konferenz mit Oliver Cameron gemacht haben. Er ist der CEO von Odyssey, einem KI-Unternehmen, das sogenannte Weltmodelle entwickelt, mit denen Roboter und andere mechanische Geräte in der realen Welt gesteuert werden können. Oliver hat jahrelang an sich selbst gearbeitet...",
-    "titleDE": "So trainieren Sie Ihren Roboter mit Oliver Cameron, CEO von Odyssey"
   },
   {
     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -428,36 +518,6 @@
     "category": "news",
     "descriptionDE": "Berechtigte staatliche und lokale Behörden in Kalifornien können ChatGPT Enterprise ohne monatliche Plattformgebühr pro Benutzer und mit 50 % Ermäßigung auf die Nutzung erhalten. Erfahren Sie, wie Sie ein Angebot anfordern können.",
     "titleDE": "Erweiterung des KI-Zugangs für kalifornische Beamte"
-  },
-  {
-    "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-    "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-    "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…",
-    "pubDate": "2026-12-04T13:10:00.000Z",
-    "source": "MIT Tech Review",
-    "category": "trend",
-    "descriptionDE": "Dies ist die heutige Ausgabe von The Download, unserem Wochentags-Newsletter, der täglich einen Überblick über die aktuellen Entwicklungen in der Welt der Technologie bietet. Luftatmende Triebwerke liefern sich einen Wettlauf um die niedrigsten Erdumlaufbahnen. Ein internationaler Wettlauf um die Vorherrschaft über die sehr niedrige Erdumlaufbahn, die Region des Weltraums, die am nächsten ist...",
-    "titleDE": "Der Download: Luftatmende Satelliten und die Übernahme der Pharmaindustrie durch KI"
-  },
-  {
-    "title": "Here’s how AI is hijacking the drug industry from the inside",
-    "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-    "description": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
-    "pubDate": "2026-12-04T10:00:00.000Z",
-    "source": "MIT Tech Review",
-    "category": "trend",
-    "descriptionDE": "Im Film Captain Phillips mit Tom Hanks entert ein hungrig aussehender Pirat ein Frachtschiff und spricht den einprägsamen und bedrohlichen Satz: „Ich bin jetzt der Kapitän.“ In letzter Zeit scheint Anthropic, das Pionier-KI-Labor, das im Rahmen des größten Aktienangebots der Geschichte an die Börse ging, eine ähnliche Aussage zu machen wie ...",
-    "titleDE": "So kapert KI die Pharmaindustrie von innen"
-  },
-  {
-    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-    "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-    "description": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…",
-    "pubDate": "2026-12-04T10:00:00.000Z",
-    "source": "MIT Tech Review",
-    "category": "trend",
-    "descriptionDE": "Es findet ein internationaler Wettlauf um die Vorherrschaft über die sehr niedrige Erdumlaufbahn statt, die Region des Weltraums, die der Atmosphäre unseres Planeten am nächsten liegt. Mehrere Teams arbeiten an einer Technologie, die es Satelliten ermöglicht, über einen längeren Zeitraum in dieser Umlaufbahn zu bleiben. Dabei kommt ein neuartiges Antriebssystem zum Einsatz, mit dem Erdöl aufgenommen werden kann.",
-    "titleDE": "Luftatmende Triebwerke liefern sich einen Wettlauf um die niedrigsten Erdumlaufbahnen"
   },
   {
     "title": "Sierra completes 3 months of work in 2 days with Codex",
@@ -507,7 +567,7 @@
     "source": "OpenAI",
     "category": "news",
     "descriptionDE": "NightFalcon kombiniert den Geschäftskontext von Intuit mit den Cyber-Fähigkeiten von OpenAI, um Untersuchungen zu automatisieren und Abhilfemaßnahmen zu steuern.",
-    "titleDE": "Intuit und OpenAI entwickeln NightFalcon zur Absicherung komplexer Arbeitsabläufe"
+    "titleDE": "Intuit und OpenAI entwickeln NightFalcon, um komplexe Arbeitsabläufe abzusichern"
   },
   {
     "title": "3 Gemini holiday trends — and prompts to try",
@@ -536,87 +596,7 @@
     "pubDate": "2026-12-03T08:00:00.000Z",
     "source": "OpenAI",
     "category": "news",
-    "descriptionDE": "Oz Benamram, Chief AI Officer, erklärt, wie KI Anwälten helfen könnte, auf die frühere Arbeit der Kanzlei zurückzugreifen und gleichzeitig das rechtliche Urteil in ihren Händen zu behalten.",
+    "descriptionDE": "Oz Benamram, Chief AI Officer, erklärt, wie KI Anwälten dabei helfen könnte, auf die frühere Arbeit der Kanzlei zurückzugreifen und gleichzeitig das rechtliche Urteil in ihren Händen zu behalten.",
     "titleDE": "Pillsbury überdenkt den Zugang zu seinem kollektiven Rechtswissen neu"
-  },
-  {
-    "title": "The demand for frontier intelligence",
-    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-    "pubDate": "2026-12-02T20:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "OpenAI Economic Research untersucht, wie die geschäftliche Nutzung von Frontier Reasoning-Modellen zunimmt und wie die Nutzung je nach Rolle und Fähigkeiten variiert.",
-    "titleDE": "Die Nachfrage nach Grenzintelligenz"
-  },
-  {
-    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-    "link": "https://openai.com/business/customer-stories/leave-a-nest",
-    "description": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-    "pubDate": "2026-12-02T20:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "Am Tag vor einem Seminar entdeckte George Yoshidas Punkt eine veraltete Folie. Der CIO von Leave a Nest erzählt, wie sein Punkt ihm auch dabei hilft, IT-Anfragen in Slack zu bearbeiten.",
-    "titleDE": "Wie der CIO von Leave a Nest mit seinem Punkt eine veraltete Folie auffing"
-  },
-  {
-    "title": "Joint statement on transition to post-quantum cryptography",
-    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-    "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-    "pubDate": "2026-12-02T08:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI und Oracle unterstützen die Forderung der USA nach einer schnelleren Einführung der Post-Quanten-Kryptographiestandards des NIST.",
-    "titleDE": "Gemeinsame Erklärung zum Übergang zur Post-Quanten-Kryptographie"
-  },
-  {
-    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-    "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-    "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-    "pubDate": "2026-12-02T01:05:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "OpenAI und Salesforce erweitern ihre Partnerschaft, um Vertriebs-, Marketing- und Revenue-Workflows über das aktualisierte Plugin auf ChatGPT und Dots zu übertragen.",
-    "titleDE": "OpenAI und Salesforce erweitern ihre Partnerschaft, um Salesforce-Workflows auf ChatGPT und Dots zu übertragen"
-  },
-  {
-    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-    "link": "https://openai.com/business/customer-stories/godaddy",
-    "description": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-    "pubDate": "2026-12-02T00:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "GoDaddy nutzt OpenAI Daybreak, um die Codeüberprüfung und Schwachstellentriage zu beschleunigen, das Red Teaming zu stärken und Sicherheitstests in die Produktentwicklung zu integrieren.",
-    "titleDE": "Wie GoDaddy OpenAI Daybreak in die tägliche Sicherheitsarbeit integriert"
-  },
-  {
-    "title": "Momentic builds software tests that adapt as products change",
-    "link": "https://openai.com/business/customer-stories/momentic",
-    "description": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-    "pubDate": "2026-12-02T00:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "Mithilfe von GPT-6.2 Sol und GPT-6 Luna testen die Agenten von Momentic Arbeitsabläufe, Bug-Bash-Apps, diagnostizieren Fehler und mehr, sodass Ingenieure mehr Zeit zum Erstellen haben.",
-    "titleDE": "Momentic entwickelt Softwaretests, die sich an Produktänderungen anpassen"
-  },
-  {
-    "title": "Bringing dots to more people in ChatGPT",
-    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-    "pubDate": "2026-12-02T00:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "Dots sind jetzt weltweit mit ChatGPT Plus verfügbar. Holen Sie sich einen proaktiven Assistenten, der alltägliche Aufgaben erledigt, in Ihren Apps funktioniert und zu Hause und bei der Arbeit hilft.",
-    "titleDE": "Bringen Sie Punkte zu mehr Menschen in ChatGPT"
-  },
-  {
-    "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-    "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-    "description": "New algorithm is wildly impractical. Here's why it matters anyway.",
-    "pubDate": "2026-12-01T19:17:08.000Z",
-    "source": "Ars Technica",
-    "category": "news",
-    "descriptionDE": "Der neue Algorithmus ist völlig unpraktisch. Deshalb ist es trotzdem wichtig.",
-    "titleDE": "Vergessen Sie die Übertreibung. Hier erfahren Sie, was das Verschlüsselungspapier von Anthropic wirklich bedeutet."
   }
 ]
