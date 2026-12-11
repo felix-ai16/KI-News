@@ -1,5 +1,185 @@
 [
   {
+    "title": "VMware now requires “entitlement-verified logins” to access support articles",
+    "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+    "description": "This will boost \"platform security,\" Broadcom tells Ars.",
+    "pubDate": "2026-12-11T21:21:37.000Z",
+    "source": "Ars Technica",
+    "category": "news",
+    "descriptionDE": "Dies werde die „Plattformsicherheit“ erhöhen, sagt Broadcom gegenüber Ars.",
+    "titleDE": "VMware erfordert jetzt „berechtigungsverifizierte Anmeldungen“, um auf Support-Artikel zuzugreifen"
+  },
+  {
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "description": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+    "pubDate": "2026-12-11T20:57:05.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Die Colossus-Rechenzentren von SpaceX waren Gegenstand von Klagen wegen Lärmbelästigung. Vielleicht schafft eine Wand Abhilfe?",
+    "titleDE": "SpaceX baut eine 64 Fuß hohe Mauer um sein Rechenzentrum. Wird es Beschwerden stoppen?"
+  },
+  {
+    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "description": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly.\nThe result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and  …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-11T19:00:00.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "OpenAI bringt GPT-6.3 Astra auf den Markt, sein neues, effizienteres Flaggschiff-KI-Modell, das nach Angaben des Unternehmens erstmals Audio und Video nativ wahrnehmen kann. Anstatt jetzt Tools zu verwenden, die Bewegung und Ton zunächst in Standbilder und Texttranskripte zerlegen, kann GPT-6.3 Astra diese Informationen verarbeiten ...",
+    "titleDE": "OpenAI sagt, dass GPT-6.3 Astra jetzt Video und Audio nativ versteht"
+  },
+  {
+    "title": "Introducing GPT‑6.3 Astra",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "pubDate": "2026-12-11T19:00:00.000Z",
+    "source": "OpenAI",
+    "category": "news",
+    "descriptionDE": "Wir stellen GPT-6.3 Astra vor, unser neues Flaggschiffmodell für Ihre härteste Arbeit.",
+    "titleDE": "Wir stellen vor: GPT-6.3 Astra"
+  },
+  {
+    "title": "Why dim software factories are the way forward",
+    "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+    "description": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
+    "pubDate": "2026-12-11T18:23:07.000Z",
+    "source": "MIT Tech Review",
+    "category": "trend",
+    "descriptionDE": "In den 1980er-Jahren waren die meisten Automobile noch nicht so gut gebaut wie heute. Oftmals passten die Teile nicht ganz zusammen und mussten vom Fließband noch bearbeitet werden. Die Hersteller bauten auf Volumen, mit der Einstellung „Fix-at-the-End“. Dann, im Jahr 1992, veranstaltete Lexus (die Luxusmarke von Toyota) eine Komm...",
+    "titleDE": "Warum dunkle Softwarefabriken der Weg in die Zukunft sind"
+  },
+  {
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "description": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+    "pubDate": "2026-12-11T16:10:27.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Karman behauptet, dass seine HPU, die 10 Megawatt Wärme bewegen kann, fünf herkömmliche Kältemaschinen ersetzen und dabei 10 % weniger Strom verbrauchen kann.",
+    "titleDE": "Von SpaceX inspiriertes Wärmepumpen-Startup sammelt 320 Millionen US-Dollar für die Kühlung von Rechenzentren"
+  },
+  {
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "description": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+    "pubDate": "2026-12-11T16:05:06.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "US-Beamte erwägen eine „sanfte Verstaatlichung“ der KI, aber ausländische Staatsbürgerschaft, Drogenkonsum und unkonventionelle Lebensstile könnten die Sicherheitsüberprüfung für einige der gefragtesten KI-Forscher im Silicon Valley erschweren.",
+    "titleDE": "Sex, Drogen und Sicherheitsüberprüfungen: Das Problem mit der Verstaatlichung von KI"
+  },
+  {
+    "title": "Jensen Huang had another bad day in Congress",
+    "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "description": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+    "pubDate": "2026-12-11T15:59:27.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "„Ich weiß nicht, ob es sich um kriminelle Aktivitäten oder einfach nur um unglaubliche Fahrlässigkeit handelt“, sagte der Abgeordnete Pat Fallon gegenüber Reportern. „Es ist einfach nichts Gutes.“",
+    "titleDE": "Jensen Huang hatte einen weiteren schlechten Tag im Kongress"
+  },
+  {
+    "title": "The minimalist phones are starting to figure it out",
+    "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+    "description": "The Light Phone III is one of the phones finding a way to be everything we need, without being a smartphone. | Photo: David Pierce / The Verge\t\n\nFor more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone was at one point an E Ink gizmo the size of a credit card that could only make phone calls, but now is a squared black slab of metal and plastic that has a touchscreen and a camera - and a navigation app, and a music player.\nAnd still the one other things keep coming. Some users desperately need a QR code reader. Others can't live without Spotify. Without a two-fa …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-11T15:00:00.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Das Light Phone III ist eines der Telefone, die es schaffen, alles zu bieten, was wir brauchen, ohne ein Smartphone zu sein. | Foto: David Pierce / The Verge Seit mehr als einem Jahrzehnt hört das Team, das das Light Phone entwickelt, immer wieder das gleiche Feedback. Ich liebe dein Telefon, sagen die Leute immer, ...",
+    "titleDE": "Die minimalistischen Telefone fangen an, es herauszufinden"
+  },
+  {
+    "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+    "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+    "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies.  That’s the hope of…",
+    "pubDate": "2026-12-11T13:10:00.000Z",
+    "source": "MIT Tech Review",
+    "category": "trend",
+    "descriptionDE": "Dies ist die heutige Ausgabe von The Download, unserem Wochentags-Newsletter, der täglich einen Überblick über die aktuellen Entwicklungen in der Welt der Technologie bietet. KI dringt in die IVF ein. Wir wissen nicht, ob es tatsächlich hilft. Künstliche Intelligenz dringt rasant in die Medizin ein – und könnte sogar Menschen helfen ...",
+    "titleDE": "Der Download: AIs IVF-Wagnis und Nvidias Anti-Schmuggel-Plan"
+  },
+  {
+    "title": "Meta’s Muse Charm is a little too cute",
+    "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+    "description": "Aw, just look at that guy.\t\n\nThe Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for.\nI mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't mediated by Apple or Google. But as for, like, real people? I'm confused. The Muse Charm looks like an oversized smartwatch without a strap, but it doesn't do many of the things I use my smartwatch for, like relaying my notifications when my phone is somewhere else.\nIt's a little machine designed to run one app: Meta's Muse agent. It has a 2-inch OLED display and cameras on both the front …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-11T13:00:00.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Oh, schau dir nur diesen Kerl an. Der Muse Charm macht seinem Namen alle Ehre: Er ist bezaubernd. Aber nachdem ich es eine Woche lang benutzt habe, kann ich beim besten Willen nicht sagen, für wen es gedacht ist. Ich meine, ich weiß, für wen es ist. Es ist für Mark Zuckerberg, der Ihnen ein Stück Hardware in die Hände bekommen möchte, das nicht von Apple vermittelt wird ...",
+    "titleDE": "Metas Muse Charm ist etwas zu süß"
+  },
+  {
+    "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+    "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "description": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison.\n\"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at the Council on Foreign Relations on Wednesday. \"The executives who set loose AI that puts people at risk should face serious consequences, even jail time, if someone gets hurt.\"\nFresh off of last week's high-profile grilling of Nvidia CEO Jensen Huang in the Banking Committee, Warren laid out her top priorities for regulat …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-11T13:00:00.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Senatorin Elizabeth Warren (D-MA) ist bereit, ihre Macht als neue Vorsitzende des Bankenausschusses des Senats zu nutzen, um die KI einzudämmen – auch wenn das bedeutet, Führungskräften mit Gefängnis zu drohen. „Unternehmen und Führungskräfte sollten sich der zivil- und strafrechtlichen Verantwortung für Schäden, die ihre KI-Modelle verursachen, nicht entziehen können“, sagte Warr...",
+    "titleDE": "Elizabeth Warren schärft ihre Messer für die KI-Industrie"
+  },
+  {
+    "title": "Four not-quite-breakthroughs that will shape 2027",
+    "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+    "description": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will…",
+    "pubDate": "2026-12-11T10:00:00.000Z",
+    "source": "MIT Tech Review",
+    "category": "trend",
+    "descriptionDE": "Jedes Jahr erstellt unsere Nachrichtenredaktion eine Liste mit 10 bahnbrechenden Technologien. Es ist eines unserer Lieblingsprojekte und eines, über das wir viel nachgedacht haben. Wir hoffen, dass es unserem Publikum hilft, zu erkennen, welche Fortschritte Ihre Aufmerksamkeit wirklich wert sind. Dies ist nicht diese Liste. Seien Sie versichert, die Ausgabe 2027 von 10 Breakthrou...",
+    "titleDE": "Vier nicht ganz bahnbrechende Durchbrüche, die das Jahr 2027 prägen werden"
+  },
+  {
+    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+    "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+    "description": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid…",
+    "pubDate": "2026-12-11T10:00:00.000Z",
+    "source": "MIT Tech Review",
+    "category": "trend",
+    "descriptionDE": "Künstliche Intelligenz dringt rasch in die Medizin ein. KI-Tools werden verwendet, um Arzttermine zu transkribieren, Patienten zu selektieren und Scans zu analysieren. Und vielleicht können sie Menschen sogar dabei helfen, Kinder zu bekommen. Das ist die Hoffnung vieler Ärzte und Wissenschaftler, die nach Möglichkeiten suchen, die IVF mithilfe von KI zu verbessern ...",
+    "titleDE": "KI dringt in die IVF ein. Wir wissen nicht, ob es tatsächlich hilft."
+  },
+  {
+    "title": "After outcry, Chamberlain decides it doesn’t own your data",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+    "description": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. It edited the document today to remove a lot - but not all - of the worrying language.\nThe January 6th Terms of Service now clearly state that Chamberlain Group (CG) does not own your content, and that any AI training on your videos will be opt-in.\n\"As between you and CG, you retain all of your ownership rights in  …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-11T09:07:13.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Am Freitag haben wir Ihnen in den neuen MyQ-Nutzungsbedingungen, die am 6. Januar für Chamberlain- und Liftmaster-Öffner und -Kameras in Kraft treten, erzählt, dass sich der Garagentoröffner-Riese Chamberlain scheinbar eine ewige Lizenz gegeben hat, mit Ihren Daten alles zu machen, was er will, einschließlich der Schulung von KI. Aber es scheint, dass das Unternehmen ...",
+    "titleDE": "Nach einem Aufschrei entscheidet Chamberlain, dass Ihre Daten nicht im Besitz des Unternehmens sind"
+  },
+  {
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "description": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+    "pubDate": "2026-12-11T07:41:20.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Instinct ist nicht der einzige KI-Agent, der von WhatsApp verdrängt wird. Startups wie Twin sind es auch.",
+    "titleDE": "Der KI-Agent Instinct führt vor der Entfernung von WhatsApp eine eigene App ein"
+  },
+  {
+    "title": "Nvidia’s stock gives back its Huang bump entirely",
+    "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "description": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+    "pubDate": "2026-12-11T00:55:42.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Jensen Huang wurde am 23. November wie ein Held empfangen. Weniger als drei Wochen später hat die Nvidia-Aktie praktisch alle damit verbundenen Gewinne wieder abgegeben.",
+    "titleDE": "Die Nvidia-Aktie gibt ihren Huang-Anstieg vollständig zurück"
+  },
+  {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "pubDate": "2026-12-11T00:00:00.000Z",
+    "source": "OpenAI",
+    "category": "news",
+    "descriptionDE": "Mozilla meldete, in etwa dreiwöchigen Tests mit GPT-6 Cyber ​​146 Firefox-Fehler gefunden zu haben. Seine Browser-Ingenieure bewerten die Ergebnisse und überprüfen Korrekturen, bevor sie die Benutzer erreichen.",
+    "titleDE": "Wie Mozilla GPT-6 Cyber ​​nutzte, um 146 Firefox-Fehler zu finden"
+  },
+  {
     "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
     "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
     "description": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac.\nAs part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple also added a dedicated home screen Siri icon as another way to jump into a …\nRead the full story at The Verge.",
@@ -32,11 +212,11 @@
   {
     "title": "Google engineer resigns over ‘reckless pace of AI development’",
     "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-    "description": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+    "description": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
     "pubDate": "2026-12-10T21:14:59.000Z",
     "source": "TechCrunch",
     "category": "news",
-    "descriptionDE": "Nach 14 Jahren bei Google ist der Ingenieur Jeff Klinger öffentlich zurückgetreten, weil das Unternehmen mit seiner Haltung zum Bau von KI-Waffen und seinem „rücksichtslosen Tempo bei der KI-Entwicklung“ gebrochen hat.",
+    "descriptionDE": "Nach 14 Jahren bei Google ist der Ingenieur Jeff Klingner öffentlich zurückgetreten, weil das Unternehmen mit seiner Haltung zum Bau von KI-Waffen und seinem „rücksichtslosen Tempo bei der KI-Entwicklung“ gebrochen hat.",
     "titleDE": "Google-Ingenieur tritt wegen „rücksichtslosem Tempo der KI-Entwicklung“ zurück"
   },
   {
@@ -180,16 +360,6 @@
     "titleDE": "Das Anthropic-Rechenzentrum von Nscale liegt auf Eis, da die Sparmaßnahmen von Nvidia schwerwiegend sind"
   },
   {
-    "title": "I wore Google’s trendy new AI glasses for a week",
-    "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-    "description": "A stranger AND a coworker said I looked like a bad bitch in the Gentle Monsters.\t\n\nEarlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top pick, a La Colombe a short walk away, looked great.\nBut as I tried to relay this information to the person I was grabbing coffee with, Gemini kept butting in. And on our short walk to the cafe, the AI first directed me down the wrong street and then cued me to make a left turn way too late.\nThese are the ups and downs of living with Google's fi …\nRead the full story at The Verge.",
-    "pubDate": "2026-12-10T14:00:00.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Ein Fremder UND ein Kollege sagten, ich sehe aus wie eine böse Schlampe in den Gentle Monsters. Anfang dieser Woche stand ich vor der New York Public Library und schrie über den Lärm der Taxis hinweg, ich solle mit Gemini plaudern. Der KI-Assistent, der durch eine Android-XR-Brille auf meinem Kopf zuhörte, empfahl mir ein paar neue …",
-    "titleDE": "Ich habe eine Woche lang die trendige neue KI-Brille von Google getragen"
-  },
-  {
     "title": "Honoring human rights defenders",
     "link": "https://openai.com/index/honoring-human-rights-defenders",
     "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
@@ -280,16 +450,6 @@
     "titleDE": "Nvidia hat gerade eine Reihe neuer Warnungen vor Problemen mit seinem Geschäft herausgegeben"
   },
   {
-    "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-    "description": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\"\nThe news arrives a day after reports of updated filings in lawsuits against OpenAI concerning the Tumbler Ridge mass shooting in Canada that killed eight people and injured at least 25. Families of the victims have accused OpenAI of failing to refer the suspected sh …\nRead the full story at The Verge.",
-    "pubDate": "2026-12-09T23:19:04.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "OpenAI hat neue Sicherheitsvorkehrungen in ChatGPT detailliert beschrieben, um in Gespräche einzugreifen, die „andauerndes und besorgniserregendes Interesse an Gewalt zeigen“, einschließlich automatisierter Warnungen im Chat, Beendigung von Gesprächen und Pausieren des Benutzerkontozugriffs. Es wird behauptet, dass in Tests Konten mit aktivierten Schutzmaßnahmen 43 ... gesendet haben.",
-    "titleDE": "OpenAI sagt, dass ChatGPT neue Interventionen für Gespräche bietet, bei denen ein „Risiko von Gewalt“ für andere besteht"
-  },
-  {
     "title": "Try your Google AI Ultra plan in eligible coding agents",
     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
     "description": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
@@ -340,26 +500,6 @@
     "titleDE": "World Mechanics startet mit 30 Millionen US-Dollar, um einen Blick in die KI zu werfen, die Roboter antreibt"
   },
   {
-    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-    "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-    "description": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-    "pubDate": "2026-12-09T20:53:13.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Die republikanischen Gesetzgeber stehen möglicherweise stärker unter dem Druck ihrer Wähler, nachdem die Zwischenwahlen gezeigt haben, wie unbeliebt Datenzentren bei den Wählern sind.",
-    "titleDE": "Senator Hawley stellt einen Gesetzentwurf zum Moratorium für Rechenzentren vor, den ersten von einem Republikaner"
-  },
-  {
-    "title": "AI’s Jevons paradox may be losing steam",
-    "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-    "description": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-    "pubDate": "2026-12-09T20:04:30.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Neue Untersuchungen von Citadel Securities und der Unternehmensausgabenplattform Ramp deuten darauf hin, dass das Jevons-Paradoxon der KI, das den Boom der KI-Infrastrukturausgaben gerechtfertigt hat, allmählich Risse zeigt.",
-    "titleDE": "Das Jevons-Paradoxon der KI verliert möglicherweise an Kraft"
-  },
-  {
     "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
     "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
     "description": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
@@ -368,26 +508,6 @@
     "category": "news",
     "descriptionDE": "Backblaze hat auch im Jahr 2021 versehentlich ein Facebook-Pixel zu einigen Seiten seiner Website hinzugefügt.",
     "titleDE": "Ein Backblaze-Kunde hat ein Tracking-Pixel gefunden, das Benutzerdateinamen an LinkedIn gesendet hat"
-  },
-  {
-    "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-    "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-    "description": "Anthropic is also releasing a curated page of public artifacts.",
-    "pubDate": "2026-12-09T19:00:00.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Anthropic veröffentlicht außerdem eine kuratierte Seite mit öffentlichen Artefakten.",
-    "titleDE": "Auf Claudes neuer Erkundungsseite können Sie Artefakte finden, die von Ihren Kollegen erstellt wurden"
-  },
-  {
-    "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-    "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-    "description": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. \nOn Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed in to add, \"And it won't even require a quantum computer it turns out…\", which some have read as an allusion to the recent announcement by OpenAI and Anthropic that they had found \"weaknesses\" in the cryptography underlying much of the internet.\n\n\nAnd it won't even require a quantum computer it t …\n\n\nRead the full story at The Verge.",
-    "pubDate": "2026-12-09T18:20:18.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Matthew Prince, CEO von Cloudflare, hat einen Feuersturm auf X entfacht und die Krypto-Community gegen sich aufgebracht, nachdem er vage auf Sicherheitslücken bei Bitcoin hingewiesen hatte. Am Dienstag zitierte Prince den X-Benutzer Sami Ferahi. Ferahi schlug gegen Bitcoin-Inhaber vor und warf ihnen vor, naiv zu sein und die Herausforderung nicht anzunehmen...",
-    "titleDE": "Die Sicherheitswarnung von Matthew Prince hat X zu Krypto im Vergleich zu Cloudflare gemacht"
   },
   {
     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
@@ -400,46 +520,6 @@
     "titleDE": "OpenAI und Moonshot arbeiten zusammen, um frühere Interventionen einzuführen, um gewaltbedingte Schäden zu verhindern"
   },
   {
-    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-    "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-    "description": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-    "pubDate": "2026-12-09T17:50:19.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Durch die Erweiterung wird Muse mehr Menschen in einem Format vorgestellt, das ihnen bereits bekannt vorkommt – einer Messaging-App –, anstatt dass sie eine separate Anwendung herunterladen müssen, nur um den KI-Assistenten auszuführen.",
-    "titleDE": "Während Google seinen KI-Agenten „Minis“ auf den Markt bringt, kommt Metas Muse in den Messenger"
-  },
-  {
-    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-    "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-    "description": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-    "pubDate": "2026-12-09T17:47:47.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Auf ChatGPT folgten Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail und CapCut.",
-    "titleDE": "ChatGPT ist erneut die am häufigsten heruntergeladene kostenlose iPhone-App von Apple in den USA"
-  },
-  {
-    "title": "The transition to post-quantum cryptography is urgent but confusing",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-    "description": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some of the cryptography that protects the internet,\" we may need to revisit that assumption. Urgently.\nExperts tell The Verge there are still a lot of unanswered questions about the nature of the potential threat, and the speed with which we need to act to address it. The confusion and panic o …\nRead the full story at The Verge.",
-    "pubDate": "2026-12-09T17:34:17.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Die Sicherheit eines Großteils des Internets beruht auf der Annahme, dass einige mathematische Probleme einfach zu schwer zu lösen sind. Aber zwischen der Veröffentlichung von Leitlinien der NSA zur Notwendigkeit, „den Übergang zur Post-Quanten-Kryptographie sofort zu beschleunigen“, und der Alarmierung der weltweiten Technologiegiganten …",
-    "titleDE": "Der Übergang zur Post-Quanten-Kryptographie ist dringend, aber verwirrend"
-  },
-  {
-    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-    "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-    "description": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-    "pubDate": "2026-12-09T17:00:00.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Hercules, unterstützt von General Catalyst und a16z, zielt darauf ab, Unternehmen dabei zu helfen, Standardsoftware durch KI-generierte benutzerdefinierte Anwendungen zu ersetzen.",
-    "titleDE": "Gründer, der Fig an Amazon verkauft hat, sammelt 41 Millionen US-Dollar, um Vibe-Coding in Unternehmen einzuführen"
-  },
-  {
     "title": "We’re co-designing an AI research assistant for policymakers.",
     "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
     "description": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
@@ -447,7 +527,7 @@
     "source": "Google AI",
     "category": "news",
     "descriptionDE": "Google ist Mitgestalter von Policy Compass, einem KI-Assistenten, der politischen Entscheidungsträgern beim Testen von Richtlinienentwürfen in Südafrika helfen soll. Holen Sie sich die Details.",
-    "titleDE": "Wir entwickeln gemeinsam einen KI-Forschungsassistenten für politische Entscheidungsträger."
+    "titleDE": "Wir sind an der Entwicklung eines KI-Forschungsassistenten für politische Entscheidungsträger beteiligt."
   },
   {
     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -468,16 +548,6 @@
     "category": "trend",
     "descriptionDE": "Im April 2025 veröffentlichte eine gemeinnützige Forschungsgruppe namens AI Futures Project einen einflussreichen Bericht mit dem Titel „AI 2027“, in dem versucht wurde, äußerst detailliert vorherzusagen, wie sich die KI in den folgenden Monaten und Jahren entwickeln könnte. Sein Hauptautor Daniel Kokotajlo war ein ehemaliger OpenAI-Forscher, der ...",
     "titleDE": "Ein wegweisender Bericht prognostiziert den Untergang der KI bis 2030. Wir haben überprüft, ob sie auf dem richtigen Weg ist"
-  },
-  {
-    "title": "Google is rolling out its Gemini AI agent for work",
-    "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-    "description": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use.\nThe Gemini agent runs in the cloud, meaning you can give it a task on one device and check on the results on another. Because it's connected to your Google Workspace, it can pull information from things like your email, documents, and calendar to get things done and help you stay organized. With Minis, you can create AI agents with dedicated functions a …\nRead the full story at The Verge.",
-    "pubDate": "2026-12-09T14:30:00.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Google führt jetzt weltweit den Gemini-Agenten ein, einen arbeitsorientierten KI-Agenten, der Aufgaben innerhalb von Google Workspace-Produkten und anderen verbundenen Diensten wie Slack erledigen kann, und kündigt außerdem an, dass Menschen in der Lage sein werden, spezielle „Minis“-KI-Agenten für den Einzel- oder Teamgebrauch zu erstellen. Das Juwel...",
-    "titleDE": "Google führt seinen Gemini-KI-Agenten für die Arbeit ein"
   },
   {
     "title": "Fraud prevention as a catalyst for growth",
@@ -517,7 +587,7 @@
     "source": "Ars Technica",
     "category": "news",
     "descriptionDE": "Führungskräfte lassen Tests vor der Veröffentlichung durchführen oder Modelle stoppen, die als „zu gefährlich“ erachtet werden.",
-    "titleDE": "Laut Microsoft-Präsident kommunizieren KI-Modelle mit „Sprachen“, die Menschen nicht verstehen"
+    "titleDE": "Der Präsident von Microsoft sagt, dass KI-Modelle eine „Sprache“ verwenden, die Menschen nicht verstehen"
   },
   {
     "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -528,16 +598,6 @@
     "category": "news",
     "descriptionDE": "Erfahren Sie, wie OpenAI Codex verwendet, um die Reaktion auf Schwachstellen zu koordinieren, Risiken für Softwareprodukte zu bewerten und Abwehrmaßnahmen zu testen, bevor Patches verfügbar sind.",
     "titleDE": "Skalierung einer koordinierten Reaktion auf kritische Schwachstellen"
-  },
-  {
-    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-    "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-    "description": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
-    "pubDate": "2026-12-08T17:00:00.000Z",
-    "source": "MIT Tech Review",
-    "category": "trend",
-    "descriptionDE": "Niantic Spatial hat Vega vorgestellt, ein KI-Modell, das Fotos und Sensordaten viel schneller als bisher in eine genaue 3D-Karte der realen Welt umwandeln kann. Das Unternehmen – ein Spin-out von Niantic, das das äußerst beliebte Handyspiel Pokémon Go entwickelt hat – sagt, dass das Modell Maschinen dabei helfen wird, sich durch ... zu navigieren.",
-    "titleDE": "Der Schöpfer von Pokémon Go hat ein KI-Modell erstellt, das die reale Welt widerspiegelt"
   },
   {
     "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
@@ -558,36 +618,6 @@
     "category": "news",
     "descriptionDE": "Überprüfen Sie Ihre Ergebnisse für 2026 mit Ask Advisor in Google Analytics. Nutzen Sie die Erkenntnisse von Gemini im Gespräch, um die Leistung zu diagnostizieren. Holen Sie sich die Details.",
     "titleDE": "Sehen Sie mit Ask Advisor in Google Analytics, was im Jahr 2026 funktioniert hat, bevor Sie 2027 planen."
-  },
-  {
-    "title": "Energy Systems for the Future",
-    "link": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
-    "description": "",
-    "pubDate": "2026-12-08T15:54:39.000Z",
-    "source": "MIT Tech Review",
-    "category": "trend",
-    "descriptionDE": "",
-    "titleDE": "Energiesysteme für die Zukunft"
-  },
-  {
-    "title": "The Download: The retro tech revival and AI’s communication problem",
-    "link": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
-    "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year,…",
-    "pubDate": "2026-12-08T13:10:00.000Z",
-    "source": "MIT Tech Review",
-    "category": "trend",
-    "descriptionDE": "Dies ist die heutige Ausgabe von The Download, unserem Wochentags-Newsletter, der täglich einen Überblick über die aktuellen Entwicklungen in der Welt der Technologie bietet. Warum Nostalgie und Retro-Technologie dieses Jahr zum Mainstream wurden Die Auseinandersetzung mit Retro-Technologie war früher eine Nischenbeschäftigung, die einem den Ruf eines Idioten einbrachte, aber im Laufe der Zeit ...",
-    "titleDE": "Der Download: Das Retro-Tech-Revival und das Kommunikationsproblem der KI"
-  },
-  {
-    "title": "Why nostalgia and retro tech went mainstream this year",
-    "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
-    "description": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers.  As befits a streamer whose…",
-    "pubDate": "2026-12-08T09:40:15.000Z",
-    "source": "MIT Tech Review",
-    "category": "trend",
-    "descriptionDE": "Kari Lawler ist keine typische Mittzwanzigerin. Über das neueste Smartphone zu reden ist nicht ihr Ding. Aber wenn man den Commodore Amiga A500 erwähnt, einen Computer aus dem Jahr 1987, leuchten ihre Augen. Lawler, ein YouTuber, hat 100.000 Follower, indem er an alter Technologie herumbastelte, von Game Boys bis zu den frühen 1980er-Jahren.",
-    "titleDE": "Warum Nostalgie und Retro-Technologie dieses Jahr zum Mainstream wurden"
   },
   {
     "title": "Perplexity builds and secures AI search with Codex and Daybreak",
@@ -628,25 +658,5 @@
     "category": "news",
     "descriptionDE": "OpenAI und Anthropic berichten über Schwachstellen in einigen online verwendeten Kryptografien und unterstützen eine schnellere Einführung der Post-Quantum-Standards des NIST, die davon nicht betroffen sind.",
     "titleDE": "Gemeinsame Erklärung von OpenAI und Anthropic zu den jüngsten Fortschritten in der Kryptographie"
-  },
-  {
-    "title": "Expanding AI access for California’s public servants",
-    "link": "https://openai.com/index/expanding-ai-access-california-government",
-    "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-    "pubDate": "2026-12-04T16:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "Berechtigte staatliche und lokale Behörden in Kalifornien können ChatGPT Enterprise ohne monatliche Plattformgebühr pro Benutzer und mit 50 % Ermäßigung auf die Nutzung erhalten. Erfahren Sie, wie Sie ein Angebot anfordern können.",
-    "titleDE": "Erweiterung des KI-Zugangs für kalifornische Beamte"
-  },
-  {
-    "title": "Sierra completes 3 months of work in 2 days with Codex",
-    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-    "pubDate": "2026-12-04T00:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "Sierra nutzt Codex, um eine interne KI-Plattform aufzubauen und zu skalieren, die Mitarbeitern hilft, Antworten zu finden, sich auf Besprechungen vorzubereiten, Code zu versenden und mehr.",
-    "titleDE": "Sierra erledigt 3 Monate Arbeit in 2 Tagen mit Codex"
   }
 ]
