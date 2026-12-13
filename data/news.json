@@ -1,5 +1,35 @@
 [
   {
+    "title": "Claude users’ biggest request is AI safety",
+    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "pubDate": "2026-12-13T19:33:17.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Anthropic befragte 490.074 Claude- und Claude-Code-Benutzer dazu, wie sich KI auf ihr Leben ausgewirkt hat und was sie vom Unternehmen erwarten.",
+    "titleDE": "Der größte Wunsch der Claude-Benutzer ist die KI-Sicherheit"
+  },
+  {
+    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "description": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "pubDate": "2026-12-13T16:00:00.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Diese Videos spiegeln von den Wikingern inspirierte Bilder wider, die in rechtsextremen politischen Bewegungen zu finden sind.",
+    "titleDE": "Der KI-Wikinger-Schwachsinn, der im Internet kursiert, hat noch mehr zu bieten"
+  },
+  {
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "description": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "pubDate": "2026-12-13T15:00:00.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Forscher haben ein ungewöhnliches Tool identifiziert, das dabei helfen könnte, die wachsende Bedrohung durch KI-gestützte Cyberangriffe zu bekämpfen.",
+    "titleDE": "Forscher fanden heraus, dass Videospiele wie Tetris KI-Cyberangriffe behindern können"
+  },
+  {
     "title": "Google may have paused its work with data labeling startup Mercor",
     "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
     "description": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
@@ -236,7 +266,7 @@
     "pubDate": "2026-12-11T07:41:20.000Z",
     "source": "TechCrunch",
     "category": "news",
-    "descriptionDE": "Instinct ist nicht der einzige KI-Agent, der von WhatsApp verdrängt wird. Startups wie Twin sind es auch.",
+    "descriptionDE": "Instinct ist nicht der einzige KI-Agent, der von WhatsApp verdrängt wird; Startups wie Twin sind es auch.",
     "titleDE": "Der KI-Agent Instinct führt vor der Entfernung von WhatsApp eine eigene App ein"
   },
   {
@@ -256,7 +286,7 @@
     "pubDate": "2026-12-11T00:00:00.000Z",
     "source": "OpenAI",
     "category": "news",
-    "descriptionDE": "Mozilla meldete, in etwa dreiwöchigen Tests mit GPT-6 Cyber ​​146 Firefox-Fehler gefunden zu haben. Seine Browser-Ingenieure bewerten die Ergebnisse und überprüfen Korrekturen, bevor sie die Benutzer erreichen.",
+    "descriptionDE": "Mozilla meldete, in etwa dreiwöchigen Tests mit GPT-6 Cyber ​​146 Firefox-Fehler gefunden zu haben. Seine Browser-Ingenieure bewerten die Ergebnisse und prüfen Korrekturen, bevor sie die Benutzer erreichen.",
     "titleDE": "Wie Mozilla GPT-6 Cyber ​​nutzte, um 146 Firefox-Fehler zu finden"
   },
   {
@@ -397,7 +427,7 @@
     "source": "TechCrunch",
     "category": "news",
     "descriptionDE": "Nvidias Sparmaßnahmen scheinen Nscale zu treffen, das den Bau eines Rechenzentrums für Anthropic stoppt.",
-    "titleDE": "Das Anthropic-Rechenzentrum von Nscale liegt auf Eis, da die Sparmaßnahmen von Nvidia schwerwiegend sind"
+    "titleDE": "Das Anthropic-Rechenzentrum von Nscale bleibt auf Eis, da die Sparmaßnahmen von Nvidia schwerwiegend sind"
   },
   {
     "title": "Honoring human rights defenders",
@@ -418,16 +448,6 @@
     "category": "trend",
     "descriptionDE": "Dies ist die heutige Ausgabe von The Download, unserem Wochentags-Newsletter, der täglich einen Überblick über die aktuellen Entwicklungen in der Welt der Technologie bietet. Ein wegweisender Bericht prognostiziert den Untergang der KI bis 2030. Wir haben geprüft, ob sie auf dem richtigen Weg ist. Im April 2025 veröffentlichte das AI Futures Project „AI 2027“, einen einflussreichen Bericht, der...",
     "titleDE": "Der Download: Eine KI-Weltuntergangsprognose und das Ende der Tankstellen"
-  },
-  {
-    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-    "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-    "description": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-    "pubDate": "2026-12-10T13:00:00.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Die Bewertung von Conduct ist in weniger als sechs Monaten um das 4,5-Fache gestiegen, da die Anleger verstärkt auf die KI-gesteuerte Softwaremodernisierung für Unternehmen setzen.",
-    "titleDE": "Palantir-Absolventen erzielten einen Wert von 1,35 Milliarden US-Dollar und setzten darauf, was KI-Codierungstools übersehen"
   },
   {
     "title": "Additional privacy information for Australian users",
@@ -470,26 +490,6 @@
     "titleDE": "Rekonstruktion molekularer Strukturen mit KI"
   },
   {
-    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-    "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-    "description": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-    "pubDate": "2026-12-10T02:00:00.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Pei sagte, dass Nothing in seinen Prozessen noch kein KI-natives Unternehmen sei und er möchte, dass es schneller voranschreitet.",
-    "titleDE": "„Nichts will größer sein als ein Herausforderer bei KI-Wearables“, sagt Carl Pei"
-  },
-  {
-    "title": "Nvidia just issued a slew of new warnings about problems with its business",
-    "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-    "description": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-    "pubDate": "2026-12-10T00:38:14.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Nvidias offizielles 10-Q war überfüllt mit Warnungen und Eingeständnissen bezüglich seiner geschäftlichen Probleme, die von Export-Compliance über China-Verkäufe bis hin zu Neocloud-Problemen reichten.",
-    "titleDE": "Nvidia hat gerade eine Reihe neuer Warnungen vor Problemen mit seinem Geschäft herausgegeben"
-  },
-  {
     "title": "Try your Google AI Ultra plan in eligible coding agents",
     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
     "description": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
@@ -527,7 +527,7 @@
     "source": "Google AI",
     "category": "news",
     "descriptionDE": "Google ist Mitgestalter von Policy Compass, einem KI-Assistenten, der politischen Entscheidungsträgern beim Testen von Richtlinienentwürfen in Südafrika helfen soll. Holen Sie sich die Details.",
-    "titleDE": "Wir sind an der Entwicklung eines KI-Forschungsassistenten für politische Entscheidungsträger beteiligt."
+    "titleDE": "Wir entwickeln gemeinsam einen KI-Forschungsassistenten für politische Entscheidungsträger."
   },
   {
     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -587,7 +587,7 @@
     "source": "Ars Technica",
     "category": "news",
     "descriptionDE": "Führungskräfte lassen Tests vor der Veröffentlichung durchführen oder Modelle stoppen, die als „zu gefährlich“ erachtet werden.",
-    "titleDE": "Der Präsident von Microsoft sagt, dass KI-Modelle eine „Sprache“ verwenden, die Menschen nicht verstehen"
+    "titleDE": "Laut Microsoft-Präsident kommunizieren KI-Modelle mit „Sprachen“, die Menschen nicht verstehen"
   },
   {
     "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -616,7 +616,7 @@
     "pubDate": "2026-12-08T17:00:00.000Z",
     "source": "Google AI",
     "category": "news",
-    "descriptionDE": "Überprüfen Sie Ihre Ergebnisse für 2026 mit Ask Advisor in Google Analytics. Nutzen Sie die Erkenntnisse von Gemini im Gespräch, um die Leistung zu diagnostizieren. Holen Sie sich die Details.",
+    "descriptionDE": "Überprüfen Sie Ihre Ergebnisse für 2026 mit Ask Advisor in Google Analytics. Nutzen Sie Konversationserkenntnisse von Gemini, um die Leistung zu diagnostizieren. Holen Sie sich die Details.",
     "titleDE": "Sehen Sie mit Ask Advisor in Google Analytics, was im Jahr 2026 funktioniert hat, bevor Sie 2027 planen."
   },
   {
