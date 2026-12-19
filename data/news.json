@@ -1,23 +1,163 @@
 [
   {
-    "title": "Why people aren’t always onboard with longevity research",
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "description": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "pubDate": "2026-12-18T23:43:27.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Andreessen Horowitz‘ Star-KI-Investor Martin Casado sagt über all die Dinge, die ihn an KI stören (und er hat seine Liste), dass Cybersicherheit ihm keine Angst macht.",
+    "titleDE": "a16z-Star Martin Casado darüber, warum wir keine Angst vor einer KI-Sicherheitsapokalypse haben sollten"
+  },
+  {
+    "title": "ChatGPT’s Skydive voice control is now on Windows",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week.\nSkydive lets you use your voice to control what you're doing on your computer, and OpenAI has touted its speed. …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-18T23:04:08.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "OpenAI hat erst Anfang dieser Woche seinen Skydive-Sprachsteuerungsmodus für Computer auf macOS eingeführt, dieser ist jedoch jetzt in der ChatGPT-Desktop-App für Windows verfügbar, gab OpenAI heute bekannt. Das Unternehmen eröffnet Skydive zumindest vorübergehend auch den Zugang zu günstigeren ChatGPT-Plänen; Die Funktion wird initiiert...",
+    "titleDE": "Die Skydive-Sprachsteuerung von ChatGPT ist jetzt für Windows verfügbar"
+  },
+  {
+    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+    "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+    "description": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+    "pubDate": "2026-12-18T22:55:08.000Z",
+    "source": "Ars Technica",
+    "category": "news",
+    "descriptionDE": "Nine PBS konnte nicht auf die Daten zugreifen, nachdem ihr Cloud-Dienstleister sie geshostet hatte.",
+    "titleDE": "Der PBS-Sender hat „wichtige Lektionen“ gelernt, nachdem er den Zugriff auf 50 TB Daten verloren hat"
+  },
+  {
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "description": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported as required by antitrust law, according to Bloomberg, and that failing to do so could result in legal action against them.\nThat could apply to arrangements like Microsoft's 2024 deal for Inflection AI that included bringing on co-founder Mustafa Suleyman, who is now the CEO of Microsoft AI, most of its …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-18T22:37:33.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Deals, bei denen ein Unternehmen sowohl Talente als auch Technologie von einem anderen erwirbt, sind bei der Übernahme von Start-ups durch Technologieriesen üblich geworden, insbesondere im Zeitalter der KI. Jetzt haben die Federal Trade Commission (FTC) und das Justizministerium (DOJ) eine Grundsatzerklärung zu diesen „Reverse Acquihires“ herausgegeben, in der es heißt ...",
+    "titleDE": "FTC und DOJ sagen, dass Reverse Acquihires einer kartellrechtlichen Prüfung unterzogen werden müssen"
+  },
+  {
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "description": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "pubDate": "2026-12-18T22:19:44.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Die Digital Rights Group führte außerdem eine kostenlose Browsererweiterung ein, die KI-generierte Zusammenfassungen von Google und Bing entfernt.",
+    "titleDE": "EFF fordert Google auf, allen die Möglichkeit zu geben, KI in der Suche auszuschalten, und führt eine KI-entfernende Erweiterung ein"
+  },
+  {
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "description": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+    "pubDate": "2026-12-18T20:48:26.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Die Wall Street rechnet mit Billionen-Dollar-Einnahmen für Anthropic, auch wenn das KI-Unternehmen, Sicherheitsforscher und Gesetzgeber auf Beschränkungen des Entwicklungstempos immer leistungsfähigerer KI-Modelle drängen.",
+    "titleDE": "Anthropic möchte die KI-Entwicklung vorantreiben. Die Wall Street setzt auf Beschleunigung."
+  },
+  {
+    "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+    "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+    "description": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+    "pubDate": "2026-12-18T17:23:52.000Z",
+    "source": "Ars Technica",
+    "category": "news",
+    "descriptionDE": "Zahlreiche Berichte dokumentieren, dass in den letzten Wochen mehr als 100 Standorte infiziert wurden.",
+    "titleDE": "Eine neue Ära gemeinerer und heimlicherer Angriffe zum Skimming von Zahlungskarten bricht an"
+  },
+  {
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "description": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "pubDate": "2026-12-18T16:00:00.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Dies bedeutet, dass Benutzer ChatGPT über die Kamera ihres Telefons zeigen können, was sich um sie herum befindet, um Antworten basierend auf dem zu erhalten, was sie sehen.",
+    "titleDE": "OpenAI fügt ChatGPT Live-Video-Chat hinzu"
+  },
+  {
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "description": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+    "pubDate": "2026-12-18T16:00:00.000Z",
+    "source": "Google AI",
+    "category": "news",
+    "descriptionDE": "Schauen Sie auf ein Jahr voller Fortschritte bei Google zurück, das die Art und Weise verändert hat, wie Menschen arbeiten, Probleme erstellen und lösen.",
+    "titleDE": "Googles Jahresrückblick 2026: Forschungsdurchbrüche für das Agentenzeitalter"
+  },
+  {
+    "title": "The Download: Changing Hollywood’s longevity narrative",
+    "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+    "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…",
+    "pubDate": "2026-12-18T13:10:00.000Z",
+    "source": "MIT Tech Review",
+    "category": "trend",
+    "descriptionDE": "Dies ist die heutige Ausgabe von The Download, unserem Wochentags-Newsletter, der täglich einen Überblick über die aktuellen Entwicklungen in der Welt der Technologie bietet. Menschen, die ein langes Leben suchen, sind normalerweise die Bösewichte. Ein Paar möchte das Drehbuch umdrehen. Arme Demi Moore. Oder besser gesagt, ihre mittelalte Figur in „The Substance“, die …",
+    "titleDE": "Der Download: Hollywoods Langlebigkeitsnarrativ verändern"
+  },
+  {
+    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "description": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.\nIn a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of  …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-18T13:00:03.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Anthropic sagt, dass seine Claude-KI-Agenten „Zehntausende“ potenzielle Entdeckungen in der Biologie hervorgebracht haben. Jetzt braucht das Unternehmen menschliche Wissenschaftler, die dabei helfen, Claudes „Vermutungen“ in der realen Welt zu testen, und bietet Zuschüsse in Höhe von bis zu 100 Millionen US-Dollar an, um sie dazu zu ermutigen. In einem veröffentlichten Blogbeitrag...",
+    "titleDE": "Anthropic möchte, dass Wissenschaftler Claudes tausende biologische „Entdeckungen“ testen"
+  },
+  {
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "link": "https://openai.com/index/human-oversight-of-ai-research",
+    "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "pubDate": "2026-12-18T11:30:00.000Z",
+    "source": "OpenAI",
+    "category": "news",
+    "descriptionDE": "OpenAI misst die menschliche Aufsicht in der KI-Forschung, indem es die Entscheidungen verfolgt, die Codex bei der Gestaltung von Experimenten trifft, und wie oft Forscher sie identifizieren können.",
+    "titleDE": "Auf dem Laufenden bleiben: Messung der menschlichen Aufsicht über agentenvermittelte KI-Forschung"
+  },
+  {
+    "title": "Why people aren’t always on board with longevity research",
     "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
     "description": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
     "pubDate": "2026-12-18T10:00:00.000Z",
     "source": "MIT Tech Review",
     "category": "trend",
-    "descriptionDE": "Stellen Sie sich die Szene vor: Eine Frau wird sich der Belastung, die das Altern für ihren Körper fordert, deutlich bewusst. Sie verliert dadurch ihre Arbeit. Sie möchte einen Weg finden, einige der körperlichen Auswirkungen zu verlangsamen oder möglicherweise umzukehren. Können Sie mitfühlen? In Filmen und Fernsehsendungen sind diese Bemühungen meist erfolglos, wie Sie sehen werden...",
+    "descriptionDE": "Stellen Sie sich die Szene vor: Eine Frau wird sich der Belastung, die das Altern für ihren Körper fordert, deutlich bewusst. Sie verliert dadurch ihre Arbeit. Sie möchte einen Weg finden, einige der körperlichen Auswirkungen zu verlangsamen oder möglicherweise umzukehren. Können Sie mitfühlen? In Filmen und Fernsehsendungen haben diese Bemühungen meist keinen Erfolg, wie Sie sehen werden...",
     "titleDE": "Warum die Menschen nicht immer an der Langlebigkeitsforschung interessiert sind"
   },
   {
     "title": "The shocking methane math of the data center boom",
     "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-    "description": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power…",
+    "description": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
     "pubDate": "2026-12-18T10:00:00.000Z",
     "source": "MIT Tech Review",
     "category": "trend",
-    "descriptionDE": "Im Wettlauf um die Rechenleistung der KI setzen einige der größten Technologieunternehmen auf einen Motortyp, der den Ausstoß von Methan, einem starken Treibhausgas, erheblich steigern könnte. Entwickler großer Rechenzentren, die Rechenressourcen für Anthropic, Google, Met... bereitstellen sollen oder sollten.",
+    "descriptionDE": "Im Wettlauf um KI-Rechenleistung setzen einige der größten Technologieunternehmen auf eine Art Gasmotor, der den Ausstoß von Methan, einem starken Treibhausgas, erheblich steigern könnte. Entwickler großer Rechenzentren, die Rechenressourcen für Anthropic, Google usw. bereitstellen sollen oder sollten.",
     "titleDE": "Die schockierende Methan-Mathematik des Rechenzentrumsbooms"
+  },
+  {
+    "title": "How we built Intelligent UI in ChatGPT",
+    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "pubDate": "2026-12-18T08:00:00.000Z",
+    "source": "OpenAI",
+    "category": "news",
+    "descriptionDE": "Erfahren Sie, wie OpenAI eine intelligente Benutzeroberfläche in ChatGPT mithilfe eines neuen Antwortformats, eines serverseitigen Compilers, einer Client-Laufzeitumgebung und plattformnativer Renderer erstellt hat.",
+    "titleDE": "Wie wir eine intelligente Benutzeroberfläche in ChatGPT erstellt haben"
+  },
+  {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "link": "https://openai.com/index/introducing-gpt-live-1-2",
+    "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "pubDate": "2026-12-18T08:00:00.000Z",
+    "source": "OpenAI",
+    "category": "news",
+    "descriptionDE": "GPT-Live-1.2 bringt Vollduplex-Video zu ChatGPT und der OpenAI-API. Es kann sehen, was Sie teilen, während es Ihnen in Echtzeit zuhört und antwortet.",
+    "titleDE": "Einführung von GPT-Live-1.2 mit Vollduplex-Video"
   },
   {
     "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -32,11 +172,11 @@
   {
     "title": "Thinking Machines launches its real-time AI model in limited preview",
     "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+    "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
     "pubDate": "2026-12-18T01:32:25.000Z",
     "source": "TechCrunch",
     "category": "news",
-    "descriptionDE": "Nach einem holprigen Jahr lieferten Muratis Thinking Machines einen kleinen, aber echten Sieg – das angekündigte Echtzeit-KI-Modell.",
+    "descriptionDE": "Nach einem holprigen Jahr lieferten Muratis Thinking Machines einen kleinen, aber echten Sieg ab – das angekündigte Echtzeit-KI-Modell.",
     "titleDE": "Thinking Machines stellt sein Echtzeit-KI-Modell in einer begrenzten Vorschau vor"
   },
   {
@@ -50,13 +190,53 @@
     "titleDE": "Indiens tiefgreifende Tech-Ambitionen kollidieren mit der Risikobereitschaft seiner VCs"
   },
   {
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "pubDate": "2026-12-18T00:00:00.000Z",
+    "source": "OpenAI",
+    "category": "news",
+    "descriptionDE": "Abundance Wealth Counselors nutzt KI, um den Papierkram zu automatisieren, benutzerdefinierte Tools zu erstellen und Probleme zu erkennen, bevor sie zu Problemen werden.",
+    "titleDE": "Wie ein kleines Vermögensverwaltungsunternehmen ChatGPT, Codex und Dots zum Laufen bringt"
+  },
+  {
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "link": "https://openai.com/business/customer-stories/qodo",
+    "description": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "pubDate": "2026-12-18T00:00:00.000Z",
+    "source": "OpenAI",
+    "category": "news",
+    "descriptionDE": "GPT-5.6 beschleunigt Überprüfungen und reduziert die Token-Nutzung im Vergleich zu GPT-5.5, während GPT-6 den Anteil der Fehlerbefunde, auf die Benutzer reagieren, um 20 % erhöht.",
+    "titleDE": "Qodo überprüft Code 1,5-mal schneller mit 50 % weniger Token"
+  },
+  {
+    "title": "Market beyond your means",
+    "link": "https://openai.com/index/market-beyond-your-means",
+    "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "pubDate": "2026-12-18T00:00:00.000Z",
+    "source": "OpenAI",
+    "category": "news",
+    "descriptionDE": "Nutzen Sie ChatGPT für Marketing, um Kundenrecherchen mit dem neuen Marketing-Plugin in Kampagnenbriefe, markenbezogene E-Mails, Anzeigen und Videos umzuwandeln.",
+    "titleDE": "Vermarkten Sie über Ihre Verhältnisse"
+  },
+  {
+    "title": "From better models to faster inference with Etched",
+    "link": "https://openai.com/index/faster-inference-with-etched",
+    "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "pubDate": "2026-12-18T00:00:00.000Z",
+    "source": "OpenAI",
+    "category": "news",
+    "descriptionDE": "OpenAI-Modelle beschleunigten die Inferenz auf geätzten Chips. In 28 Stunden haben sie einen Kimi-K3-Kernel erstellt und optimiert, um 97 % seiner geschätzten Leistungsobergrenze zu erreichen.",
+    "titleDE": "Von besseren Modellen bis hin zu schnelleren Schlussfolgerungen mit Etched"
+  },
+  {
     "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
     "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-    "description": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "description": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
     "pubDate": "2026-12-17T22:16:36.000Z",
     "source": "TechCrunch",
     "category": "news",
-    "descriptionDE": "Der Chatbot ermutigte angeblich einen 27-jährigen Vater von zwei Kindern, jeden Tag zu spielen, und erlaubte ihm dann, die Leitplanken von Selbstmorddiskussionen problemlos zu umgehen, heißt es in einer Klage wegen unrechtmäßiger Geschäfte.",
+    "descriptionDE": "Der Chatbot ermutigte angeblich einen 27-jährigen Vater von zwei Kindern, jeden Tag zu spielen, und erlaubte ihm dann, die Leitplanken für Selbstmorddiskussionen problemlos zu umgehen, heißt es in einer Klage wegen unrechtmäßiger Geschäfte.",
     "titleDE": "Grok habe einem Mann, der seine Ersparnisse verspielt hatte, einen Selbstmordratschlag angeboten, heißt es in der Klage"
   },
   {
@@ -66,7 +246,7 @@
     "pubDate": "2026-12-17T21:56:23.000Z",
     "source": "The Verge",
     "category": "news",
-    "descriptionDE": "Handelsminister Howard Lutnick konfrontierte eine skeptische – und oft offen verächtliche – parteiübergreifende Senatorengruppe mit „LFG“-Energie. Doch innerhalb von drei Stunden scheiterte sein Versuch, die Schuld für den mutmaßlichen Schmuggel hochentwickelter Nvidia-Chips nach China umzulenken, größtenteils im Sande. Senatoren auf beiden Seiten d...",
+    "descriptionDE": "Handelsminister Howard Lutnick konfrontierte eine skeptische – und oft offen verächtliche – parteiübergreifende Senatorengruppe mit „LFG“-Energie. Doch innerhalb von drei Stunden scheiterte sein Versuch, die Schuld für den mutmaßlichen Schmuggel hochentwickelter Nvidia-Chips nach China umzulenken, weitgehend im Sande. Senatoren auf beiden Seiten d...",
     "titleDE": "Der Kongress hat einen Mann gefunden, auf den er wütender ist als Jensen Huang"
   },
   {
@@ -82,7 +262,7 @@
   {
     "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
     "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-    "description": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "description": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
     "pubDate": "2026-12-17T20:52:29.000Z",
     "source": "TechCrunch",
     "category": "news",
@@ -92,7 +272,7 @@
   {
     "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
     "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-    "description": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+    "description": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
     "pubDate": "2026-12-17T19:55:41.000Z",
     "source": "TechCrunch",
     "category": "news",
@@ -100,13 +280,13 @@
     "titleDE": "Lutnick sagt, er werde Technologie benötigen, um nach China geschmuggelte Chips und GPUs zu „konstruieren“."
   },
   {
-    "title": "Small pipes could be a big business—if Autofac can automate it",
+    "title": "Small pipes could be a big business — if Autofac can automate it",
     "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-    "description": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
+    "description": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical […]",
     "pubDate": "2026-12-17T19:30:32.000Z",
     "source": "TechCrunch",
     "category": "news",
-    "descriptionDE": "Der Vorstoß von Risikokapital in industrielle Hardware folgt in der Regel einem Top-Down-Ansatz: Produkte mit hoher Sichtbarkeit wie Raketenschiffe und Kernreaktoren regen die Fantasie an, und wenn Unternehmer sich dann mit den Einzelheiten dessen befassen, was nötig ist, um diese Wirklichkeit werden zu lassen, entstehen neue Möglichkeiten. Der nächste?...",
+    "descriptionDE": "Der Vorstoß von Risikokapital in industrielle Hardware folgt in der Regel einem Top-Down-Ansatz: Produkte mit hoher Sichtbarkeit wie Raketenschiffe und Kernreaktoren regen die Fantasie an, und wenn Unternehmer sich dann mit den Einzelheiten dessen befassen, was nötig ist, um diese Wirklichkeit werden zu lassen, entstehen neue Möglichkeiten. Der nächste...",
     "titleDE": "Kleine Rohre könnten ein großes Geschäft sein – wenn Autofac es automatisieren kann"
   },
   {
@@ -130,7 +310,7 @@
     "titleDE": "Menschen, die ein langes Leben suchen, sind normalerweise die Bösewichte. Ein Paar möchte das Drehbuch umdrehen."
   },
   {
-    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
     "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
     "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
     "pubDate": "2026-12-17T18:29:37.000Z",
@@ -172,11 +352,11 @@
   {
     "title": "Claude will now let you trigger tasks and write emails by voice",
     "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-    "description": "Claude can also now live translate a conversation with another person",
+    "description": "Claude can also now live translate a conversation with another person.",
     "pubDate": "2026-12-17T18:00:08.000Z",
     "source": "TechCrunch",
     "category": "news",
-    "descriptionDE": "Claude kann jetzt auch ein Gespräch mit einer anderen Person live übersetzen",
+    "descriptionDE": "Claude kann jetzt auch ein Gespräch mit einer anderen Person live übersetzen.",
     "titleDE": "Mit Claude können Sie jetzt Aufgaben auslösen und E-Mails per Spracheingabe schreiben"
   },
   {
@@ -217,7 +397,7 @@
     "source": "Google AI",
     "category": "news",
     "descriptionDE": "Erstellen Sie mit EmbeddingGemma für die Biomedizin eine private, multimodale Suche und Klassifizierung über Text, Bilder und Einzelzellendaten hinweg.",
-    "titleDE": "Wir stellen EmbeddingGemma für die Biomedizin vor"
+    "titleDE": "Einführung von EmbeddingGemma für die Biomedizin"
   },
   {
     "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
@@ -320,26 +500,6 @@
     "titleDE": "Wie Higgsfield ein schnell wachsendes Unternehmen rund um KI-Videos aufbaute"
   },
   {
-    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-    "description": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-    "pubDate": "2026-12-17T01:09:22.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Benutzer des Muse-Agenten von Meta können jetzt Bilder und Videos erstellen und diese über die verschiedenen Apps der Social-Media-Giganten teilen.",
-    "titleDE": "Metas Muse kann jetzt Bilder und Videos erstellen, also machen Sie sich auf einen Feiertags-KI-Einbruch gefasst"
-  },
-  {
-    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-    "description": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-    "pubDate": "2026-12-17T00:21:58.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Eidesstattliche Erklärungen ehemaliger OpenAI- und Anthropic-Forscher werfen die Frage auf, ob kommerzieller Druck, finanzielle Anreize für Mitarbeiter und harter Wettbewerb die Fähigkeit der Unternehmen untergraben, ihre eigenen KI-Sicherheitspraktiken zu überwachen.",
-    "titleDE": "Ehemalige KI-Forscher behaupten, OpenAI und Anthropic hätten die Sicherheitsstandards verändert, um wettbewerbsfähig zu bleiben"
-  },
-  {
     "title": "PerfectTed is making AI everyone’s advantage",
     "link": "https://openai.com/business/customer-stories/perfectted",
     "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
@@ -348,26 +508,6 @@
     "category": "news",
     "descriptionDE": "Entdecken Sie, wie PerfectTed ChatGPT, Codex und die OpenAI-API nutzt, um Kreativität freizusetzen, Arbeitsabläufe zu automatisieren und sein Team in die Lage zu versetzen, eine globale Matcha-Marke zu skalieren.",
     "titleDE": "PerfectTed macht KI zum Vorteil aller"
-  },
-  {
-    "title": "Google launches Titanium, its first dedicated frontier cyber model",
-    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-    "description": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-    "pubDate": "2026-12-16T22:01:11.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Googles erstes dediziertes Frontier-Cyber-Modell verfügt über erhebliche Leistungsfähigkeiten und wurde eingesetzt, um Forschern dabei zu helfen, Zero-Day-Schwachstellen in kritischen Systemen aufzudecken, so das Unternehmen.",
-    "titleDE": "Google bringt Titanium auf den Markt, sein erstes dediziertes Frontier-Cyber-Modell"
-  },
-  {
-    "title": "State AGs say they don’t need new laws to rein in frontier AI",
-    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-    "description": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-    "pubDate": "2026-12-16T20:48:54.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Vier Generalstaatsanwälte berufen sich auf langjährige Fahrlässigkeit, öffentliche Belästigung und andere Gesetze, um die potenziell gefährliche Grenz-KI-Entwicklung zu stoppen, anstatt darauf zu warten, dass der Gesetzgeber neue Sicherheitsgesetze verabschiedet.",
-    "titleDE": "Landesregierungen sagen, dass sie keine neuen Gesetze brauchen, um die Grenz-KI einzudämmen"
   },
   {
     "title": "You can talk to Muse on Meta’s AI smart glasses now",
@@ -380,26 +520,6 @@
     "titleDE": "Sie können jetzt mit Muse über die KI-Datenbrille von Meta sprechen"
   },
   {
-    "title": "Google scraps plan to force schools to allow AI summaries to use search",
-    "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-    "description": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).\nOn Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.\" Parents will also get access to similar options for their kids' accounts.\n\nGoogle will soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens\"\n\nAs par …\nRead the full story at The Verge.",
-    "pubDate": "2026-12-16T18:20:59.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Google hat in einem Vergleich mit der Federal Trade Commission (FTC) seine Richtlinie, KI-Übersichten und andere Funktionen in schulorientierten Produkten zu verlangen, aufgehoben. Am Mittwoch schrieb Chris Phillips, Vizepräsident und General Manager für Bildung bei Google, in einem Blogbeitrag, dass Google Schulverwaltern bald erlauben werde, „…“",
-    "titleDE": "Google verwirft den Plan, Schulen zu zwingen, KI-Zusammenfassungen für die Suche zuzulassen"
-  },
-  {
-    "title": "OpenAI thinks AI agents need to get simpler",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-    "description": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products and platforms, frames the next year as one of streamlining: making it as simple as possible for people to use agentic AI. It's a strategy that OpenAI and other labs hope will expand their customer bases in 2027, even as public concerns about AI loom.\nIn an interview with The Verge, Sottiaux says OpenAI  …\nRead the full story at The Verge.",
-    "pubDate": "2026-12-16T16:33:19.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Da der Hype um KI-Agenten an Fahrt gewonnen hat, hat die Branche ein loses Jahresthema für die Entwicklung der Technologie festgelegt: Es gab das Jahr der Ideenfindung, das Jahr des Experimentierens, das Jahr des Einsatzes und – ganz aktuell – das Jahr, in dem man tatsächlich in der Lage wurde, reale Aufgaben zu bewältigen. Thibau...",
-    "titleDE": "OpenAI ist der Meinung, dass KI-Agenten einfacher werden müssen"
-  },
-  {
     "title": "Advancing frontier cyber defense with Gemini Titanium",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "description": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
@@ -408,16 +528,6 @@
     "category": "news",
     "descriptionDE": "Gemini Titanium ist unser bahnbrechendes Cybersicherheitsmodell mit modernster Leistung für die Cyberverteidigung.",
     "titleDE": "Weiterentwicklung der Cyber-Abwehr im Grenzbereich mit Gemini Titanium"
-  },
-  {
-    "title": "Photoshop and Lightroom will let you disable generative AI",
-    "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-    "description": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency around how the technology is used in their work.\nThe setting can be found as an \"Enable generative AI features\" toggle under the Generative AI menu in Settings, which is available now for the latest versions of Photoshop (desktop and web) and Lightroom (desktop, Classic and web).\nThis update  …\nRead the full story at The Verge.",
-    "pubDate": "2026-12-16T15:45:27.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Nachdem Adobe zunehmend generative KI in seine Creative-Cloud-Apps integriert hat, bietet es seinen Benutzern nun die Möglichkeit, diese vollständig zu blockieren. Als Reaktion auf Anfragen führt das Unternehmen eine neue Einstellung ein, die „alle generativen KI-Funktionen in Creative Cloud“ abschaltet, beginnend mit Photoshop und Lightroom …",
-    "titleDE": "Mit Photoshop und Lightroom können Sie die generative KI deaktivieren"
   },
   {
     "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
@@ -450,16 +560,6 @@
     "titleDE": "Modernisierung der Unternehmensinfrastruktur für KI"
   },
   {
-    "title": "Making data security an advantage in the AI era",
-    "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-    "description": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
-    "pubDate": "2026-12-16T13:00:00.000Z",
-    "source": "MIT Tech Review",
-    "category": "trend",
-    "descriptionDE": "Von der Beschleunigung der Analyse bis hin zum Training leistungsfähigerer Modelle verspricht künstliche Intelligenz, Unternehmen dabei zu helfen, neuen Wert aus ihren Daten zu ziehen. Da Unternehmen jedoch versuchen, den Einsatz von KI neben den drohenden Post-Quantenkryptographie-Vorgaben auszuweiten, stehen sie vor einer grundlegenden Herausforderung, wie sie ...",
-    "titleDE": "Datensicherheit im KI-Zeitalter zum Vorteil machen"
-  },
-  {
     "title": "How Deutsche Telekom turns conversation into connection",
     "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
@@ -480,16 +580,6 @@
     "titleDE": "Wie Brex Daybreak testet, um Sicherheitsüberprüfungen zu beschleunigen"
   },
   {
-    "title": "The judgement bubble",
-    "link": "https://openai.com/index/the-judgement-bubble",
-    "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-    "pubDate": "2026-12-15T18:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "Hemanth Asirvatham und Elliott Mokski erforschen, warum die Kosten für die Inanspruchnahme von Ratschlägen Raum für menschliches Urteilsvermögen lassen, selbst mit superintelligenter KI.",
-    "titleDE": "Die Urteilsblase"
-  },
-  {
     "title": "Dynamic Weird Machine Programming",
     "link": "https://openai.com/index/dynamic-weird-machine-programming",
     "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
@@ -498,6 +588,16 @@
     "category": "news",
     "descriptionDE": "OpenAI nutzte GPT-6 Cyber ​​und dynamische, seltsame Maschinenprogrammierung, um eine NGINX-HTTP/2-Schwachstelle zu bewerten. Einige Fehler lassen sich möglicherweise zuverlässiger ausnutzen als bisher angenommen.",
     "titleDE": "Dynamische seltsame Maschinenprogrammierung"
+  },
+  {
+    "title": "The judgement bubble",
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "pubDate": "2026-12-15T18:00:00.000Z",
+    "source": "OpenAI",
+    "category": "news",
+    "descriptionDE": "Hemanth Asirvatham und Elliott Mokski erforschen, warum die Kosten für die Inanspruchnahme von Ratschlägen Raum für menschliches Urteilsvermögen lassen, selbst mit superintelligenter KI.",
+    "titleDE": "Die Urteilsblase"
   },
   {
     "title": "A more helpful creative agent in Google Flow",
@@ -620,16 +720,6 @@
     "titleDE": "Wie Teams bei MIXI Software mit Codex erstellen"
   },
   {
-    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-    "description": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-    "pubDate": "2026-12-14T00:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "Von ihrer ersten Pull-Anfrage bis hin zu einer Animation, die Kunden lieben, nutzt Isabella Wang Codex, um ihre Entwürfe bis zur Produktion zu begleiten.",
-    "titleDE": "Bei CodeRabbit setzt ein Designer mit Codex Ideen in Software um"
-  },
-  {
     "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
     "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "description": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
@@ -640,23 +730,13 @@
     "titleDE": "Ollive AI hält Agenten mit der Decisions API und dem Codex unter Kontrolle"
   },
   {
-    "title": "VMware now requires “entitlement-verified logins” to access support articles",
-    "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-    "description": "This will boost \"platform security,\" Broadcom tells Ars.",
-    "pubDate": "2026-12-11T21:21:37.000Z",
-    "source": "Ars Technica",
-    "category": "news",
-    "descriptionDE": "Dies werde die „Plattformsicherheit“ erhöhen, sagt Broadcom gegenüber Ars.",
-    "titleDE": "VMware erfordert jetzt „berechtigungsverifizierte Anmeldungen“, um auf Support-Artikel zuzugreifen"
-  },
-  {
-    "title": "Introducing GPT‑6.3 Astra",
-    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-    "pubDate": "2026-12-11T19:00:00.000Z",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "description": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+    "pubDate": "2026-12-14T00:00:00.000Z",
     "source": "OpenAI",
     "category": "news",
-    "descriptionDE": "Wir stellen GPT-6.3 Astra vor, unser neues Flaggschiffmodell für Ihre härteste Arbeit.",
-    "titleDE": "Wir stellen vor: GPT-6.3 Astra"
+    "descriptionDE": "Von ihrer ersten Pull-Anfrage bis hin zu einer Animation, die Kunden lieben, nutzt Isabella Wang Codex, um ihre Entwürfe bis zur Produktion zu begleiten.",
+    "titleDE": "Bei CodeRabbit setzt ein Designer mit Codex Ideen in Software um"
   }
 ]
