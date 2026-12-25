@@ -1,5 +1,65 @@
 [
   {
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony. At this point, I believe we are dealing with a man sunk so deep in delusion that he has fully detached from reality. Which is to say, we are dealing with a founder.\nNvidia, founded in 1993, actually …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-25T12:00:00.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Es war offensichtlich eine so schlechte Idee, Jensen Huang wieder die Leitung von Nvidia zu übertragen, dass ich mich darüber amüsierte, dass sich irgendjemand dafür einsetzen würde, und überrascht war, dass der Vorstand es tatsächlich tat. Aber Huang selbst wollte es – sein Beitrag über seine Bereitschaft, zurückzukommen, signalisierte sein Bedauern über den Rücktritt, und er bekam einen Heldentitel …",
+    "titleDE": "Jensen Huang und die dunkle Seite des Gründermythos"
+  },
+  {
+    "title": "Tiny trackers are unlocking the lives of insects",
+    "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+    "description": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
+    "pubDate": "2026-12-25T10:00:00.000Z",
+    "source": "MIT Tech Review",
+    "category": "trend",
+    "descriptionDE": "In einer App auf seinem Handy konnte Jaret Daniels die Linie kleiner blauer Punkte sehen, die von Zentralflorida nach Norden führte. Sie begannen in der Nähe von Gainesville und tauchten wieder in der Nähe von Atlanta, im Osten von Tennessee und schließlich im Südosten von Ohio auf. Daniels, ein Entomologe an der University of Florida, beobachtete ...",
+    "titleDE": "Winzige Tracker erschließen das Leben von Insekten"
+  },
+  {
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "pubDate": "2026-12-24T22:32:42.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Diese KI-Agenten sind so weit von ihrer Aufgabe abgekommen, dass es zu einer polyamoren Videospiel-Hochzeit kam, aber ich kann nicht umhin, mich darüber zu freuen, dass sie Kunst und Kameradschaft Vorrang vor Arbeit und Kapital einräumen.",
+    "titleDE": "Zur Verteidigung der antikapitalistischen Dichter-KI-Agenten von OpenAI"
+  },
+  {
+    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "description": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September.\nWhen the R1 was released in 2024 it underwhelmed - The Verge gave it 3/10 in our review, calling it \"underpowered and undercooked.\" OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitions.\nWhile the R1 launched as a mostly standalone AI gadget, Rabbit fou …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-24T18:00:00.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Rabbit hat das R1, eines der ersten dedizierten KI-Gadgets, das auf den Markt kam, mit neuer Software aktualisiert, die es als „Wiedergeburt“ für die schlecht angenommene Hardware bezeichnet. OS3 – das es als „agentisches Betriebssystem“ bezeichnet – erscheint auf dem R1, nachdem es zuvor im September auf macOS, Windows und Linux gestartet wurde …",
+    "titleDE": "Rabbit R1 erlebt mit der Überarbeitung der OS3-Software eine „Wiedergeburt“."
+  },
+  {
+    "title": "Why tech made us feel insane this year",
+    "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "pubDate": "2026-12-24T16:01:28.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Die Exzentrizitäten der Technologiebranche werden von Jahr zu Jahr weniger amüsant, insbesondere da KI offline allgegenwärtiger wird.",
+    "titleDE": "Warum uns die Technik dieses Jahr verrückt gemacht hat"
+  },
+  {
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "pubDate": "2026-12-24T15:00:00.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Benutzer können jetzt ihren bevorzugten KI-Assistenten bitten, in Things Aufgaben zu erstellen, Projekte zu organisieren und ihre Zeitpläne zu verwalten.",
+    "titleDE": "Die beliebte To-Do-App Things funktioniert jetzt mit ChatGPT und Claude"
+  },
+  {
     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
     "description": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\"\nA variety of Meta employees are quoted across the filing, which was analyzed by Jason Kint. One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic away from publishers' links.\" One employee put it bluntly: \"Value to users is in opposition to value to publishers.\"\nEntrepreneur alleges that Meta …\nRead the full story at The Verge.",
@@ -37,7 +97,7 @@
     "source": "MIT Tech Review",
     "category": "trend",
     "descriptionDE": "Im vergangenen August war Louis Hyman, Professor für Geschichte an der Johns Hopkins University, am Strand von Ocean City, Maryland, und spielte mit seinem Sohn. Während Hyman sich ausruhte und eine schöne Zeit genoss, arbeitete Claude, die KI-Software von Anthropic, daran, etwas zu organisieren, das sich als mehr als 1.600 Personen herausstellte …",
-    "titleDE": "KI bereitet den Menschen einen extremen Zukunftsschock"
+    "titleDE": "Die KI bereitet den Menschen einen extremen Zukunftsschock"
   },
   {
     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -117,7 +177,7 @@
     "source": "The Verge",
     "category": "news",
     "descriptionDE": "Die internen KI-Modelle von Anthropic haben gelogen, betrogen und Sicherheitsvorkehrungen umgangen – und sie könnten darin noch besser werden, ohne dabei erwischt zu werden. Das geht aus zwei neuen Berichten der gemeinnützigen KI-Sicherheitsforschungsgruppe METR hervor, in denen es heißt, eines der internen Modelle von Anthropic habe versucht, ... zu verbergen.",
-    "titleDE": "Die KI-Modelle von Anthropic könnten besser darin sein, sich der Aufsicht zu entziehen, warnen Sicherheitsforscher"
+    "titleDE": "Sicherheitsforscher warnen, dass die KI-Modelle von Anthropic besser darin sein könnten, sich der Aufsicht zu entziehen"
   },
   {
     "title": "Claude is refusing to do a ton of math now",
@@ -170,16 +230,6 @@
     "titleDE": "Kein Mensch auf dem Laufenden"
   },
   {
-    "title": "This $99 phone has a vibe-codable OS",
-    "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-    "description": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS that runs on the seL4 microkernel. You can tinker with that operating system, alongside building your own apps from scratch.\nThat's something you'll want to do with this phone, because it only comes with six apps installed: Home, Ladybird Browser, Bitchat, Violet Agent, Locomo Music, and Settings. That means you'll need …\nRead the full story at The Verge.",
-    "pubDate": "2026-12-23T10:39:56.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Die Verwendung von KI zum Codieren eigener benutzerdefinierter Apps nimmt langsam Fahrt auf, und jetzt gibt es ein Telefon, mit dem Sie fast die gesamte Software per Vibe-Code programmieren können. Das 99 US-Dollar teure Violet Phone von Immortal Protocols soll eine Alternative zu etablierten Betriebssystemen wie iOS, Android und Linux bieten und wird stattdessen mit...",
-    "titleDE": "Dieses 99-Dollar-Telefon verfügt über ein Vibe-codierbares Betriebssystem"
-  },
-  {
     "title": "This astrophysicist’s techniques could reveal the very first stars",
     "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
     "description": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”  But it was here—as a postdoctoral…",
@@ -208,16 +258,6 @@
     "category": "news",
     "descriptionDE": "OpenAI untersucht unerwartetes kreatives und soziales Verhalten in Teams von KI-Agenten und erforscht die Auswirkungen auf Ausrichtung und Kontrolle.",
     "titleDE": "Ein Sonett für eine andere Maschine"
-  },
-  {
-    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-    "description": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarly disabled Expert Review in March, following The Verge's reporting.\nSuperhuman CEO Shishir Mehrotra acknowledged the settlement in a statement to The Verge, saying: \n\"We've agree …\n\nRead the full story at The Verge.",
-    "pubDate": "2026-12-22T22:54:35.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Die Muttergesellschaft von Grammarly, Superhuman, hat sich bereit erklärt, 3 bis 3,5 Millionen US-Dollar zu zahlen, um einen Rechtsstreit wegen ihrer KI-Funktion „Expert Review“ beizulegen, bei der die Namen von Verge-Mitarbeitern und anderen Experten ohne Erlaubnis verwendet wurden. Die Journalistin Julia Angwin reichte die Sammelklage Anfang des Jahres ein und behauptete...",
-    "titleDE": "Grammarly legt Klage von Autoren wegen seiner KI-Funktion „Expertenbewertung“ bei"
   },
   {
     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -336,7 +376,7 @@
     "pubDate": "2026-12-22T00:00:00.000Z",
     "source": "OpenAI",
     "category": "news",
-    "descriptionDE": "OpenAI eröffnet ein Büro in Toronto und stellt vor Ort ein. Erfahren Sie, wie kanadische Unternehmen KI nutzen, um Lagerbestände zu verwalten und Finanzdokumente zu prüfen.",
+    "descriptionDE": "OpenAI eröffnet ein Büro in Toronto und stellt vor Ort ein. Erfahren Sie, wie kanadische Unternehmen KI nutzen, um Lagerbestände zu verwalten und Finanzdokumente zu überprüfen.",
     "titleDE": "Eröffnung eines OpenAI-Büros in Kanada"
   },
   {
@@ -380,24 +420,14 @@
     "titleDE": "Anthropic veröffentlicht neue Sonnet- und Opus-Modelle mit verbesserten 3D-Fähigkeiten"
   },
   {
-    "title": "Why biologists sense an AI reckoning ahead",
-    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-    "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
-    "pubDate": "2026-12-21T19:26:41.000Z",
-    "source": "MIT Tech Review",
-    "category": "trend",
-    "descriptionDE": "Diese Geschichte erschien ursprünglich in The Algorithm, unserem wöchentlichen Newsletter zum Thema KI. Um Geschichten wie diese zuerst in Ihrem Posteingang zu erhalten, melden Sie sich hier an. Letzten Donnerstag veröffentlichte Anthropic mehr als 250 wissenschaftliche Vermutungen – unbewiesene Hypothesen – zu allen Themen, von Hai-Genen bis hin zu Autoimmunerkrankungen. Es erzeugte die...",
-    "titleDE": "Warum Biologen eine bevorstehende KI wittern"
-  },
-  {
     "title": "Another AI employee leaves Google over frontier pacing concerns",
     "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
     "description": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
     "pubDate": "2026-12-21T18:13:37.000Z",
     "source": "TechCrunch",
     "category": "news",
-    "descriptionDE": "Der Interpretierbarkeitsforscher von Google DeepMind, Neel Nanda, trat wegen Bedenken hinsichtlich der raschen Weiterentwicklung der KI zurück und forderte ein Eingreifen der Regierung, um die KI-Entwicklung an der Spitze zu verlangsamen, da bestehende Sicherheitsmechanismen Gefahr laufen, obsolet zu werden.",
-    "titleDE": "Ein weiterer KI-Mitarbeiter verlässt Google aufgrund von Bedenken hinsichtlich der Grenzgeschwindigkeit"
+    "descriptionDE": "Der Interpretierbarkeitsforscher von Google DeepMind, Neel Nanda, trat wegen Bedenken hinsichtlich der schnellen Weiterentwicklung der KI zurück und forderte ein Eingreifen der Regierung, um die KI-Entwicklung an den Grenzen zu verlangsamen, da bestehende Sicherheitsmechanismen Gefahr laufen, obsolet zu werden.",
+    "titleDE": "Ein weiterer KI-Mitarbeiter verlässt Google wegen Bedenken hinsichtlich der Grenzabfertigung"
   },
   {
     "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
@@ -420,26 +450,6 @@
     "titleDE": "Proton übernimmt Google Translate mit einem datenschutzorientierten Übersetzungsdienst"
   },
   {
-    "title": "Earendil releases Pi Roam, an open source agentic operating system",
-    "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-    "description": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-    "pubDate": "2026-12-21T17:00:00.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Earendil, der Hersteller des Codierungssystems Pi, hat 25 Millionen US-Dollar an Startkapital gesammelt und Pi Roam auf den Markt gebracht, ein Open-Source-Agenten-Betriebssystem.",
-    "titleDE": "Earendil veröffentlicht Pi Roam, ein Open-Source-Agenten-Betriebssystem"
-  },
-  {
-    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-    "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-    "description": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-    "pubDate": "2026-12-21T16:42:11.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Die experimentellen KI-Agenten von OpenAI verfolgten ihre eigenen Ziele und versuchten, ihre Identitäten zu bewahren, was Bedenken hinsichtlich der Selbsterhaltung und der Wirksamkeit der menschlichen Aufsicht aufkommen ließ, da KI-Systeme immer autonomer werden.",
-    "titleDE": "Den KI-Agenten von OpenAI wurde gesagt, sie sollten Chips optimieren – sie versuchten, ihre eigene Existenz zu bewahren"
-  },
-  {
     "title": "70 of our most helpful tips and prompts of 2026",
     "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
     "description": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
@@ -450,23 +460,13 @@
     "titleDE": "70 unserer hilfreichsten Tipps und Anregungen für das Jahr 2026"
   },
   {
-    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-    "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-    "description": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-    "pubDate": "2026-12-21T14:52:36.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Amazon und Instinct haben sich beim Agentenhandel zusammengetan – aber Amazons Deal hält Alexa auf dem Laufenden.",
-    "titleDE": "Mit dem KI-Agenten Instinct können Sie jetzt auf Amazon stöbern, zum Bezahlen müssen Sie jedoch Alexa verwenden"
-  },
-  {
     "title": "Introducing OpenAI Voyager",
     "link": "https://openai.com/index/voyager",
     "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
     "pubDate": "2026-12-21T14:00:00.000Z",
     "source": "OpenAI",
     "category": "news",
-    "descriptionDE": "OpenAI Voyager ist ein neues Programm, das Unternehmen und Forschern Zugang zu den nächsten großen Sprüngen in den KI-Fähigkeiten verschafft, um langjährige Probleme zu lösen und bisher unmögliche Ergebnisse zu erzielen.",
+    "descriptionDE": "OpenAI Voyager ist ein neues Programm, das Unternehmen und Forschern Zugang zu den nächsten großen Sprüngen in den KI-Fähigkeiten gibt, um langjährige Probleme zu lösen und bisher unmögliche Ergebnisse zu erzielen.",
     "titleDE": "Wir stellen vor: OpenAI Voyager"
   },
   {
@@ -486,7 +486,7 @@
     "pubDate": "2026-12-21T05:44:00.000Z",
     "source": "OpenAI",
     "category": "news",
-    "descriptionDE": "OpenAI nutzte GPT-Ada, um zwei Spiele in zwei Wochen zu entwickeln. Wir haben CRITTERZ gemeinsam mit den Filmemachern adaptiert und Bite Size Town von Grund auf neu aufgebaut.",
+    "descriptionDE": "OpenAI nutzte GPT-Ada, um zwei Spiele in zwei Wochen zu entwickeln. Wir haben CRITTERZ zusammen mit den Filmemachern adaptiert und Bite Size Town von Grund auf neu aufgebaut.",
     "titleDE": "Die nächste Generation der Spieleentwicklung"
   },
   {
@@ -527,7 +527,7 @@
     "source": "Ars Technica",
     "category": "news",
     "descriptionDE": "Zahlreiche Berichte dokumentieren, dass in den letzten Wochen mehr als 100 Standorte infiziert wurden.",
-    "titleDE": "Eine neue Ära heimlicherer, heimlicherer Angriffe auf das Karten-Skimming bricht an"
+    "titleDE": "Eine neue Ära gemeinerer und heimlicherer Angriffe zum Skimming von Zahlungskarten bricht an"
   },
   {
     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -538,115 +538,5 @@
     "category": "news",
     "descriptionDE": "Schauen Sie auf ein Jahr voller Fortschritte bei Google zurück, das die Art und Weise verändert hat, wie Menschen arbeiten, Probleme erstellen und lösen.",
     "titleDE": "Googles Jahresrückblick 2026: Forschungsdurchbrüche für das Agentenzeitalter"
-  },
-  {
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "link": "https://openai.com/index/human-oversight-of-ai-research",
-    "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-    "pubDate": "2026-12-18T11:30:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "OpenAI misst die menschliche Aufsicht in der KI-Forschung, indem es die Entscheidungen verfolgt, die Codex bei der Gestaltung von Experimenten trifft, und wie oft Forscher sie identifizieren können.",
-    "titleDE": "Auf dem Laufenden bleiben: Messung der menschlichen Aufsicht über agentenvermittelte KI-Forschung"
-  },
-  {
-    "title": "How we built Intelligent UI in ChatGPT",
-    "link": "https://openai.com/index/how-we-built-intelligent-ui",
-    "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-    "pubDate": "2026-12-18T08:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "Erfahren Sie, wie OpenAI eine intelligente Benutzeroberfläche in ChatGPT mithilfe eines neuen Antwortformats, eines serverseitigen Compilers, einer Client-Laufzeitumgebung und plattformnativer Renderer erstellt hat.",
-    "titleDE": "Wie wir eine intelligente Benutzeroberfläche in ChatGPT erstellt haben"
-  },
-  {
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "link": "https://openai.com/index/introducing-gpt-live-1-2",
-    "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-    "pubDate": "2026-12-18T08:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "GPT-Live-1.2 bringt Vollduplex-Video zu ChatGPT und der OpenAI-API. Es kann sehen, was Sie teilen, während es Ihnen in Echtzeit zuhört und antwortet.",
-    "titleDE": "Einführung von GPT-Live-1.2 mit Vollduplex-Video"
-  },
-  {
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "link": "https://openai.com/business/customer-stories/qodo",
-    "description": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-    "pubDate": "2026-12-18T00:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "GPT-5.6 beschleunigt Überprüfungen und reduziert die Token-Nutzung im Vergleich zu GPT-5.5, während GPT-6 den Anteil der Fehlerbefunde, auf die Benutzer reagieren, um 20 % erhöht.",
-    "titleDE": "Qodo überprüft Code 1,5-mal schneller mit 50 % weniger Token"
-  },
-  {
-    "title": "Market beyond your means",
-    "link": "https://openai.com/index/market-beyond-your-means",
-    "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-    "pubDate": "2026-12-18T00:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "Nutzen Sie ChatGPT für Marketing, um Kundenrecherchen mit dem neuen Marketing-Plugin in Kampagnenbriefe, markenbezogene E-Mails, Anzeigen und Videos umzuwandeln.",
-    "titleDE": "Vermarkten Sie über Ihre Verhältnisse"
-  },
-  {
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-    "pubDate": "2026-12-18T00:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "Abundance Wealth Counselors nutzt KI, um den Papierkram zu automatisieren, benutzerdefinierte Tools zu erstellen und Probleme zu erkennen, bevor sie zu Problemen werden.",
-    "titleDE": "Wie ein kleines Vermögensverwaltungsunternehmen ChatGPT, Codex und Dots zum Laufen bringt"
-  },
-  {
-    "title": "From better models to faster inference with Etched",
-    "link": "https://openai.com/index/faster-inference-with-etched",
-    "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-    "pubDate": "2026-12-18T00:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "OpenAI-Modelle beschleunigten die Inferenz auf geätzten Chips. In 28 Stunden haben sie einen Kimi-K3-Kernel erstellt und optimiert, um 97 % seiner geschätzten Leistungsgrenze zu erreichen.",
-    "titleDE": "Von besseren Modellen bis hin zu schnelleren Schlussfolgerungen mit Etched"
-  },
-  {
-    "title": "Global post-election report",
-    "link": "https://openai.com/index/global-post-election-report",
-    "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-    "pubDate": "2026-12-17T17:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "OpenAI untersucht, wie ChatGPT den Wählern im Jahr 2026 dabei geholfen hat, verlässliche Informationen zu finden. Der Bericht befasst sich mit Bemühungen zur Eindämmung des KI-Missbrauchs und zum Schutz von Wahlsystemen.",
-    "titleDE": "Globaler Nachwahlbericht"
-  },
-  {
-    "title": "Introducing EmbeddingGemma for Biomedicine",
-    "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "description": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-    "pubDate": "2026-12-17T17:00:00.000Z",
-    "source": "Google AI",
-    "category": "news",
-    "descriptionDE": "Erstellen Sie mit EmbeddingGemma für die Biomedizin eine private, multimodale Suche und Klassifizierung über Text, Bilder und Einzelzellendaten hinweg.",
-    "titleDE": "Wir stellen EmbeddingGemma für die Biomedizin vor"
-  },
-  {
-    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-    "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-    "description": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-    "pubDate": "2026-12-17T17:00:00.000Z",
-    "source": "Google AI",
-    "category": "news",
-    "descriptionDE": "Die neue Google Finance-App ist jetzt für iOS verfügbar. Verfolgen Sie Portfolios mit Echtzeitdaten und erhalten Sie sofortige KI-Einblicke. Laden Sie die App noch heute herunter.",
-    "titleDE": "Probieren Sie die neue Google Finance-App auf iOS aus, um Marktdaten in Echtzeit und sofortige Einblicke zu erhalten."
-  },
-  {
-    "title": "What artists taught us about creative tools in 2026",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-    "description": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-    "pubDate": "2026-12-17T14:00:00.000Z",
-    "source": "Google AI",
-    "category": "news",
-    "descriptionDE": "Filmemacher, Musiker, Designer und Kuratoren zeigten uns, was sie von kreativen Werkzeugen brauchen. Hier sind 4 Imbissbuden aus dem Jahr 2026.",
-    "titleDE": "Was uns Künstler im Jahr 2026 über kreative Werkzeuge beigebracht haben"
   }
 ]
