@@ -1,5 +1,15 @@
 [
   {
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "pubDate": "2026-12-25T23:25:29.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Vergessen Sie, vor Wut aufzugeben – KI-Forscher geben das Tempo auf, weil sie befürchten, dass die Entwicklung die Sicherheit überholt, was zu einem wachsenden Vorstoß für Regulierung führt, die den Wettlauf um die Superintelligenz im Jahr 2027 und darüber hinaus neu gestalten könnte.",
+    "titleDE": "2026 war das Jahr, in dem es zur KI-Aufgabe kam, das Tempo aufzugeben"
+  },
+  {
     "title": "Jensen Huang and the dark side of the founder myth",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
     "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony. At this point, I believe we are dealing with a man sunk so deep in delusion that he has fully detached from reality. Which is to say, we are dealing with a founder.\nNvidia, founded in 1993, actually …\nRead the full story at The Verge.",
@@ -307,7 +317,7 @@
     "source": "TechCrunch",
     "category": "news",
     "descriptionDE": "Metas Vision für die Zukunft des sozialen Netzwerks sieht vor, dass Ihr KI-Agent Verbindungen zu denen Ihrer Freunde und Familie herstellt.",
-    "titleDE": "Lassen Sie Ihre Muse mit meiner Muse sprechen, und wir bekommen etwas in den Kalender"
+    "titleDE": "Lassen Sie Ihre Muse mit meiner Muse sprechen und wir bekommen etwas in den Kalender"
   },
   {
     "title": "Are we in the middle of the next crypto war?",
@@ -327,7 +337,7 @@
     "source": "TechCrunch",
     "category": "news",
     "descriptionDE": "Meta’s Muse steht nur wenige Tage nach seinem Debüt in Indien vor einer kartellrechtlichen Herausforderung.",
-    "titleDE": "Indische Non-Profit-Organisation fordert Wettbewerbsaufsicht auf, Muse auf WhatsApp zu blockieren, sofern konkurrierende KI-Assistenten nicht zugelassen werden"
+    "titleDE": "Indische Non-Profit-Organisation bittet die Wettbewerbsbehörde, Muse auf WhatsApp zu sperren, sofern konkurrierende KI-Assistenten nicht zugelassen werden"
   },
   {
     "title": "The Download: The year’s worst tech and biology’s AI reckoning",
@@ -356,7 +366,7 @@
     "pubDate": "2026-12-22T10:00:00.000Z",
     "source": "MIT Tech Review",
     "category": "trend",
-    "descriptionDE": "Der erste Roboter, der eigenständig wissenschaftliche Forschung betreiben sollte, hieß Adam. Es war nicht gerade ein Androide mit Feigenblatt, hatte aber drei mechanische Arme, eine Zentrifuge und ein KI-Gehirn voller wissenschaftlicher Fakten. Als Adam Mitte der Achtziger gebeten wurde, unbekannte Aspekte der Hefegenetik zu untersuchen, leistete er …",
+    "descriptionDE": "Der erste Roboter, der eigenständig wissenschaftliche Forschung betreiben sollte, hieß Adam. Es war nicht gerade ein Androide mit Feigenblatt, hatte aber drei mechanische Arme, eine Zentrifuge und ein KI-Gehirn voller wissenschaftlicher Fakten. Als Adam Mitte der Achtziger gebeten wurde, unbekannte Aspekte der Hefegenetik zu untersuchen, leistete er ...",
     "titleDE": "KI in der Wissenschaft: 5 existenzielle Fragen, beantwortet"
   },
   {
@@ -397,7 +407,7 @@
     "source": "TechCrunch",
     "category": "news",
     "descriptionDE": "Angesichts der Beschwerden von Unternehmen veröffentlichte OpenAI ein neues Cybersicherheitsmodell, das Verteidigern dabei helfen soll, ihre Systeme schneller zu patchen.",
-    "titleDE": "OpenAI lockert die Beschränkungen seiner Modelle für Cybersicherheitsprofis"
+    "titleDE": "OpenAI lockert die Beschränkungen seiner Modelle für Cybersicherheitsexperten"
   },
   {
     "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
@@ -427,7 +437,7 @@
     "source": "TechCrunch",
     "category": "news",
     "descriptionDE": "Der Interpretierbarkeitsforscher von Google DeepMind, Neel Nanda, trat wegen Bedenken hinsichtlich der schnellen Weiterentwicklung der KI zurück und forderte ein Eingreifen der Regierung, um die KI-Entwicklung an den Grenzen zu verlangsamen, da bestehende Sicherheitsmechanismen Gefahr laufen, obsolet zu werden.",
-    "titleDE": "Ein weiterer KI-Mitarbeiter verlässt Google wegen Bedenken hinsichtlich der Grenzabfertigung"
+    "titleDE": "Ein weiterer KI-Mitarbeiter verlässt Google aufgrund von Bedenken hinsichtlich der Grenzgeschwindigkeit"
   },
   {
     "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
@@ -438,16 +448,6 @@
     "category": "news",
     "descriptionDE": "OpenAI bittet Mitarbeiter, ein leistungsstarkes, unveröffentlichtes Modell, GPT-Ada, auf die Probe zu stellen.",
     "titleDE": "OpenAI sucht Partner für GPT-Ada, ein leistungsstarkes, unveröffentlichtes KI-Modell"
-  },
-  {
-    "title": "Proton takes on Google Translate with a privacy-focused translation service",
-    "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-    "description": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-    "pubDate": "2026-12-21T17:42:29.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Der KI-gestützte Dienst übersetzt Texte, Bilder und Dokumente in 75 Sprachen, ohne die Inhalte der Benutzer beizubehalten oder sie zum Trainieren von KI-Modellen zu verwenden.",
-    "titleDE": "Proton übernimmt Google Translate mit einem datenschutzorientierten Übersetzungsdienst"
   },
   {
     "title": "70 of our most helpful tips and prompts of 2026",
@@ -466,7 +466,7 @@
     "pubDate": "2026-12-21T14:00:00.000Z",
     "source": "OpenAI",
     "category": "news",
-    "descriptionDE": "OpenAI Voyager ist ein neues Programm, das Unternehmen und Forschern Zugang zu den nächsten großen Sprüngen in den KI-Fähigkeiten gibt, um langjährige Probleme zu lösen und bisher unmögliche Ergebnisse zu erzielen.",
+    "descriptionDE": "OpenAI Voyager ist ein neues Programm, das Unternehmen und Forschern Zugang zu den nächsten großen Sprüngen in den KI-Fähigkeiten verschafft, um langjährige Probleme zu lösen und bisher unmögliche Ergebnisse zu erzielen.",
     "titleDE": "Wir stellen vor: OpenAI Voyager"
   },
   {
@@ -508,35 +508,5 @@
     "category": "news",
     "descriptionDE": "Lernen Sie GPT-6.2 Cyber ​​kennen, das neueste Cybersicherheitsmodell von OpenAI für Schwachstellenforschung und binäres Reverse Engineering, mit frühem Zugriff über Daybreak Red.",
     "titleDE": "Einführung von GPT-6.2 Cyber ​​und cyberkritischen Modellen in Daybreak"
-  },
-  {
-    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-    "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-    "description": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-    "pubDate": "2026-12-18T22:55:08.000Z",
-    "source": "Ars Technica",
-    "category": "news",
-    "descriptionDE": "Nine PBS konnte nicht auf die Daten zugreifen, nachdem ihr Cloud-Dienstleister sie geshostet hatte.",
-    "titleDE": "Der PBS-Sender hat „wichtige Lektionen“ gelernt, nachdem er den Zugriff auf 50 TB Daten verloren hat"
-  },
-  {
-    "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-    "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-    "description": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-    "pubDate": "2026-12-18T17:23:52.000Z",
-    "source": "Ars Technica",
-    "category": "news",
-    "descriptionDE": "Zahlreiche Berichte dokumentieren, dass in den letzten Wochen mehr als 100 Standorte infiziert wurden.",
-    "titleDE": "Eine neue Ära gemeinerer und heimlicherer Angriffe zum Skimming von Zahlungskarten bricht an"
-  },
-  {
-    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "description": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-    "pubDate": "2026-12-18T16:00:00.000Z",
-    "source": "Google AI",
-    "category": "news",
-    "descriptionDE": "Schauen Sie auf ein Jahr voller Fortschritte bei Google zurück, das die Art und Weise verändert hat, wie Menschen arbeiten, Probleme erstellen und lösen.",
-    "titleDE": "Googles Jahresrückblick 2026: Forschungsdurchbrüche für das Agentenzeitalter"
   }
 ]
