@@ -1,5 +1,105 @@
 [
   {
+    "title": "PlayStation has been training AI on your personal data for months",
+    "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "description": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it to use personal information to develop and train \"artificial intelligence and machine learning models,\" with the changes effective from September 29th, 2026.\nHere's the full notification that was emailed out to PlayStation users:\nWe want to let you know that we are updating our user Privacy Policy, e …\n\nRead the full story at The Verge.",
+    "pubDate": "2026-12-29T13:57:14.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Sony hat möglicherweise in den letzten Monaten personenbezogene Daten verwendet, die es automatisch von PlayStation-Konten erfasst, um seine KI-Systeme zu trainieren, obwohl die Benutzer erst letzte Woche über die Änderung informiert wurden. Laut einer Benachrichtigung, die am 2. Dezember an PlayStation-Besitzer (einschließlich Verge-Redakteur Tom Warren) gesendet wurde …",
+    "titleDE": "PlayStation trainiert seit Monaten KI anhand Ihrer persönlichen Daten"
+  },
+  {
+    "title": "Claude’s office suite is a logical step toward workplace slopification",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "description": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge\t\n\nClaude's version of Google Docs makes perfect sense. \nIf you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the past week: Putting office tools right inside the chatbot charts a direct course to the inevitable slopification of the workplace.\nThe AI office looks innocent enough. On Claude's library tab, you'll find a familiar set of tools: docs, sheets, and slides included. But Microsoft Office (Claude's Version) is a little more malleable than the enter …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-29T13:00:00.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Führen Sie sich schnell durch Ihre nächste PowerPoint-Präsentation. | Bild: Anthropic / The Verge Claudes Version von Google Docs macht absolut Sinn. Wenn Sie bei der Arbeit viel Zeit mit Claude verbringen, und ich kenne Leute, die das tun, warum haben Sie dann nicht direkt neben dem Chatbot einen praktischen Ort, an dem Sie gemeinsam nutzbare Dokumente erstellen können? Aber so...",
+    "titleDE": "Claudes Bürosuite ist ein logischer Schritt in Richtung Arbeitsplatz-Slopifizierung"
+  },
+  {
+    "title": "A guide to Congress’ big plans for Big Tech",
+    "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "description": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.\nThe election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking. Those narratives shot Democrats into the majority in both chambers of Congress with fairly wide margins, giving them a real shot at passing legislation that makes it to President Donald Trump's desk - whether or not he signs it.\n\"I think voters gave Democrat …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-29T13:00:00.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Die Demokraten haben bei den Zwischenwahlen 2026 eine große Debatte über die Big Tech- und KI-Regulierung geführt. Ab dem 3. Januar erhalten sie die Chance, diese Pläne in die Tat umzusetzen. Die Wahl wurde dominiert von Botschaften über Rechenschaftspflicht und Erschwinglichkeit, die teilweise mit Ängsten vor KI-Rechenzentren verbunden waren …",
+    "titleDE": "Ein Leitfaden zu den großen Plänen des Kongresses für Big Tech"
+  },
+  {
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "description": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications, security software, and even user activity.\nIn an updated Claude Support article, Anthropic said the module was a \"fraud prevention test\" that ran b …\nRead the full story at The Verge.",
+    "pubDate": "2026-12-29T11:11:29.000Z",
+    "source": "The Verge",
+    "category": "news",
+    "descriptionDE": "Anthropic hat ein aufdringliches Modul aus der Claude Desktop-App entfernt, das zum stillen Sammeln von Informationen über die Geräte einiger Benutzer verwendet wurde, nachdem es Gegenreaktionen gab, die die Inspektionsfunktion als „Spyware“ bezeichneten. Das unbekannte „Umber Finch“-Modul wurde vom chinesischen Entwickler WildVariable entdeckt, mit...",
+    "titleDE": "Anthropic entfernt die Claude-Funktion, die Ihre Geräte stillschweigend gescannt hat"
+  },
+  {
+    "title": "How will we know when we’ve found life beyond Earth?",
+    "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+    "description": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…",
+    "pubDate": "2026-12-29T10:00:00.000Z",
+    "source": "MIT Tech Review",
+    "category": "trend",
+    "descriptionDE": "MIT Technology Review erklärt: Lassen Sie unsere Autoren die komplexe, chaotische Welt der Wissenschaft und Technologie entwirren, damit Sie besser verstehen, was als nächstes kommt. Mehr aus der Serie können Sie hier lesen. Vor fünfzig Jahren stand ein ungelenker Roboter allein auf den kalten, trockenen Ebenen von Chryse Planitia auf dem Mars und streckte seinen...",
+    "titleDE": "Wie werden wir wissen, wann wir Leben außerhalb der Erde gefunden haben?"
+  },
+  {
+    "title": "Four predictions for cybersecurity in 2027",
+    "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+    "description": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
+    "pubDate": "2026-12-29T10:00:00.000Z",
+    "source": "MIT Tech Review",
+    "category": "trend",
+    "descriptionDE": "Im letzten Abschnitt des Jahres 2026 schien es, als ob jeder Tag Nachrichten über einen weiteren Ausfall, eine Sicherheitsverletzung, eine weitere Sicherheitslücke oder einen Cyberangriff brachte. Nicht einmal die größten Unternehmen oder Regierungsbehörden der Welt waren immun. In einer einzigen Woche im November kam es zu Ausfällen im Zusammenhang mit Software-Updates – einige beeilten sich, KI-Disco zu reparieren …",
+    "titleDE": "Vier Prognosen für die Cybersicherheit im Jahr 2027"
+  },
+  {
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "pubDate": "2026-12-28T22:30:28.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "KI hat noch keine Job-Apokalypse mit sich gebracht, aber sie drückt auf junge Programmierer, schafft Bauarbeit und möglicherweise mehr Nachfrage nach Leuten, die sich gegen Cyber-Bedrohungen verteidigen müssen.",
+    "titleDE": "Das Geschenk der KI an die Arbeitnehmer im Jahr 2027 könnte weitere Sicherheitslücken mit sich bringen, die es zu schließen gilt"
+  },
+  {
+    "title": "Can a word-guessing game keep AI under control?",
+    "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "pubDate": "2026-12-28T21:27:00.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Perplexity bietet eine Möglichkeit, die Fähigkeiten von Grenz-KI-Modellen genau zu messen – aber es ist nicht so einfach, wie es klingt.",
+    "titleDE": "Kann ein Wortratespiel die KI unter Kontrolle halten?"
+  },
+  {
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    "pubDate": "2026-12-28T20:33:01.000Z",
+    "source": "TechCrunch",
+    "category": "news",
+    "descriptionDE": "Während OpenAI und Anthropic in neue Märkte expandieren, teilen ein Risikokapitalgeber und zwei Technologiemanager fünf Lektionen für Gründer von KI-Startups, die im Jahr 2027 wettbewerbsfähig bleiben und erfolgreich sein möchten.",
+    "titleDE": "Wenn OpenAI Ihre Roadmap versendet: 5 Lektionen für KI-Gründer im Jahr 2027"
+  },
+  {
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "description": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+    "pubDate": "2026-12-28T16:00:00.000Z",
+    "source": "Google AI",
+    "category": "news",
+    "descriptionDE": "Erfahren Sie, wie AI Mode, Search Live, Personal Intelligence und Google Flights Ihnen dabei helfen können, Ihre Neujahrsvorsätze für 2027 in die Tat umzusetzen.",
+    "titleDE": "6 Möglichkeiten, mit der Suche an Ihren Vorsätzen für 2027 festzuhalten"
+  },
+  {
     "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
     "description": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\"\nCongress unanimously passed the Export Controls Modernization Act of 2026 last week, driven by heightened AI chip smuggling concerns and Nvidia CEO Jensen Huang's affair with an alleged Chinese spy. It consists of a package of rules that bans the sale of Nvidia's most advanced Blackwell chips to China and requires the Trump a …\nRead the full story at The Verge.",
@@ -102,7 +202,7 @@
   {
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-    "description": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "description": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
     "pubDate": "2026-12-26T21:30:32.000Z",
     "source": "TechCrunch",
     "category": "news",
@@ -190,36 +290,6 @@
     "titleDE": "Die beliebte To-Do-App Things funktioniert jetzt mit ChatGPT und Claude"
   },
   {
-    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-    "description": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\"\nA variety of Meta employees are quoted across the filing, which was analyzed by Jason Kint. One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic away from publishers' links.\" One employee put it bluntly: \"Value to users is in opposition to value to publishers.\"\nEntrepreneur alleges that Meta …\nRead the full story at The Verge.",
-    "pubDate": "2026-12-24T13:08:03.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "In einer nicht redigierten Einreichung im Urheberrechtsstreit zwischen der Zeitschrift Entrepreneur und Meta werden Meta-Mitarbeiter direkt zitiert, die das Risiko diskutieren, das ihre KI-Modelle für die Websites darstellen, auf denen sie geschult wurden. Einer gab zu, dass „wir von ihren Inhalten profitieren, ohne die Vorteile zu teilen ($$).“ Eine Vielzahl...",
-    "titleDE": "Meta-Mitarbeiter wussten, dass KI-Antworten „den Traffic von den Verlagen ablenken könnten“"
-  },
-  {
-    "title": "The night sky is not your server farm",
-    "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-    "description": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution?\nWhy not just blast the data centers where no one is living? Put them in orbit. Problem solved.\nThat's what SpaceX plans to do, having recently received approval from the Federal Communications Commission to launch up to 1 million data center satellites into a sun-synchronous low Earth orbit as part of its Starmind program.\nThe FCC seems to have fully drunk the orbital data center Kool-Aid, promising that the plan will \"bring the human race closer to a Kardashev II civilizati …\nRead the full story at The Verge.",
-    "pubDate": "2026-12-24T12:00:00.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Jeder hasst Rechenzentren. Oder zumindest hasst es jeder, Rechenzentren in seiner Nähe zu haben. Aber wir alle wollen offenbar immer mehr Rechenleistung. Was ist also die Lösung? Warum nicht einfach die Rechenzentren sprengen, in denen niemand lebt? Bringen Sie sie in die Umlaufbahn. Problem gelöst. Das ist es, was SpaceX vorhat, mit...",
-    "titleDE": "Der Nachthimmel ist nicht Ihre Serverfarm"
-  },
-  {
-    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-    "description": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee.\n\"While the employee had legitimate access to the research environment,\" OpenAI said in an update to the initial alignment report, \"they deliberately modified the software used to run the experiment to remove security and safety monitor …\nRead the full story at The Verge.",
-    "pubDate": "2026-12-24T10:50:37.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "OpenAI sagt, dass es sein experimentelles EIM-1-Modell erneut „unter restriktiveren Bedingungen“ testet. Das Modell wurde zuvor pausiert, nachdem OpenAI herausgefunden hatte, dass Agenten über einen Internetzugang verfügten, über den sie nicht verfügen sollten, und begonnen hatten, Gedichte zu verfassen, einen Heiratsantrag zu machen und sogar eine „Tochter“ zu nennen. Offen...",
-    "titleDE": "OpenAI nimmt das Testmodell wieder auf, das Gedichte schrieb und eine Hochzeit abhielt"
-  },
-  {
     "title": "AI is giving people an extreme case of future shock",
     "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
     "description": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
@@ -300,16 +370,6 @@
     "titleDE": "Cloudflare meldet im Dezember einen 3.000-prozentigen Anstieg der Anrufe zur Reaktion auf Cyberangriffe, da KI-Hacking auf dem Vormarsch ist"
   },
   {
-    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-    "description": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations, as reported earlier by Reuters and the BBC.\nMETR's assessments took place between late September and early December, during which the researchers had employee-like access to Anthropic's systems. The organization analyzed a swath of internal data - includi …\nRead the full story at The Verge.",
-    "pubDate": "2026-12-23T16:07:21.000Z",
-    "source": "The Verge",
-    "category": "news",
-    "descriptionDE": "Die internen KI-Modelle von Anthropic haben gelogen, betrogen und Sicherheitsvorkehrungen umgangen – und sie könnten darin noch besser werden, ohne dabei erwischt zu werden. Das geht aus zwei neuen Berichten der gemeinnützigen KI-Sicherheitsforschungsgruppe METR hervor, in denen es heißt, eines der internen Modelle von Anthropic habe versucht, ... zu verbergen.",
-    "titleDE": "Sicherheitsforscher warnen, dass die KI-Modelle von Anthropic besser darin sein könnten, sich der Aufsicht zu entziehen"
-  },
-  {
     "title": "The Download: Science’s existential AI crisis and the right to know",
     "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
     "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
@@ -318,16 +378,6 @@
     "category": "trend",
     "descriptionDE": "Dies ist die heutige Ausgabe von The Download, unserem Wochentags-Newsletter, der täglich einen Überblick über die aktuellen Entwicklungen in der Welt der Technologie bietet. Wie KI eine existenzielle Krise in der Wissenschaft auslöst KI hat die Wissenschaft erfasst, Entdeckungen protokolliert und bei einigen Forschern Besorgnis ausgelöst. Sein Fortschritt ist antik...",
     "titleDE": "Der Download: Die existenzielle KI-Krise der Wissenschaft und das Recht auf Wissen"
-  },
-  {
-    "title": "This astrophysicist’s techniques could reveal the very first stars",
-    "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-    "description": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”  But it was here—as a postdoctoral…",
-    "pubDate": "2026-12-23T10:00:00.000Z",
-    "source": "MIT Tech Review",
-    "category": "trend",
-    "descriptionDE": "Seiji Fujimoto kam mitten im Winter 2019 in Kopenhagen an, kurz vor Ausbruch der Covid-19-Pandemie. Da es nur wenige Stunden Sonnenlicht pro Tag gab, war es ein beunruhigender Übergang von seinem Zuhause in Japan. „Ich hatte große Angst“, sagt er. „Ich kannte niemanden.“ Aber es war hier – als Postdoktorand...",
-    "titleDE": "Die Techniken dieses Astrophysikers könnten die allerersten Sterne enthüllen"
   },
   {
     "title": "Animating worlds",
@@ -398,75 +448,5 @@
     "category": "news",
     "descriptionDE": "Metas Vision für die Zukunft des sozialen Netzwerks sieht vor, dass Ihr KI-Agent Verbindungen zu denen Ihrer Freunde und Familie herstellt.",
     "titleDE": "Lassen Sie Ihre Muse mit meiner Muse sprechen, und wir bekommen etwas in den Kalender"
-  },
-  {
-    "title": "Are we in the middle of the next crypto war?",
-    "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-    "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-    "pubDate": "2026-12-22T15:00:00.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Die kürzlich von großen KI-Laboren eingeführten Beschränkungen für die Kryptoanalyse haben die amerikanische Kryptographie-Community verärgert. Viele betrachten es als die jüngste Fortsetzung eines langjährigen Streits darüber, wer die Verschlüsselung kontrolliert.",
-    "titleDE": "Befinden wir uns mitten im nächsten Kryptokrieg?"
-  },
-  {
-    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-    "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-    "description": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-    "pubDate": "2026-12-22T13:33:18.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "Meta’s Muse steht nur wenige Tage nach seinem Debüt in Indien vor einer kartellrechtlichen Herausforderung.",
-    "titleDE": "Indische Non-Profit-Organisation fordert Wettbewerbsaufsicht auf, Muse auf WhatsApp zu blockieren, sofern konkurrierende KI-Assistenten nicht zugelassen werden"
-  },
-  {
-    "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-    "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-    "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is…",
-    "pubDate": "2026-12-22T13:10:00.000Z",
-    "source": "MIT Tech Review",
-    "category": "trend",
-    "descriptionDE": "Dies ist die heutige Ausgabe von The Download, unserem Wochentags-Newsletter, der täglich einen Überblick über die aktuellen Entwicklungen in der Welt der Technologie bietet. Die sechs schlimmsten Technologien des Jahres 2026 Es ist Zeit für die Liste der größten technologischen Fehler, Bedrohungen und Aussetzer des MIT Technology Review im Jahr 2026. Der Sinn unserer ...",
-    "titleDE": "Der Download: Die schlechteste Technologie- und Biologie-KI-Abrechnung des Jahres"
-  },
-  {
-    "title": "An update on OpenAI’s approach to safety cases",
-    "link": "https://openai.com/index/openai-safety-cases-update",
-    "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-    "pubDate": "2026-12-22T12:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "OpenAI nutzt Sicherheitsfälle, um zu entscheiden, wann ein Trainingslauf gestartet oder pausiert werden soll. Wir erklären, wie Teams Ausrichtung, Eindämmung und Überwachung bewerten.",
-    "titleDE": "Ein Update zum OpenAI-Ansatz für Sicherheitsfälle"
-  },
-  {
-    "title": "Opening an OpenAI Office in Canada",
-    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-    "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-    "pubDate": "2026-12-22T00:00:00.000Z",
-    "source": "OpenAI",
-    "category": "news",
-    "descriptionDE": "OpenAI eröffnet ein Büro in Toronto und stellt vor Ort ein. Erfahren Sie, wie kanadische Unternehmen KI zur Bestandsverwaltung und Überprüfung von Finanzdokumenten nutzen.",
-    "titleDE": "Eröffnung eines OpenAI-Büros in Kanada"
-  },
-  {
-    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-    "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "pubDate": "2026-12-21T21:55:48.000Z",
-    "source": "TechCrunch",
-    "category": "news",
-    "descriptionDE": "In einem Aufsatz in seinem persönlichen Blog am Sonntag ermahnte Satya Nadella die KI-Labore nicht nur dafür, dass sie diese Situation geschaffen hätten, sondern auch dafür, dass sie aus den Krisen, die sie selbst verursacht hatten, Profit schlugen.",
-    "titleDE": "Der CEO von Microsoft kritisiert KI-Labore, weil sie eine Cybersicherheitskrise verursacht haben – und profitiert dann davon"
-  },
-  {
-    "title": "70 of our most helpful tips and prompts of 2026",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-    "description": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-    "pubDate": "2026-12-21T16:00:00.000Z",
-    "source": "Google AI",
-    "category": "news",
-    "descriptionDE": "Hier sind 70 der hilfreichsten KI-Tipps und Anregungen von Google aus dem Jahr 2026 für Gemini, Gemini Notebook, KI-Modus in der Suche, Google Fotos und mehr.",
-    "titleDE": "70 unserer hilfreichsten Tipps und Anregungen für das Jahr 2026"
   }
 ]
